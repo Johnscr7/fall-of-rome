@@ -46,10 +46,11 @@
     },
     {
       "path": "public/audio/click.mp3",
-      "sourceUrl": "",
-      "license": "",
-      "attribution": "",
-      "status": "unverified"
+      "source": "self-made",
+      "sourceUrl": "self-made://ffmpeg-audio",
+      "license": "CC0",
+      "attribution": "Self-made audio file produced with FFmpeg.",
+      "status": "verified"
     },
     {
       "path": "public/audio/crazy-realistic-knocking-sound-troll-twitch-streamers_small.mp3",
@@ -158,10 +159,11 @@
     },
     {
       "path": "public/audio/music.mp3",
-      "sourceUrl": "",
-      "license": "",
-      "attribution": "",
-      "status": "unverified"
+      "source": "self-made",
+      "sourceUrl": "self-made://ffmpeg-audio",
+      "license": "CC0",
+      "attribution": "Self-made audio file produced with FFmpeg.",
+      "status": "verified"
     },
     {
       "path": "public/audio/pop_7e9Is8L (1).mp3",
@@ -214,10 +216,11 @@
     },
     {
       "path": "public/audio/scribble.mp3",
-      "sourceUrl": "",
-      "license": "",
-      "attribution": "",
-      "status": "unverified"
+      "source": "self-made",
+      "sourceUrl": "self-made://ffmpeg-audio",
+      "license": "CC0",
+      "attribution": "Self-made audio file produced with FFmpeg.",
+      "status": "verified"
     },
     {
       "path": "public/audio/Shutter_Click_sound_effect_(no_copyright_)(1080p).mp4",
@@ -235,10 +238,11 @@
     },
     {
       "path": "public/audio/stamp.mp3",
-      "sourceUrl": "",
-      "license": "",
-      "attribution": "",
-      "status": "unverified"
+      "source": "self-made",
+      "sourceUrl": "self-made://ffmpeg-audio",
+      "license": "CC0",
+      "attribution": "Self-made audio file produced with FFmpeg.",
+      "status": "verified"
     },
     {
       "path": "public/audio/transition-base-121422.mp3",
@@ -263,10 +267,11 @@
     },
     {
       "path": "public/audio/whoosh.mp3",
-      "sourceUrl": "",
-      "license": "",
-      "attribution": "",
-      "status": "unverified"
+      "source": "self-made",
+      "sourceUrl": "self-made://ffmpeg-audio",
+      "license": "CC0",
+      "attribution": "Self-made audio file produced with FFmpeg.",
+      "status": "verified"
     },
     {
       "path": "public/audio/woosh-sound-effect.mp3",

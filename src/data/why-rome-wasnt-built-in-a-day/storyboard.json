@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "slug": "why-rome-wasnt-built-in-a-day",
+  "title": "Why Rome Wasn't Built in a Day",
+  "format": "balanced",
+  "niche": "general",
+  "reviewRequired": true,
+  "estimatedWordCount": 1190,
+  "estimatedRuntimeSeconds": 476,
+  "chapterDurationSeconds": 120,
+  "sceneCount": 32,
+  "voxEditorialSceneCount": 3,
+  "voxEditorialShare": 0.09375,
+  "voxMaximumShare": 0.15,
+  "assetPolicy": {
+    "externalHistoricalArtwork": false,
+    "externalMapImages": false,
+    "visualSources": "Render maps with RealGeoMap and Three.js from local code/data. Create any parallax plates as self-made code illustrations only after storyboard approval. Board artifacts are vector/code-built; no unverified image or video paths are planned.",
+    "threeJsArtifacts": "Use custom Roman hut, milestone, and aqueduct forms; no crown props or primitive crown placeholders.",
+    "stickmen": false
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Hills, huts, and a working valley",
+      "durationSeconds": 120,
+      "startSeconds": 0,
+      "scenes": [
+        {
+          "sceneIndex": 1,
+          "type": "evidenceBoard",
+          "startSeconds": 0,
+          "durationSeconds": 15,
+          "title": "Open tight on the Tiber bend and Palatine ridge; a single hut outline, charcoal ground, and a red pin establish the first settlement.",
+          "description": "Open tight on the Tiber bend and Palatine ridge; a single hut outline, charcoal ground, and a red pin establish the first settlement.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 2,
+          "type": "parallaxPainting",
+          "startSeconds": 15,
+          "durationSeconds": 15,
+          "title": "Layered dawn painting of timber-and-reed huts on the Palatine, with foreground grass, midground roofs, and distant river haze.",
+          "description": "Layered dawn painting of timber-and-reed huts on the Palatine, with foreground grass, midground roofs, and distant river haze.",
+          "renderer": "ParallaxPaintingScene with self-made code illustration"
+        },
+        {
+          "sceneIndex": 3,
+          "type": "threeJsTerrain",
+          "startSeconds": 30,
+          "durationSeconds": 15,
+          "title": "Low oblique terrain view links the hilltop to the Tiber floodplain; the camera rises from river level to the defensible ridge.",
+          "description": "Low oblique terrain view links the hilltop to the Tiber floodplain; the camera rises from river level to the defensible ridge.",
+          "renderer": "LowPolyTerrain3D"
+        },
+        {
+          "sceneIndex": 4,
+          "type": "historicalMap",
+          "startSeconds": 45,
+          "durationSeconds": 15,
+          "title": "Code-drawn map locates the Palatine, Forum valley, and Tiber; no imported historical map image.",
+          "description": "Code-drawn map locates the Palatine, Forum valley, and Tiber; no imported historical map image.",
+          "renderer": "RealGeoMap"
+        },
+        {
+          "sceneIndex": 5,
+          "type": "evidenceBoard",
+          "startSeconds": 60,
+          "durationSeconds": 15,
+          "title": "Zoom into a code-drawn hut foundation and pottery profile; evidence labels distinguish archaeological layers from later foundation legend.",
+          "description": "Zoom into a code-drawn hut foundation and pottery profile; evidence labels distinguish archaeological layers from later foundation legend.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 6,
+          "type": "ledgerChart",
+          "startSeconds": 75,
+          "durationSeconds": 15,
+          "title": "Vellum chronology marks tenth/ninth-century occupation, eighth-century hut evidence, and later literary tradition without equating them.",
+          "description": "Vellum chronology marks tenth/ninth-century occupation, eighth-century hut evidence, and later literary tradition without equating them.",
+          "renderer": "VoxHistoryHudScene in parchment ledger styling"
+        },
+        {
+          "sceneIndex": 7,
+          "type": "parallaxPainting",
+          "startSeconds": 90,
+          "durationSeconds": 15,
+          "title": "Layered view of the Forum valley's open drainage channel; water and storm runoff move toward the Tiber.",
+          "description": "Layered view of the Forum valley's open drainage channel; water and storm runoff move toward the Tiber.",
+          "renderer": "ParallaxPaintingScene with self-made code illustration"
+        },
+        {
+          "sceneIndex": 8,
+          "type": "historicalMap",
+          "startSeconds": 105,
+          "durationSeconds": 15,
+          "title": "Channel route and later Servian Wall circuit appear in separate strokes; a 390/378 BCE date card clarifies the wall's later construction.",
+          "description": "Channel route and later Servian Wall circuit appear in separate strokes; a 390/378 BCE date card clarifies the wall's later construction.",
+          "renderer": "RealGeoMap and parchment boundary overlay"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "The Republic builds reach",
+      "durationSeconds": 120,
+      "startSeconds": 120,
+      "scenes": [
+        {
+          "sceneIndex": 9,
+          "type": "historicalMap",
+          "startSeconds": 120,
+          "durationSeconds": 15,
+          "title": "Central Italy map frames Rome among neighboring communities; borders remain provisional rather than showing a finished empire.",
+          "description": "Central Italy map frames Rome among neighboring communities; borders remain provisional rather than showing a finished empire.",
+          "renderer": "RealGeoMap"
+        },
+        {
+          "sceneIndex": 10,
+          "type": "evidenceBoard",
+          "startSeconds": 135,
+          "durationSeconds": 15,
+          "title": "Senate, consuls, assemblies, service, and taxation appear as large readable evidence cards connected by red thread.",
+          "description": "Senate, consuls, assemblies, service, and taxation appear as large readable evidence cards connected by red thread.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 11,
+          "type": "threeJsGlobe",
+          "startSeconds": 150,
+          "durationSeconds": 15,
+          "title": "Three-dimensional globe narrows to Italy; short arcs mark neighboring routes, with no borders implying a completed conquest.",
+          "description": "Three-dimensional globe narrows to Italy; short arcs mark neighboring routes, with no borders implying a completed conquest.",
+          "renderer": "GlobeArcs3D"
+        },
+        {
+          "sceneIndex": 12,
+          "type": "evidenceBoard",
+          "startSeconds": 165,
+          "durationSeconds": 15,
+          "title": "Treaty tablet, allied levy list, and citizenship card enter as illustrated objects; camera whip-pan connects negotiation to mobilization.",
+          "description": "Treaty tablet, allied levy list, and citizenship card enter as illustrated objects; camera whip-pan connects negotiation to mobilization.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 13,
+          "type": "parallaxPainting",
+          "startSeconds": 180,
+          "durationSeconds": 15,
+          "title": "Road crew lays the Appian Way in separate depth planes: stone paving foreground, workers midground, and the Campanian route beyond.",
+          "description": "Road crew lays the Appian Way in separate depth planes: stone paving foreground, workers midground, and the Campanian route beyond.",
+          "renderer": "ParallaxPaintingScene with self-made code illustration"
+        },
+        {
+          "sceneIndex": 14,
+          "type": "threeJsArtifact",
+          "startSeconds": 195,
+          "durationSeconds": 15,
+          "title": "A Roman milestone turns slowly under warm museum light; engraved distance marks and a stone base replace any generic crown prop.",
+          "description": "A Roman milestone turns slowly under warm museum light; engraved distance marks and a stone base replace any generic crown prop.",
+          "renderer": "Custom non-crown Three.js milestone model"
+        },
+        {
+          "sceneIndex": 15,
+          "type": "historicalMap",
+          "startSeconds": 210,
+          "durationSeconds": 15,
+          "title": "Animated route grows from Rome to Capua, then continues toward Brundisium; the later extension is dated separately.",
+          "description": "Animated route grows from Rome to Capua, then continues toward Brundisium; the later extension is dated separately.",
+          "renderer": "RealGeoMap"
+        },
+        {
+          "sceneIndex": 16,
+          "type": "ledgerChart",
+          "startSeconds": 225,
+          "durationSeconds": 15,
+          "title": "312 BCE is a hinge card for the Appian Way and Aqua Appia; two project lines diverge from the same civic capacity.",
+          "description": "312 BCE is a hinge card for the Appian Way and Aqua Appia; two project lines diverge from the same civic capacity.",
+          "renderer": "VoxHistoryHudScene in parchment ledger styling"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Water, concrete, and scale",
+      "durationSeconds": 120,
+      "startSeconds": 240,
+      "scenes": [
+        {
+          "sceneIndex": 17,
+          "type": "historicalMap",
+          "startSeconds": 240,
+          "durationSeconds": 15,
+          "title": "Water route enters Rome from the east; underground sections are shown as dashed lines, not as monumental surface arches.",
+          "description": "Water route enters Rome from the east; underground sections are shown as dashed lines, not as monumental surface arches.",
+          "renderer": "RealGeoMap"
+        },
+        {
+          "sceneIndex": 18,
+          "type": "parallaxPainting",
+          "startSeconds": 255,
+          "durationSeconds": 15,
+          "title": "Aqueduct source, channel, and settling basin occupy three painted depth planes; water follows a barely visible downhill grade.",
+          "description": "Aqueduct source, channel, and settling basin occupy three painted depth planes; water follows a barely visible downhill grade.",
+          "renderer": "ParallaxPaintingScene with self-made code illustration"
+        },
+        {
+          "sceneIndex": 19,
+          "type": "threeJsArtifact",
+          "startSeconds": 270,
+          "durationSeconds": 15,
+          "title": "A section of aqueduct arcade rotates to reveal arch, channel, pier, and stone facing; geometry models structure rather than a placeholder.",
+          "description": "A section of aqueduct arcade rotates to reveal arch, channel, pier, and stone facing; geometry models structure rather than a placeholder.",
+          "renderer": "Custom non-crown Three.js aqueduct arcade model"
+        },
+        {
+          "sceneIndex": 20,
+          "type": "voxEditorial",
+          "startSeconds": 285,
+          "durationSeconds": 15,
+          "title": "Single data collage shows Frontinus's 14,018 quinariae delivery record; a clear note says the ancient unit is not converted to modern flow.",
+          "description": "Single data collage shows Frontinus's 14,018 quinariae delivery record; a clear note says the ancient unit is not converted to modern flow.",
+          "renderer": "VoxCollageScene"
+        },
+        {
+          "sceneIndex": 21,
+          "type": "threeJsTerrain",
+          "startSeconds": 300,
+          "durationSeconds": 15,
+          "title": "Camera tracks the aqueduct gradient over ridged terrain, then lands on the city distribution point.",
+          "description": "Camera tracks the aqueduct gradient over ridged terrain, then lands on the city distribution point.",
+          "renderer": "LowPolyTerrain3D"
+        },
+        {
+          "sceneIndex": 22,
+          "type": "evidenceBoard",
+          "startSeconds": 315,
+          "durationSeconds": 15,
+          "title": "Code-drawn concrete sample separates lime mortar, aggregate, and volcanic ash; annotations avoid treating every Roman mix as identical.",
+          "description": "Code-drawn concrete sample separates lime mortar, aggregate, and volcanic ash; annotations avoid treating every Roman mix as identical.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 23,
+          "type": "voxEditorial",
+          "startSeconds": 330,
+          "durationSeconds": 15,
+          "title": "Population estimate range displays roughly 500,000 to one million, labeled as disputed scholarly estimates rather than a census result.",
+          "description": "Population estimate range displays roughly 500,000 to one million, labeled as disputed scholarly estimates rather than a census result.",
+          "renderer": "VoxCollageScene"
+        },
+        {
+          "sceneIndex": 24,
+          "type": "voxEditorial",
+          "startSeconds": 345,
+          "durationSeconds": 15,
+          "title": "Concrete chronology spans the fourth/third century BCE through late antiquity; animated timeline emphasizes gradual adoption over a single invention date.",
+          "description": "Concrete chronology spans the fourth/third century BCE through late antiquity; animated timeline emphasizes gradual adoption over a single invention date.",
+          "renderer": "VoxCollageScene"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Augustus inherits the city",
+      "durationSeconds": 120,
+      "startSeconds": 360,
+      "scenes": [
+        {
+          "sceneIndex": 25,
+          "type": "parallaxPainting",
+          "startSeconds": 360,
+          "durationSeconds": 15,
+          "title": "Augustus-era building rises behind the Palatine; foreground stonework, midground forum, and distant hill create a layered visual echo.",
+          "description": "Augustus-era building rises behind the Palatine; foreground stonework, midground forum, and distant hill create a layered visual echo.",
+          "renderer": "ParallaxPaintingScene with self-made code illustration"
+        },
+        {
+          "sceneIndex": 26,
+          "type": "historicalMap",
+          "startSeconds": 375,
+          "durationSeconds": 15,
+          "title": "Urban map links the Forum of Augustus, Ara Pacis, Palatine residence, and water distribution points with restrained gold lines.",
+          "description": "Urban map links the Forum of Augustus, Ara Pacis, Palatine residence, and water distribution points with restrained gold lines.",
+          "renderer": "RealGeoMap"
+        },
+        {
+          "sceneIndex": 27,
+          "type": "evidenceBoard",
+          "startSeconds": 390,
+          "durationSeconds": 15,
+          "title": "Building plans, brick, concrete, marble facing, and timber appear as a large evidence spread; the camera reveals mixed materials.",
+          "description": "Building plans, brick, concrete, marble facing, and timber appear as a large evidence spread; the camera reveals mixed materials.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 28,
+          "type": "threeJsArtifact",
+          "startSeconds": 405,
+          "durationSeconds": 15,
+          "title": "A stone-and-brick arch fragment rotates under raking light, exposing layered construction and repair rather than a royal symbol.",
+          "description": "A stone-and-brick arch fragment rotates under raking light, exposing layered construction and repair rather than a royal symbol.",
+          "renderer": "Custom non-crown Three.js architectural fragment"
+        },
+        {
+          "sceneIndex": 29,
+          "type": "ledgerChart",
+          "startSeconds": 420,
+          "durationSeconds": 15,
+          "title": "A ruler's timeline marks 27 BCE to 14 CE while public works branch into roads, temples, theaters, and water maintenance.",
+          "description": "A ruler's timeline marks 27 BCE to 14 CE while public works branch into roads, temples, theaters, and water maintenance.",
+          "renderer": "VoxHistoryHudScene in parchment ledger styling"
+        },
+        {
+          "sceneIndex": 30,
+          "type": "splitContrast",
+          "startSeconds": 435,
+          "durationSeconds": 15,
+          "title": "Brick-and-marble contrast carries the famous Augustan boast with a visual caveat: rhetorical summary, not literal city-wide replacement.",
+          "description": "Brick-and-marble contrast carries the famous Augustan boast with a visual caveat: rhetorical summary, not literal city-wide replacement.",
+          "renderer": "MultiStyleSceneLayer"
+        },
+        {
+          "sceneIndex": 31,
+          "type": "evidenceBoard",
+          "startSeconds": 450,
+          "durationSeconds": 15,
+          "title": "Fast full-frame return through hut, drain, wall, road, aqueduct, and concrete evidence; each card fills the frame before the next whip-pan.",
+          "description": "Fast full-frame return through hut, drain, wall, road, aqueduct, and concrete evidence; each card fills the frame before the next whip-pan.",
+          "renderer": "DocumentaryEngine board"
+        },
+        {
+          "sceneIndex": 32,
+          "type": "threeJsGlobe",
+          "startSeconds": 465,
+          "durationSeconds": 15,
+          "title": "Routes withdraw from the wider Italian network toward the Palatine; the opening hut silhouette closes the loop without implying completion.",
+          "description": "Routes withdraw from the wider Italian network toward the Palatine; the opening hut silhouette closes the loop without implying completion.",
+          "renderer": "GlobeArcs3D"
+        }
+      ]
+    }
+  ]
+}
