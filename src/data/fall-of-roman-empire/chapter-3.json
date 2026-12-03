@@ -4247,132 +4247,153 @@
       "variant": "crown"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 291,
       "endFrame": 366,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "CARTHAGE",
-          "lon": 10.32,
-          "lat": 36.85
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-3-sc1.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch3-b3-comes-winter-406.jpg",
+      "kicker": "WINTER, 406 AD",
+      "headline": "The Rhine river freezes solid."
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 469,
       "endFrame": 544,
-      "mode": "globe",
-      "title": "POURING STRAIGHT FRANCE SPAIN",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
+      "type": "tacticalBattle",
+      "title": "THE FROZEN RHINE — WINTER 406 AD",
+      "clockText": "406 AD",
+      "units": [
         {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
+          "id": "v1",
+          "side": "red",
+          "x1": 300,
+          "y1": 400,
+          "x2": 900,
+          "y2": 450,
+          "label": "VANDALS"
         },
         {
-          "name": "FRANCE",
-          "lon": 2.21,
-          "lat": 46.22
+          "id": "a1",
+          "side": "red",
+          "x1": 320,
+          "y1": 600,
+          "x2": 920,
+          "y2": 550,
+          "label": "ALANS"
+        },
+        {
+          "id": "s1",
+          "side": "red",
+          "x1": 300,
+          "y1": 800,
+          "x2": 900,
+          "y2": 750,
+          "label": "SUEBI"
+        },
+        {
+          "id": "r1",
+          "side": "blue",
+          "x1": 1500,
+          "y1": 500,
+          "x2": 1200,
+          "y2": 500,
+          "label": "ROMAN LEGIONS"
         }
       ],
-      "palette": "ocean",
-      "variant": "crown"
+      "flashPoints": [
+        {
+          "x": 1100,
+          "y": 500,
+          "offset": 40
+        }
+      ]
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 723,
       "endFrame": 819,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "CARTHAGE",
-          "lon": 10.32,
-          "lat": 36.85
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "splitScreen",
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": "Legions guard Britain and the distant provinces.",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "Legions pull back to defend Italy."
     },
     {
       "type": "stickman",
       "startFrame": 1087,
       "endFrame": 1162,
       "layout": "lone",
-      "headline": "Fall Of Roman Empire - Chapter 3",
+      "headline": "Rome pulls back legions from Britain to defend Italy.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
-      "prop": "crown",
+      "prop": "sword",
       "mood": "storm"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 1319,
       "endFrame": 1424,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
+      "type": "tacticalBattle",
+      "title": "THE SACK OF ROME — 24 AUGUST 410 AD",
+      "clockText": "410 AD",
+      "units": [
         {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
+          "id": "w1",
+          "side": "red",
+          "x1": 960,
+          "y1": 150,
+          "x2": 960,
+          "y2": 500,
+          "label": "VISIGOTHS"
+        },
+        {
+          "id": "w2",
+          "side": "red",
+          "x1": 700,
+          "y1": 200,
+          "x2": 800,
+          "y2": 520,
+          "label": "ALARIC"
+        },
+        {
+          "id": "r1",
+          "side": "blue",
+          "x1": 1200,
+          "y1": 700,
+          "x2": 1100,
+          "y2": 650,
+          "label": "ROMAN GARRISON"
         }
       ],
-      "palette": "ocean",
-      "variant": "crown"
+      "flashPoints": [
+        {
+          "x": 960,
+          "y": 450,
+          "offset": 25
+        },
+        {
+          "x": 850,
+          "y": 550,
+          "offset": 50
+        }
+      ]
     },
     {
       "type": "stickman",
       "startFrame": 1475,
       "endFrame": 1550,
       "layout": "march",
-      "headline": "Fall Of Roman Empire - Chapter 3",
+      "headline": "Visigoth warriors march through palaces, temples, and forums.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
-      "prop": "crown",
+      "prop": "flag",
       "mood": "ember"
     },
     {
-      "type": "splitScreen",
       "startFrame": 1604,
       "endFrame": 1679,
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": ", and forums, stripping gold and silver while",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "FORUMS STRIPPING GOLD SILVER"
+      "type": "splitContrast",
+      "leftImage": "images/fall-of-roman-empire/ch3-b9-capital-clings-one.jpg",
+      "rightImage": "images/fall-of-roman-empire/ch3-b11-illusion-shatters-au.jpg",
+      "leftLabel": "800 YEARS UNBREACHED",
+      "rightLabel": "SACKED, 410 AD"
     },
     {
       "type": "newspaper",
@@ -4406,55 +4427,89 @@
       "startFrame": 1996,
       "endFrame": 2108,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "Fall Of Roman Empire - Chapter 3",
-      "highlightWord": "45 | ARCHIVE RECORD",
+      "headline": "Yet the city survives — for another forty-five years.",
+      "highlightWord": "45 YEARS | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
+          "label": "YEARS ROME SURVIVED AFTER 410",
+          "value": 45,
           "max": 100
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
-          "max": 100
+          "label": "DAYS OF THE SACK OF 410",
+          "value": 3,
+          "max": 45
         }
       ]
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2294,
       "endFrame": 2369,
-      "mode": "globe",
-      "title": "SEIZE CARTHAGE 439 AD",
-      "focusLon": 10.32,
-      "focusLat": 36.85,
+      "type": "empireMap",
+      "center": [
+        12,
+        38
+      ],
+      "scale": 1000,
+      "yearLabel": "439 AD",
+      "empireTitle": "CARTHAGE FALLS",
+      "statBadge": "ROME LOSES ITS GRAIN FLEET",
+      "highlights": [
+        {
+          "match": "Tunisia",
+          "color": "#c62828"
+        },
+        {
+          "match": "Libya",
+          "color": "#c62828"
+        },
+        {
+          "match": "Algeria",
+          "color": "#c62828"
+        }
+      ],
       "cities": [
         {
           "name": "CARTHAGE",
           "lon": 10.32,
           "lat": 36.85
+        },
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
         }
       ],
-      "palette": "ocean",
-      "variant": "crown"
+      "arrows": [
+        {
+          "from": [
+            10.32,
+            36.85
+          ],
+          "to": [
+            12.49,
+            41.9
+          ],
+          "color": "#c62828"
+        }
+      ]
     },
     {
       "type": "voxPaper",
       "startFrame": 2486,
       "endFrame": 2561,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "and its tax lifeline",
-      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
+      "headline": "In a single stroke, Rome loses its richest grain fleet and its tax lifeline.",
+      "highlightWord": "439 AD | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
-          "max": 100
+          "label": "DAYS THE VANDALS STRIPPED ROME, 455",
+          "value": 14,
+          "max": 45
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
+          "label": "YEARS ROME SURVIVED AFTER 410",
+          "value": 45,
           "max": 100
         }
       ]
@@ -4464,57 +4519,19 @@
       "startFrame": 2612,
       "endFrame": 2687,
       "layout": "march",
-      "headline": "Fall Of Roman Empire - Chapter 3",
+      "headline": "Emperors hire barbarian mercenaries to fight other barbarians.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
-      "prop": "crown",
+      "prop": "sword",
       "mood": "ember"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2811,
       "endFrame": 2916,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 3004,
-      "endFrame": 3079,
-      "mode": "globe",
-      "title": "WARLORDS PRIVATE LOYALTIES",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "CARTHAGE",
-          "lon": 10.32,
-          "lat": 36.85
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "fullBleed",
+      "image": "images/fall-of-roman-empire/ch3-b31-rome-defenders-longe.jpg",
+      "quote": "Rome's defenders are no longer Roman citizens.",
+      "label": "ROME, 440s AD"
     }
   ]
 }

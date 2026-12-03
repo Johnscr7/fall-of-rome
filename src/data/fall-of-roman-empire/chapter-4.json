@@ -4519,162 +4519,32 @@
   ],
   "scenes": [
     {
-      "type": "fullscreen3d",
       "startFrame": 98,
       "endFrame": 173,
-      "mode": "globe",
-      "title": "TIME MERCY",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "newspaper",
+      "masthead": "HISTORICAL CHRONICLE",
+      "dateLine": "455 AD — ARCHIVE EDITION",
+      "headline": "NO MERCY: VANDALS STRIP ROME BARE",
+      "subhead": "For fourteen days, they strip Rome bare, hauling bronze roofs, golden treasures, and thousands of captives back across the ocean."
     },
     {
-      "type": "fullscreen3d",
-      "startFrame": 293,
-      "endFrame": 376,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
       "startFrame": 522,
       "endFrame": 597,
-      "mode": "globe",
-      "title": "SPARING ROME DESPERATE DIPLOMACY",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 648,
-      "endFrame": 723,
-      "mode": "globe",
-      "title": "460 AD WESTERN EMPIRE",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 770,
-      "endFrame": 918,
-      "mode": "terrain",
-      "title": "BRITAIN",
-      "focusLon": -1.5,
-      "focusLat": 52.5,
-      "cities": [
-        {
-          "name": "BRITAIN",
-          "lon": -1.5,
-          "lat": 52.5
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 1112,
-      "endFrame": 1187,
-      "mode": "globe",
-      "title": "PLACES TEENAGE SON ROMULUS",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "splitScreen",
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": "Attila thunders across northern Italy.",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "Desperate diplomacy and heavy tribute spare Rome."
     },
     {
       "type": "stickman",
       "startFrame": 1296,
       "endFrame": 1371,
       "layout": "march",
-      "headline": "Fall Of Roman Empire - Chapter 4",
+      "headline": "The real power belongs to Germanic troops.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
-      "prop": "crown",
+      "prop": "sword",
       "mood": "ember",
       "bgImage": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg"
     },
@@ -4683,36 +4553,18 @@
       "startFrame": 1519,
       "endFrame": 1594,
       "layout": "march",
-      "headline": "Fall Of Roman Empire - Chapter 4",
+      "headline": "Germanic troops demand one-third of Italian land.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
-      "prop": "crown",
+      "prop": "flag",
       "mood": "ember"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 1649,
-      "endFrame": 1724,
-      "mode": "globe",
-      "title": "ODOACER WALKS THRONE ROOM",
-      "focusLon": 12.2,
-      "focusLat": 44.41,
-      "cities": [
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
     },
     {
       "type": "stickman",
       "startFrame": 1789,
       "endFrame": 1864,
       "layout": "lone",
-      "headline": ", he does not even bother crowning himself emperor",
+      "headline": "He does not even bother crowning himself emperor.",
       "leftLabel": "ROME",
       "rightLabel": "RIVAL",
       "prop": "crown",
@@ -4720,50 +4572,30 @@
       "bgImage": "images/fall-of-roman-empire/ch4-b20-bother-crowning-hims.jpg"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 1922,
       "endFrame": 1997,
-      "mode": "globe",
-      "title": "PURPLE ROBES WOODEN CHEST",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "fullBleed",
+      "image": "images/fall-of-roman-empire/ch4-b23-ships-east-emperor.jpg",
+      "quote": "He packs the crown and purple robes into a wooden chest.",
+      "label": "RAVENNA, 476 AD"
     },
     {
-      "type": "splitScreen",
       "startFrame": 2089,
       "endFrame": 2164,
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "Fall Of Roman Empire - Chapter 4",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "MESSAGE BLUNT"
+      "type": "splitContrast",
+      "leftImage": "images/fall-of-roman-empire/ch4-b9-italy-remains.jpg",
+      "rightImage": "images/fall-of-roman-empire/ch2-b17-strong-stone-walls.jpg",
+      "leftLabel": "THE WEST — POORER HALF",
+      "rightLabel": "THE EAST — STONE WALLS"
     },
     {
       "type": "splitScreen",
       "startFrame": 2238,
       "endFrame": 2313,
       "leftTitle": "THE OLD ORDER",
-      "leftSub": "Fall Of Roman Empire - Chapter 4",
+      "leftSub": "The West needs an emperor of its own.",
       "rightTitle": "THE NEW FORCE",
-      "rightSub": "TURNING POINT"
+      "rightSub": "Odoacer ships the crown east to Zeno."
     },
     {
       "type": "fullscreen3d",
@@ -4784,70 +4616,42 @@
       "variant": "crown"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2530,
       "endFrame": 2605,
-      "mode": "globe",
-      "title": "ROME FALL SINGLE NIGHT",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "splitContrast",
+      "leftImage": "images/fall-of-roman-empire/ch4-b26-wait-happened-other.jpg",
+      "rightImage": "images/fall-of-roman-empire/ch4-b29-rome-fall-single.jpg",
+      "leftLabel": "CONSTANTINOPLE ENDURES",
+      "rightLabel": "THE WEST FALLS"
     },
     {
       "type": "voxPaper",
       "startFrame": 2650,
       "endFrame": 2725,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "Fall Of Roman Empire - Chapter 4",
-      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
+      "headline": "The Eastern Empire in Constantinople endured for another thousand years.",
+      "highlightWord": "1,000 YEARS | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
-          "max": 100
+          "label": "YEARS THE EAST ENDURED",
+          "value": 1000,
+          "max": 1000
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
-          "max": 100
+          "label": "YEARS THE WEST SURVIVED AFTER 410",
+          "value": 45,
+          "max": 1000
         }
       ]
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2918,
       "endFrame": 2993,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-4-sc11.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch4-b35-quiet-september-morn.jpg",
+      "kicker": "SEPTEMBER, 476 AD",
+      "headline": "On a quiet September morning, the eternal city ran out of reasons to survive."
     }
   ]
 }

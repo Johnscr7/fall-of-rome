@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "chapter": "chapter-1.json",
+      "sceneIndex": 1,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-1-sc1.mp4",
+      "kicker": "RAVENNA, 476 AD",
+      "headline": "A sixteen-year-old boy sits on a silent throne."
+    },
+    {
+      "chapter": "chapter-1.json",
+      "sceneIndex": 4,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-1-sc4.mp4",
+      "kicker": "SOUTHERN ITALY",
+      "headline": "He leaves for a quiet villa in southern Italy."
+    },
+    {
+      "chapter": "chapter-2.json",
+      "sceneIndex": 0,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-2-sc0.mp4",
+      "kicker": "TRADE ROUTES FREEZE",
+      "headline": "Trade routes begin to freeze."
+    },
+    {
+      "chapter": "chapter-2.json",
+      "sceneIndex": 8,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-2-sc8.mp4",
+      "kicker": "THE ASIAN STEPPE",
+      "headline": "The Huns sweep across Russia and eastern Europe."
+    },
+    {
+      "chapter": "chapter-3.json",
+      "sceneIndex": 1,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-3-sc1.mp4",
+      "kicker": "WINTER, 406 AD",
+      "headline": "The Rhine river freezes solid."
+    },
+    {
+      "chapter": "chapter-4.json",
+      "sceneIndex": 11,
+      "targetVideo": "videos/fall-of-roman-empire/chapter-4-sc11.mp4",
+      "kicker": "SEPTEMBER, 476 AD",
+      "headline": "On a quiet September morning, the eternal city ran out of reasons to survive."
+    }
+  ]
+}

@@ -4509,126 +4509,129 @@
       "variant": "crown"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 155,
       "endFrame": 274,
-      "mode": "terrain",
-      "title": "RAVENNA",
-      "focusLon": 12.2,
-      "focusLat": 44.41,
-      "cities": [
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 451,
-      "endFrame": 526,
-      "mode": "globe",
-      "title": "HEAD SITS GOLDEN CROWN",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-1-sc1.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch1-b2-september-476-ad.jpg",
+      "kicker": "RAVENNA, 476 AD",
+      "headline": "A sixteen-year-old boy sits on a silent throne."
     },
     {
       "type": "stickman",
       "startFrame": 641,
       "endFrame": 716,
       "layout": "duel",
-      "headline": "through the dark",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
+      "headline": "Heavy boots echo through the dark.",
+      "leftLabel": "ROMULUS",
+      "rightLabel": "ODOACER",
       "prop": "crown",
       "mood": "storm"
     },
     {
-      "type": "stickman",
       "startFrame": 773,
       "endFrame": 848,
-      "layout": "lone",
-      "headline": "There is no epic battle, no burning walls",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "crown",
-      "mood": "storm"
+      "type": "fullBleed",
+      "image": "images/fall-of-roman-empire/ch1-b8-across-stone-courtya.jpg",
+      "quote": "There is no epic battle. No burning walls.",
+      "label": "RAVENNA, 476 AD"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 1053,
       "endFrame": 1128,
-      "mode": "globe",
-      "title": "LEAVES QUIET VILLA SOUTHERN",
-      "focusLon": 12.56,
-      "focusLat": 41.87,
-      "cities": [
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-1-sc4.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch1-b14-leaves-quiet-villa.jpg",
+      "kicker": "SOUTHERN ITALY",
+      "headline": "He leaves for a quiet villa in southern Italy."
     },
     {
-      "type": "fullscreen3d",
-      "startFrame": 1408,
-      "endFrame": 1483,
-      "mode": "globe",
-      "title": "GO BACK",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
+      "startFrame": 1532,
+      "endFrame": 1607,
+      "type": "empireMap",
+      "center": [
+        15,
+        42
+      ],
+      "scale": 900,
+      "yearLabel": "117 AD",
+      "empireTitle": "THE EMPIRE AT ITS PEAK",
+      "statBadge": "50 MILLION PEOPLE",
+      "highlights": [
+        {
+          "match": "Italy",
+          "color": "#c62828"
+        },
+        {
+          "match": "Spain",
+          "color": "#c62828"
+        },
+        {
+          "match": "France",
+          "color": "#c62828"
+        },
+        {
+          "match": "Turkey",
+          "color": "#c62828"
+        },
+        {
+          "match": "Egypt",
+          "color": "#c62828"
+        },
+        {
+          "match": "United Kingdom",
+          "color": "#c62828"
+        },
+        {
+          "match": "Germany",
+          "color": "#c62828"
+        },
+        {
+          "match": "Greece",
+          "color": "#c62828"
+        }
+      ],
       "cities": [
         {
           "name": "ROME",
           "lon": 12.49,
           "lat": 41.9
+        },
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        },
+        {
+          "name": "LONDON",
+          "lon": -0.12,
+          "lat": 51.5
+        },
+        {
+          "name": "ALEXANDRIA",
+          "lon": 29.9,
+          "lat": 31.2
         }
       ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "stickman",
-      "startFrame": 1532,
-      "endFrame": 1607,
-      "layout": "lone",
-      "headline": "Under Emperor Trajan, the empire reaches its",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "crown",
-      "mood": "storm",
-      "bgImage": "images/fall-of-roman-empire/ch1-b19-emperor-trajan-empir.jpg"
+      "arrows": [
+        {
+          "from": [
+            10.32,
+            36.85
+          ],
+          "to": [
+            12.49,
+            41.9
+          ],
+          "color": "#f7d002"
+        }
+      ]
     },
     {
       "type": "fullscreen3d",
       "startFrame": 1652,
       "endFrame": 1727,
-      "mode": "globe",
+      "mode": "terrain",
       "title": "ROMAN ROADS STRETCH RAINY",
       "focusLon": -1.5,
       "focusLat": 52.5,
@@ -4647,18 +4650,18 @@
       "startFrame": 1829,
       "endFrame": 1904,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "More than 50 million people live beneath a single",
-      "highlightWord": "50 | ARCHIVE RECORD",
+      "headline": "More than 50 million people live beneath a single eagle standard.",
+      "highlightWord": "50 MILLION | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
+          "label": "POPULATION (MILLIONS)",
+          "value": 50,
           "max": 100
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
-          "max": 100
+          "label": "CITIZENS IN ROME (MILLIONS)",
+          "value": 1,
+          "max": 50
         }
       ]
     },
@@ -4666,7 +4669,7 @@
       "type": "fullscreen3d",
       "startFrame": 1964,
       "endFrame": 2049,
-      "mode": "terrain",
+      "mode": "artifact",
       "title": "CARTHAGE",
       "focusLon": 10.32,
       "focusLat": 36.85,
@@ -4690,68 +4693,13 @@
       "rightSub": "TURNING POINT"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2321,
       "endFrame": 2396,
-      "mode": "globe",
-      "title": "ATLANTIC",
-      "focusLon": -40,
-      "focusLat": 42,
-      "cities": [
-        {
-          "name": "ATLANTIC",
-          "lon": -40,
-          "lat": 42
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 2460,
-      "endFrame": 2535,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
-      "startFrame": 2679,
-      "endFrame": 2754,
-      "mode": "globe",
-      "title": "235 AD ROME ENTERS",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "type": "splitContrast",
+      "leftImage": "images/fall-of-roman-empire/ch1-b19-emperor-trajan-empir.jpg",
+      "rightImage": "images/fall-of-roman-empire/ch1-b31-behind-marble-facade.jpg",
+      "leftLabel": "PAX ROMANA — GOLD",
+      "rightLabel": "CRUMBLING RUIN"
     },
     {
       "type": "newspaper",
@@ -4767,17 +4715,17 @@
       "startFrame": 2950,
       "endFrame": 3025,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "In half a century, 26 different emperors",
-      "highlightWord": "26 | ARCHIVE RECORD",
+      "headline": "In half a century, 26 different emperors claim the throne.",
+      "highlightWord": "26 EMPERORS | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
-          "max": 100
+          "label": "EMPERORS IN 50 YEARS",
+          "value": 26,
+          "max": 50
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
+          "label": "YEARS OF CHAOS",
+          "value": 50,
           "max": 100
         }
       ]

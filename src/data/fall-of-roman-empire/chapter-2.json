@@ -4208,127 +4208,102 @@
   ],
   "scenes": [
     {
-      "type": "fullscreen3d",
       "startFrame": 90,
       "endFrame": 165,
-      "mode": "globe",
-      "title": "TRADE ROUTES BEGIN FREEZE",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-2-sc0.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch2-b2-trade-routes-begin.jpg",
+      "kicker": "TRADE ROUTES FREEZE",
+      "headline": "Trade routes begin to freeze."
     },
     {
       "type": "voxPaper",
       "startFrame": 264,
       "endFrame": 339,
       "kicker": "KEY DATA & CONTEXT",
-      "headline": "Fall Of Roman Empire - Chapter 2",
-      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
+      "headline": "A Roman denarius was nearly pure silver. Soon it was mostly cheap copper.",
+      "highlightWord": "DEBASEMENT | ARCHIVE RECORD",
       "bars": [
         {
-          "label": "SCALE / IMPACT",
-          "value": 86,
+          "label": "SILVER — OLD DENARIUS (APPROX %)",
+          "value": 95,
           "max": 100
         },
         {
-          "label": "STABILITY INDEX",
-          "value": 28,
+          "label": "SILVER — DEBASED DENARIUS (APPROX %)",
+          "value": 5,
           "max": 100
         }
       ]
     },
     {
-      "type": "voxPaper",
-      "startFrame": 442,
-      "endFrame": 517,
-      "kicker": "KEY DATA & CONTEXT",
-      "headline": "Fall Of Roman Empire - Chapter 2",
-      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
-      "bars": [
-        {
-          "label": "SCALE / IMPACT",
-          "value": 86,
-          "max": 100
-        },
-        {
-          "label": "STABILITY INDEX",
-          "value": 28,
-          "max": 100
-        }
-      ]
-    },
-    {
-      "type": "fullscreen3d",
       "startFrame": 712,
       "endFrame": 787,
-      "mode": "globe",
-      "title": "CONFIDENCE ROME DIES",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "splitContrast",
+      "leftImage": "images/fall-of-roman-empire/ch2-b5-old-days-roman.jpg",
+      "rightImage": "images/fall-of-roman-empire/ch2-b7-merchants-notice-imm.jpg",
+      "leftLabel": "PURE SILVER DENARIUS",
+      "rightLabel": "DEBASED COIN"
     },
     {
-      "type": "fullscreen3d",
-      "startFrame": 962,
-      "endFrame": 1037,
-      "mode": "globe",
-      "title": "REALIZES ONE MAN CANNOT",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
+      "startFrame": 1083,
+      "endFrame": 1175,
+      "type": "empireMap",
+      "center": [
+        20,
+        42
+      ],
+      "scale": 900,
+      "yearLabel": "395 AD",
+      "empireTitle": "ONE EMPIRE BECOMES TWO",
+      "statBadge": "WEST / EAST — UNEQUAL BROTHERS",
+      "highlights": [
+        {
+          "match": "Italy",
+          "color": "#c62828"
+        },
+        {
+          "match": "Spain",
+          "color": "#c62828"
+        },
+        {
+          "match": "France",
+          "color": "#c62828"
+        },
+        {
+          "match": "United Kingdom",
+          "color": "#c62828"
+        },
+        {
+          "match": "Turkey",
+          "color": "#f7d002"
+        },
+        {
+          "match": "Greece",
+          "color": "#f7d002"
+        },
+        {
+          "match": "Egypt",
+          "color": "#f7d002"
+        }
+      ],
       "cities": [
         {
           "name": "ROME",
           "lon": 12.49,
           "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
         },
         {
           "name": "CONSTANTINOPLE",
           "lon": 28.97,
           "lat": 41.01
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
         }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
-    },
-    {
-      "type": "splitScreen",
-      "startFrame": 1083,
-      "endFrame": 1175,
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "he splits administration between west and east",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "TURNING POINT"
+      ]
     },
     {
       "type": "fullscreen3d",
@@ -4349,88 +4324,21 @@
       "variant": "crown"
     },
     {
-      "type": "fullscreen3d",
-      "startFrame": 1508,
-      "endFrame": 1583,
-      "mode": "globe",
-      "title": "STRONG STONE WALLS",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
-    },
-    {
-      "type": "fullscreen3d",
       "startFrame": 1689,
       "endFrame": 1805,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "splitScreen",
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": "One man rules a continent from a single city.",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "Diocletian splits the administration."
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2034,
       "endFrame": 2109,
-      "mode": "globe",
-      "title": "GENERATIONS GERMANIC TRIBES LIVED",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "fullBleed",
+      "image": "images/fall-of-roman-empire/ch2-b27-tens-thousands-goths.jpg",
+      "quote": "For generations, Germanic tribes lived outside Roman borders.",
+      "label": "BEYOND THE FRONTIER"
     },
     {
       "type": "stickman",
@@ -4438,112 +4346,96 @@
       "endFrame": 2261,
       "layout": "march",
       "headline": "They were warriors, farmers, and fierce rivals",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "crown",
+      "leftLabel": "GERMANIC TRIBES",
+      "rightLabel": "ROME",
+      "prop": "flag",
       "mood": "ember"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2409,
       "endFrame": 2484,
-      "mode": "globe",
-      "title": "RUSSIA",
-      "focusLon": 55,
-      "focusLat": 56,
-      "cities": [
-        {
-          "name": "RUSSIA",
-          "lon": 55,
-          "lat": 56
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "aiVideo",
+      "video": "videos/fall-of-roman-empire/chapter-2-sc8.mp4",
+      "fallbackImage": "images/fall-of-roman-empire/ch2-b26-burning-villages-for.jpg",
+      "kicker": "THE ASIAN STEPPE",
+      "headline": "The Huns sweep across Russia and eastern Europe."
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2652,
       "endFrame": 2727,
-      "mode": "globe",
-      "title": "TENS THOUSANDS GOTHS ARRIVE",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "stickman",
+      "layout": "march",
+      "headline": "Tens of thousands of Goths arrive at the Danube",
+      "leftLabel": "GOTHS",
+      "rightLabel": "ROME",
+      "prop": "flag",
+      "mood": "ember"
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 2799,
       "endFrame": 2874,
-      "mode": "terrain",
-      "title": "ROME",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        }
-      ],
-      "palette": "alpine",
-      "variant": "crown"
+      "type": "newspaper",
+      "masthead": "HISTORICAL CHRONICLE",
+      "dateLine": "378 AD — ARCHIVE EDITION",
+      "headline": "CORNERED GOTHS PICK UP WEAPONS",
+      "subhead": "Corrupt officials starved them and took their children. Cornered and furious, the Goths pick up their weapons."
     },
     {
-      "type": "fullscreen3d",
       "startFrame": 3053,
       "endFrame": 3128,
-      "mode": "globe",
-      "title": "378 AD SHATTER ROMAN",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
+      "type": "tacticalBattle",
+      "title": "ADRIANOPLE — 9 AUGUST 378 AD",
+      "clockText": "378 AD",
+      "units": [
         {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
+          "id": "r1",
+          "side": "blue",
+          "x1": 500,
+          "y1": 380,
+          "x2": 850,
+          "y2": 420,
+          "label": "ROMAN LEGIONS"
         },
         {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
+          "id": "r2",
+          "side": "blue",
+          "x1": 520,
+          "y1": 520,
+          "x2": 860,
+          "y2": 480,
+          "label": "VALENS"
         },
         {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
+          "id": "g1",
+          "side": "red",
+          "x1": 1400,
+          "y1": 380,
+          "x2": 1050,
+          "y2": 420,
+          "label": "GOTHS"
+        },
+        {
+          "id": "g2",
+          "side": "red",
+          "x1": 1380,
+          "y1": 540,
+          "x2": 1080,
+          "y2": 480,
+          "label": "GOTH CAVALRY"
         }
       ],
-      "palette": "alpine",
-      "variant": "crown"
+      "flashPoints": [
+        {
+          "x": 960,
+          "y": 420,
+          "offset": 30
+        },
+        {
+          "x": 980,
+          "y": 500,
+          "offset": 55
+        }
+      ]
     }
   ]
 }
