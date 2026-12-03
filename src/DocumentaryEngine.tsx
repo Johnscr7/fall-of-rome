@@ -39,6 +39,8 @@ import { FullscreenScene, MultiStyleSceneLayer } from './components/MultiStyleSc
 import { StickmanScene, StickmanSceneProps } from './components/StickmanScene';
 import { TacticalBattleScene, TacticalBattleProps } from './components/TacticalBattleScene';
 import { EmpireMapScene, EmpireMapProps } from './components/EmpireMapScene';
+import { VoxHistoryHudProps, VoxHistoryHudScene } from './components/VoxHistoryHudScene';
+import { ParallaxPaintingProps, ParallaxPaintingScene } from './components/ParallaxPaintingScene';
 
 export interface CameraKeyframe {
   frame: number;
@@ -127,7 +129,7 @@ export interface EpisodeData {
   keyframes: CameraKeyframe[];
   items: DocumentaryItem[];
   captions: Caption[];
-  scenes?: (FullscreenScene | ({ type: "stickman" } & StickmanSceneProps) | ({ type: "tacticalBattle" } & TacticalBattleProps) | ({ type: "empireMap" } & EmpireMapProps))[];
+  scenes?: (FullscreenScene | ({ type: "stickman" } & StickmanSceneProps) | ({ type: "tacticalBattle" } & TacticalBattleProps) | ({ type: "empireMap" } & EmpireMapProps) | VoxHistoryHudProps | ParallaxPaintingProps)[];
 }
 
 function resolveAudioFile(file: string) {
@@ -218,10 +220,16 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const { camX, camY, zoom } = getCameraTransform(frame, episode.keyframes);
-  const effZoom = height > width ? zoom * 0.72 : zoom;
+  const closeZoom = zoom >= 0.6 ? Math.max(zoom, 1.18) : zoom;
+  const effZoom = height > width ? closeZoom * 0.72 : closeZoom;
   const musicSrc = episode.musicPath ? resolveAudioFile(episode.musicPath) : resolveAudioFile('audio/music.mp3');
   const voSrc = episode.voiceoverPath ? resolveAudioFile(episode.voiceoverPath) : staticFile('audio/voiceover.mp3');
   const scribbleSrc = episode.scribbleSfx === '' ? null : resolveAudioFile(episode.scribbleSfx || 'audio/scribble.mp3');
+  const hideBoard = Boolean(episode.scenes?.some((sc) => frame >= sc.startFrame + 8 && frame < sc.endFrame - 8));
+  const halfW = width / 2 / Math.max(0.25, effZoom) + 600;
+  const halfH = height / 2 / Math.max(0.25, effZoom) + 500;
+  const isBoxVisible = (ix: number, iy: number, iw: number, ih: number) =>
+    ix + iw >= camX - halfW && ix <= camX + halfW && iy + ih >= camY - halfH && iy <= camY + halfH;
 
   return (
     <AbsoluteFill
@@ -253,6 +261,7 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
           )}
         </React.Fragment>
       ))}
+      {!hideBoard && (
       <div
         style={{
           position: 'absolute',
@@ -272,6 +281,12 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
         />
         {episode.items.map((item, idx) => {
           const sf = item.startFrame ?? 0;
+          if (frame < sf) return null;
+          if (item.type !== 'yarn') {
+            const ix = item.x ?? 0, iy = item.y ?? 0;
+            const iw = item.width || 1120, ih = item.height || 660;
+            if (!isBoxVisible(ix, iy, iw, ih)) return null;
+          }
           switch (item.type) {
             case 'polaroid':
               return (
@@ -317,7 +332,7 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                   startFrame={sf}
                   tilt={item.tilt ?? 0}
                 >
-                  <GlobeArcs3D
+                  {effZoom >= 0.58 ? <GlobeArcs3D
                     width={(item.width || 1040) - 32}
                     height={(item.height || 620) - 62}
                     focusLon={item.focusLon}
@@ -327,7 +342,7 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                     )}
                     arcs={item.arcs}
                     startFrame={sf}
-                  />
+                  /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D GLOBE ARCHIVE]</div>}
                 </ThreeDCardFrame>
               );
             case 'terrain3d':
@@ -342,12 +357,12 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                   startFrame={sf}
                   tilt={item.tilt ?? -0.8}
                 >
-                  <LowPolyTerrain3D
+                  {effZoom >= 0.58 ? <LowPolyTerrain3D
                     palette={item.palette}
                     width={(item.width || 1040) - 32}
                     height={(item.height || 620) - 62}
                     startFrame={sf}
-                  />
+                  /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D TERRAIN ARCHIVE]</div>}
                 </ThreeDCardFrame>
               );
             case 'artifact3d':
@@ -362,12 +377,12 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                   startFrame={sf}
                   tilt={item.tilt ?? 1.4}
                 >
-                  <ArtifactPedestal3D
+                  {effZoom >= 0.58 ? <ArtifactPedestal3D
                     variant={item.variant as ArtifactVariant | undefined}
                     width={(item.width || 560) - 32}
                     height={(item.height || 430) - 62}
                     startFrame={sf}
-                  />
+                  /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D ARTIFACT]</div>}
                 </ThreeDCardFrame>
               );
             case 'geomap':
@@ -526,7 +541,8 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
           }
         })}
       </div>
-      {episode.scenes?.map((sc, idx) => sc.type === 'stickman' ? <StickmanScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'tacticalBattle' ? <TacticalBattleScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'empireMap' ? <EmpireMapScene key={`sc-${idx}`} scene={sc} /> : <MultiStyleSceneLayer key={`sc-${idx}`} scene={sc} />)}
+      )}
+      {episode.scenes?.map((sc, idx) => sc.type === 'parallaxPainting' ? <ParallaxPaintingScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'stickman' ? <StickmanScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'tacticalBattle' ? <TacticalBattleScene key={`sc-${idx}`} scene={sc} /> : (sc.type === 'mapHud' || sc.type === 'paintingChart' || sc.type === 'empireCollage' || sc.type === 'legacyEmbers') ? <VoxHistoryHudScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'empireMap' ? <EmpireMapScene key={`sc-${idx}`} scene={sc} /> : <MultiStyleSceneLayer key={`sc-${idx}`} scene={sc} />)}
       <DocCinemaOverlay letterbox={episode.letterbox !== false} />
       <CaptionsOverlay captions={episode.captions} />
     </AbsoluteFill>

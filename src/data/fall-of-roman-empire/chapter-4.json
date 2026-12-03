@@ -793,15 +793,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 522,
       "x": 2571,
       "y": 1048,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b11-roman-commander-name.jpg",
+      "placeholder": "SPARING ROME DESPERATE DIPLOMACY",
       "caption": "SPARING ROME DESPERATE DIPLOMACY",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1024,15 +1026,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 1112,
       "x": 3731,
       "y": 1842,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b13-hollow-title.jpg",
+      "placeholder": "PLACES TEENAGE SON ROMULUS",
       "caption": "PLACES TEENAGE SON ROMULUS",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1278,15 +1282,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 1627,
       "x": 1394,
       "y": 3512,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg",
+      "placeholder": "BRINGS BACK RAVENNA 476",
       "caption": "BRINGS BACK RAVENNA 476",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1379,15 +1385,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 1868,
       "x": 3740,
       "y": 4345,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b15-demand-one-third-ita.jpg",
+      "placeholder": "SIMPLY PACKS IMPERIAL CROWN",
       "caption": "SIMPLY PACKS IMPERIAL CROWN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1518,15 +1526,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2089,
       "x": 226,
       "y": 4306,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b19-odoacer-walks-throne.jpg",
+      "placeholder": "MESSAGE BLUNT",
       "caption": "MESSAGE BLUNT",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1785,15 +1795,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2604,
       "x": 2560,
       "y": 5971,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch4-b2-time-mercy.jpg",
+      "placeholder": "SCREAMING STEEL",
       "caption": "SCREAMING STEEL",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -2073,7 +2085,7 @@
       "startFrame": 2991,
       "x": 2581,
       "y": 6736,
-      "text": "QUIET SEPTEMBER MORNING 476",
+      "text": "QUIET SEPTEMBER MORNING",
       "variant": "blackPill",
       "fontSize": 19,
       "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
@@ -4528,56 +4540,58 @@
       "subhead": "For fourteen days, they strip Rome bare, hauling bronze roofs, golden treasures, and thousands of captives back across the ocean."
     },
     {
+      "type": "paintingChart",
       "startFrame": 522,
       "endFrame": 597,
-      "type": "splitScreen",
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "Attila thunders across northern Italy.",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "Desperate diplomacy and heavy tribute spare Rome."
+      "title": "THE OLD ORDER",
+      "subtitle": "Attila thunders across northern Italy.",
+      "image": "images/fall-of-roman-empire/ch4-b13-hollow-title.jpg"
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 1296,
       "endFrame": 1371,
-      "layout": "march",
-      "headline": "The real power belongs to Germanic troops.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "sword",
-      "mood": "ember",
-      "bgImage": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg"
+      "image": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "The real power belongs to Germanic troops.",
+      "framed": false,
+      "cameraMove": "pushIn",
+      "particles": "embers"
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 1519,
       "endFrame": 1594,
-      "layout": "march",
-      "headline": "Germanic troops demand one-third of Italian land.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "flag",
-      "mood": "ember"
+      "image": "images/fall-of-roman-empire/ch4-b13-hollow-title.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "Germanic troops demand one-third of Italian land",
+      "framed": true,
+      "cameraMove": "dollyZoom",
+      "particles": "embers"
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 1789,
       "endFrame": 1864,
-      "layout": "lone",
-      "headline": "He does not even bother crowning himself emperor.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "crown",
-      "mood": "storm",
-      "bgImage": "images/fall-of-roman-empire/ch4-b20-bother-crowning-hims.jpg"
+      "image": "images/fall-of-roman-empire/ch4-b20-bother-crowning-hims.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "He does not even bother crowning himself emperor",
+      "framed": false,
+      "cameraMove": "panRight",
+      "particles": "embers"
     },
     {
+      "type": "legacyEmbers",
       "startFrame": 1922,
       "endFrame": 1997,
-      "type": "fullBleed",
+      "title": "LEGACY OF ROME",
       "image": "images/fall-of-roman-empire/ch4-b23-ships-east-emperor.jpg",
-      "quote": "He packs the crown and purple robes into a wooden chest.",
-      "label": "RAVENNA, 476 AD"
+      "bullets": [
+        "LAW & ARCHITECTURE",
+        "LATIN & CULTURE",
+        "DIVIDED CONTINENT"
+      ],
+      "bannerText": "THE ETERNAL CITY"
     },
     {
       "startFrame": 2089,
@@ -4589,13 +4603,12 @@
       "rightLabel": "THE EAST — STONE WALLS"
     },
     {
-      "type": "splitScreen",
+      "type": "paintingChart",
       "startFrame": 2238,
       "endFrame": 2313,
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "The West needs an emperor of its own.",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "Odoacer ships the crown east to Zeno."
+      "title": "THE OLD ORDER",
+      "subtitle": "The West needs an emperor of its own.",
+      "image": "images/fall-of-roman-empire/ch4-b23-ships-east-emperor.jpg"
     },
     {
       "type": "fullscreen3d",
@@ -4641,6 +4654,38 @@
           "label": "YEARS THE WEST SURVIVED AFTER 410",
           "value": 45,
           "max": 1000
+        }
+      ],
+      "variant": "tornPaper",
+      "image": "images/fall-of-roman-empire/ch4-b29-rome-fall-single.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
         }
       ]
     },

@@ -84,17 +84,11 @@ export function directSentenceBeat(sentence, beatIndex, profile, prevType) {
     mode = beatIndex % 2 === 0 ? 'geomap' : 'globe3d';
   } else if (isTerrainIntent && prevType !== 'terrain3d') {
     mode = 'terrain3d';
-  } else if (isArtifactIntent && prevType !== 'artifact3d') {
-    mode = 'artifact3d';
   } else if (isCardIntent && prevType !== 'indexCard') {
     mode = 'indexCard';
   } else if (beatIndex > 0 && beatIndex % 6 === 3 && prevType !== 'globe3d') {
     mode = 'globe3d';
-  } else if (beatIndex > 0 && beatIndex % 6 === 5 && prevType !== 'artifact3d') {
-    mode = 'artifact3d';
-  }
-
-  let artifactVariant = profile.defaultArtifact;
+  } let artifactVariant = profile.defaultArtifact;
   if (/\b(atom|nuclear|bomb|reactor)\b/.test(lower)) artifactVariant = 'atom';
   else if (/\b(rocket|apollo|moon|missile|space)\b/.test(lower)) artifactVariant = 'rocket';
   else if (/\b(crown|king|emperor|throne)\b/.test(lower)) artifactVariant = 'crown';

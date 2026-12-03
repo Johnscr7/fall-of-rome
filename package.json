@@ -19,6 +19,7 @@
     "@types/three": "^0.187.0",
     "@types/topojson-client": "^3.1.5",
     "d3-geo": "^3.1.2",
+    "kokoro-js": "^1.2.1",
     "msedge-tts": "^2.1.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -48,7 +49,8 @@
     "episode:batch": "node scripts/batch-render.mjs",
     "episode:shorts": "node scripts/render-shorts.mjs",
     "episode:enhance": "node scripts/enhance-images.mjs",
-    "episode:sync": "node scripts/sync-media.mjs"
+    "episode:sync": "node scripts/sync-media.mjs",
+    "tts:kokoro": "node scripts/kokoro-tts.mjs"
   },
   "allowScripts": {
     "esbuild": false

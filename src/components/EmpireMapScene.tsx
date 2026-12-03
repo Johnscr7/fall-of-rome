@@ -20,17 +20,7 @@ export interface EmpireMapProps {
 
 export const EmpireMapScene: React.FC<{ scene: EmpireMapProps }> = ({ scene }) => {
   const frame = useCurrentFrame();
-  if (frame < scene.startFrame || frame >= scene.endFrame) return null;
-
-  const local = frame - scene.startFrame;
-  const dur = Math.max(1, scene.endFrame - scene.startFrame);
-  const fade = Math.min(
-    interpolate(local, [0, 8], [0, 1], { extrapolateRight: 'clamp' }),
-    interpolate(scene.endFrame - frame, [0, 8], [0, 1], { extrapolateRight: 'clamp' })
-  );
-  const zoom = interpolate(local, [0, dur], [1.0, 1.08], { extrapolateRight: 'clamp' });
-
-  const { landPaths, projCities, projArrows } = useMemo(() => {
+const { landPaths, projCities, projArrows } = useMemo(() => {
     const proj = geoNaturalEarth1().center(scene.center).scale(scene.scale || 1050).translate([960, 540]);
     const pathGen = geoPath(proj);
     const topo = countries110m as unknown as Parameters<typeof feature>[0] & {
@@ -64,6 +54,17 @@ export const EmpireMapScene: React.FC<{ scene: EmpireMapProps }> = ({ scene }) =
 
     return { landPaths: lands, projCities: pCities, projArrows: pArrows };
   }, [scene.center, scene.scale, scene.highlights, scene.cities, scene.arrows]);
+  if (frame < scene.startFrame || frame >= scene.endFrame) return null;
+
+  const local = frame - scene.startFrame;
+  const dur = Math.max(1, scene.endFrame - scene.startFrame);
+  const fade = Math.min(
+    interpolate(local, [0, 8], [0, 1], { extrapolateRight: 'clamp' }),
+    interpolate(scene.endFrame - frame, [0, 8], [0, 1], { extrapolateRight: 'clamp' })
+  );
+  const zoom = interpolate(local, [0, dur], [1.0, 1.08], { extrapolateRight: 'clamp' });
+
+  
 
   return (
     <AbsoluteFill style={{ background: '#12161d', opacity: fade, zIndex: 42 }}>

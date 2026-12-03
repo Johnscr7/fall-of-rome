@@ -24,3 +24,8 @@
 - Platform commands: Use `npm` / `npx` on Linux; the user's Windows PC uses `npm.cmd` / `npx.cmd`.
 - ALWAYS use forward slashes (`/`) in JSON asset paths (e.g. `images/slug/pic.jpg`, `videos/slug/clip.mp4`), never backslashes.
 - After generating images (`public/images/<slug>/`) or AI videos (`public/videos/<slug>/`), run `node scripts/sync-media.mjs --episode <slug>` and `npx tsc --noEmit`, then commit and push your changes back to GitHub so the user can pull and render locally.
+
+## Updated Visual Rules (No Modern Tech UI / No Wikimedia Guesswork)
+- Do NOT run Wikimedia search (`fetch-images.mjs`) when Muse AI is generating episode assets.
+- Do NOT spawn stickman NPCs unless requested.
+- Prefer `parallaxPainting` (2.5D depth parallax with `badgeText` crimson+gold callouts), `aiVideo`, `mapHud`, `paintingChart`, `empireCollage`, `tacticalBattle`, and sparse `voxPaper` (`<=15%`).

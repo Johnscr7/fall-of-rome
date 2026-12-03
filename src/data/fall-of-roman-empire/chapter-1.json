@@ -721,15 +721,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 145,
       "x": 3762,
       "y": 200,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b1-night.jpg",
+      "placeholder": "SIXTEEN-YEAR-OLD BOY SITS SILENT",
       "caption": "SIXTEEN-YEAR-OLD BOY SITS SILENT",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -790,15 +792,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 357,
       "x": 2605,
       "y": 1068,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b11-burning-walls.jpg",
+      "placeholder": "SHOULDERS RESTS IMPERIAL PURPLE",
       "caption": "SHOULDERS RESTS IMPERIAL PURPLE",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1040,22 +1044,24 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 862,
       "x": 3761,
       "y": 1869,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b14-leaves-quiet-villa.jpg",
+      "placeholder": "GENERAL SIMPLY TELLS BOY",
       "caption": "GENERAL SIMPLY TELLS BOY",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
       "startFrame": 872,
       "x": 3761,
       "y": 1821,
-      "text": "GENERAL SIMPLY TELLS BOY",
+      "text": "GENERAL SIMPLY TELLS",
       "variant": "redPill",
       "fontSize": 19,
       "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
@@ -1300,15 +1306,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 1453,
       "x": 1370,
       "y": 3476,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b15-one-signature-wester.jpg",
+      "placeholder": "ROME 117 AD",
       "caption": "ROME 117 AD",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1572,15 +1580,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2049,
       "x": 240,
       "y": 4310,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b17-go-back.jpg",
+      "placeholder": "FEED MILLION CITIZENS ROME",
       "caption": "FEED MILLION CITIZENS ROME",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1832,15 +1842,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2491,
       "x": 2594,
       "y": 5951,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b19-emperor-trajan-empir.jpg",
+      "placeholder": "LOOKS INVINCIBLE",
       "caption": "LOOKS INVINCIBLE",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -2042,15 +2054,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2950,
       "x": 2555,
       "y": 6799,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch1-b2-september-476-ad.jpg",
+      "placeholder": "HALF CENTURY TWENTY-SIX DIFFERENT",
       "caption": "HALF CENTURY TWENTY-SIX DIFFERENT",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -4481,32 +4495,30 @@
   ],
   "scenes": [
     {
-      "type": "fullscreen3d",
+      "type": "mapHud",
       "startFrame": 30,
       "endFrame": 105,
-      "mode": "globe",
-      "title": "SEPTEMBER 476 AD",
-      "focusLon": 12.49,
-      "focusLat": 41.9,
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "ITALY",
-          "lon": 12.56,
-          "lat": 41.87
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
+      "title": "FALL OF ROME",
+      "statTitle": "WESTERN EMPIRE",
+      "statBig": "476 AD",
+      "image": "images/fall-of-roman-empire/ch1-b1-night.jpg",
+      "center": [
+        14,
+        42
       ],
-      "palette": "ocean",
-      "variant": "crown"
+      "arrows": [
+        {
+          "from": [
+            10.4,
+            48
+          ],
+          "to": [
+            12.2,
+            44.4
+          ],
+          "label": "476 AD: RAVENNA"
+        }
+      ]
     },
     {
       "startFrame": 155,
@@ -4518,23 +4530,28 @@
       "headline": "A sixteen-year-old boy sits on a silent throne."
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 641,
       "endFrame": 716,
-      "layout": "duel",
-      "headline": "Heavy boots echo through the dark.",
-      "leftLabel": "ROMULUS",
-      "rightLabel": "ODOACER",
-      "prop": "crown",
-      "mood": "storm"
+      "image": "images/fall-of-roman-empire/ch1-b1-night.jpg",
+      "badgeText": "ROMULUS",
+      "subBadgeText": "Heavy boots echo through the dark.",
+      "framed": false,
+      "cameraMove": "pushIn",
+      "particles": "embers"
     },
     {
+      "type": "legacyEmbers",
       "startFrame": 773,
       "endFrame": 848,
-      "type": "fullBleed",
+      "title": "LEGACY OF ROME",
       "image": "images/fall-of-roman-empire/ch1-b8-across-stone-courtya.jpg",
-      "quote": "There is no epic battle. No burning walls.",
-      "label": "RAVENNA, 476 AD"
+      "bullets": [
+        "LAW & ARCHITECTURE",
+        "LATIN & CULTURE",
+        "DIVIDED CONTINENT"
+      ],
+      "bannerText": "THE ETERNAL CITY"
     },
     {
       "startFrame": 1053,
@@ -4663,16 +4680,48 @@
           "value": 1,
           "max": 50
         }
+      ],
+      "variant": "tornPaper",
+      "image": "images/fall-of-roman-empire/ch1-b21-germany-deserts-egyp.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
+        }
       ]
     },
     {
       "type": "fullscreen3d",
       "startFrame": 1964,
       "endFrame": 2049,
-      "mode": "artifact",
+      "mode": "globe",
       "title": "CARTHAGE",
-      "focusLon": 10.32,
-      "focusLat": 36.85,
+      "focusLon": 12.49,
+      "focusLat": 41.9,
       "cities": [
         {
           "name": "CARTHAGE",
@@ -4684,13 +4733,12 @@
       "variant": "crown"
     },
     {
-      "type": "splitScreen",
+      "type": "paintingChart",
       "startFrame": 2123,
       "endFrame": 2198,
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "For two centuries, the world knows the",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "TURNING POINT"
+      "title": "THE OLD ORDER",
+      "subtitle": "For two centuries, the world knows the",
+      "image": "images/fall-of-roman-empire/ch1-b29-looks-permanent.jpg"
     },
     {
       "startFrame": 2321,
@@ -4727,6 +4775,38 @@
           "label": "YEARS OF CHAOS",
           "value": 50,
           "max": 100
+        }
+      ],
+      "variant": "processFlow",
+      "image": "images/fall-of-roman-empire/ch1-b33-emperors-longer-die.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
         }
       ]
     }

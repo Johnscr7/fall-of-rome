@@ -1,3 +1,4 @@
+import { VoxCollageProps, VoxCollageScene } from './VoxCollageScene';
 import React from 'react';
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Video } from '@remotion/media';
@@ -5,7 +6,7 @@ import { COLORS, FONTS } from './EvidenceKit';
 import { ArtifactPedestal3D, ArtifactVariant, GlobeArc, GlobeArcs3D, GlobeCity, LowPolyTerrain3D, TerrainPalette } from './ThreeDScenes';
 
 export type FullscreenScene =
-  | { type: 'voxPaper'; startFrame: number; endFrame: number; kicker: string; headline: string; highlightWord?: string; bars?: { label: string; value: number; max: number }[] }
+  | VoxCollageProps
   | { type: 'splitScreen'; startFrame: number; endFrame: number; leftTitle: string; leftSub: string; rightTitle: string; rightSub: string }
   | { type: 'newspaper'; startFrame: number; endFrame: number; masthead?: string; dateLine: string; headline: string; subhead: string }
   | { type: 'fullBleed'; startFrame: number; endFrame: number; image?: string; quote: string; label?: string }
@@ -30,7 +31,7 @@ export const MultiStyleSceneLayer: React.FC<{ scene: FullscreenScene }> = ({ sce
     return (
       <AbsoluteFill style={{ background: '#080706', opacity, zIndex: 40 }}>
         {scene.video ? (
-          <Video src={staticFile(scene.video)} muted style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${push})` }} />
+          <Video src={staticFile(scene.video)} muted objectFit="cover" style={{ width: '100%', height: '100%', transform: `scale(${push})` }} />
         ) : scene.fallbackImage && !imgErr ? (
           <Img src={staticFile(scene.fallbackImage)} maxRetries={0} onError={() => setImgErr(true)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(112%) brightness(75%)', transform: `scale(${push})` }} />
         ) : null}
@@ -59,42 +60,7 @@ export const MultiStyleSceneLayer: React.FC<{ scene: FullscreenScene }> = ({ sce
   }
 
   if (scene.type === 'voxPaper') {
-    const wipe = interpolate(local, [10, 26], [0, 100], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-    const slide = spring({ frame: local, fps, config: { damping: 16, stiffness: 140 } });
-    const ty = interpolate(slide, [0, 1], [35, 0]);
-    return (
-      <AbsoluteFill style={{ background: 'radial-gradient(circle at 50% 35%, #f7f2e7 0%, #e5dac3 100%)', opacity, padding: '90px 120px', justifyContent: 'center', zIndex: 40 }}>
-        <div style={{ transform: `translateY(${ty}px)`, maxWidth: 1500 }}>
-          <div style={{ display: 'inline-block', background: '#14110e', color: '#f7d002', fontFamily: FONTS.mono, fontWeight: 700, fontSize: 22, padding: '6px 14px', letterSpacing: '0.1em', marginBottom: 24 }}>
-            {scene.kicker}
-          </div>
-          <div style={{ fontFamily: FONTS.serif, fontSize: width > height ? 74 : 56, fontWeight: 900, color: '#171411', lineHeight: 1.12, position: 'relative' }}>
-            {scene.headline}
-          </div>
-          {scene.highlightWord && (
-            <div style={{ position: 'relative', display: 'inline-block', marginTop: 22, padding: '6px 16px', fontFamily: FONTS.serif, fontWeight: 900, fontSize: 44, color: '#14110e' }}>
-              <div style={{ position: 'absolute', inset: 0, width: `${wipe}%`, background: '#f7d002', zIndex: -1 }} />
-              {scene.highlightWord}
-            </div>
-          )}
-          {scene.bars && scene.bars.length > 0 && (
-            <div style={{ marginTop: 42, display: 'grid', gap: 18, maxWidth: 960 }}>
-              {scene.bars.map((b, i) => {
-                const bw = interpolate(local, [16 + i * 8, 42 + i * 8], [0, Math.min(100, (b.value / Math.max(1, b.max)) * 100)], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-                return (
-                  <div key={b.label}>
-                    <div style={{ fontFamily: FONTS.mono, fontSize: 18, fontWeight: 700, color: '#2b241d', marginBottom: 6 }}>{b.label}</div>
-                    <div style={{ height: 26, background: 'rgba(20,17,14,0.12)', width: '100%' }}>
-                      <div style={{ height: '100%', width: `${bw}%`, background: i === 0 ? COLORS.crimson : '#1e1a16' }} />
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </div>
-      </AbsoluteFill>
-    );
+    return <VoxCollageScene scene={scene} />;
   }
 
   if (scene.type === 'splitScreen') {

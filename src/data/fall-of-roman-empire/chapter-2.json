@@ -699,15 +699,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 264,
       "x": 3732,
       "y": 199,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch2-b11-tries-save-crumbling.jpg",
+      "placeholder": "WATER DOWN SILVER COIN",
       "caption": "WATER DOWN SILVER COIN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -768,15 +770,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 442,
       "x": 2599,
       "y": 1020,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch2-b13-splits-administratio.jpg",
+      "placeholder": "MOSTLY CHEAP COPPER THIN",
       "caption": "MOSTLY CHEAP COPPER THIN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1579,15 +1583,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2261,
       "x": 189,
       "y": 4290,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch2-b17-strong-stone-walls.jpg",
+      "placeholder": "SUDDENLY TERRIFYING FORCE ASIAN",
       "caption": "SUDDENLY TERRIFYING FORCE ASIAN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1793,22 +1799,24 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2872,
       "x": 2586,
       "y": 5928,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch2-b19-gets-poorer-half.jpg",
+      "placeholder": "TAKE CHILDREN EXCHANGE DOG",
       "caption": "TAKE CHILDREN EXCHANGE DOG",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
       "startFrame": 2882,
       "x": 2586,
       "y": 5880,
-      "text": "TAKE CHILDREN EXCHANGE DOG",
+      "text": "TAKE CHILDREN EXCHANGE",
       "variant": "redPill",
       "fontSize": 19,
       "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
@@ -4234,6 +4242,38 @@
           "value": 5,
           "max": 100
         }
+      ],
+      "variant": "tornPaper",
+      "image": "images/fall-of-roman-empire/ch2-b13-splits-administratio.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
+        }
       ]
     },
     {
@@ -4246,17 +4286,14 @@
       "rightLabel": "DEBASED COIN"
     },
     {
+      "type": "empireCollage",
       "startFrame": 1083,
       "endFrame": 1175,
-      "type": "empireMap",
+      "title": "ONE EMPIRE BECOMES TWO",
       "center": [
         20,
         42
       ],
-      "scale": 900,
-      "yearLabel": "395 AD",
-      "empireTitle": "ONE EMPIRE BECOMES TWO",
-      "statBadge": "WEST / EAST — UNEQUAL BROTHERS",
       "highlights": [
         {
           "match": "Italy",
@@ -4287,22 +4324,10 @@
           "color": "#f7d002"
         }
       ],
-      "cities": [
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        },
-        {
-          "name": "CONSTANTINOPLE",
-          "lon": 28.97,
-          "lat": 41.01
-        },
-        {
-          "name": "RAVENNA",
-          "lon": 12.2,
-          "lat": 44.41
-        }
+      "images": [
+        "images/fall-of-roman-empire/ch2-b11-tries-save-crumbling.jpg",
+        "images/fall-of-roman-empire/ch2-b13-splits-administratio.jpg",
+        "images/fall-of-roman-empire/ch2-b17-strong-stone-walls.jpg"
       ]
     },
     {
@@ -4324,32 +4349,36 @@
       "variant": "crown"
     },
     {
+      "type": "paintingChart",
       "startFrame": 1689,
       "endFrame": 1805,
-      "type": "splitScreen",
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "One man rules a continent from a single city.",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "Diocletian splits the administration."
+      "title": "THE OLD ORDER",
+      "subtitle": "One man rules a continent from a single city.",
+      "image": "images/fall-of-roman-empire/ch2-b20-one-empire-becomes.jpg"
     },
     {
+      "type": "legacyEmbers",
       "startFrame": 2034,
       "endFrame": 2109,
-      "type": "fullBleed",
+      "title": "LEGACY OF ROME",
       "image": "images/fall-of-roman-empire/ch2-b27-tens-thousands-goths.jpg",
-      "quote": "For generations, Germanic tribes lived outside Roman borders.",
-      "label": "BEYOND THE FRONTIER"
+      "bullets": [
+        "LAW & ARCHITECTURE",
+        "LATIN & CULTURE",
+        "DIVIDED CONTINENT"
+      ],
+      "bannerText": "THE ETERNAL CITY"
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 2160,
       "endFrame": 2261,
-      "layout": "march",
-      "headline": "They were warriors, farmers, and fierce rivals",
-      "leftLabel": "GERMANIC TRIBES",
-      "rightLabel": "ROME",
-      "prop": "flag",
-      "mood": "ember"
+      "image": "images/fall-of-roman-empire/ch2-b11-tries-save-crumbling.jpg",
+      "badgeText": "GERMANIC TRIBES",
+      "subBadgeText": "They were warriors, farmers, and fierce rivals",
+      "framed": true,
+      "cameraMove": "panRight",
+      "particles": "embers"
     },
     {
       "startFrame": 2409,
@@ -4361,15 +4390,15 @@
       "headline": "The Huns sweep across Russia and eastern Europe."
     },
     {
+      "type": "parallaxPainting",
       "startFrame": 2652,
       "endFrame": 2727,
-      "type": "stickman",
-      "layout": "march",
-      "headline": "Tens of thousands of Goths arrive at the Danube",
-      "leftLabel": "GOTHS",
-      "rightLabel": "ROME",
-      "prop": "flag",
-      "mood": "ember"
+      "image": "images/fall-of-roman-empire/ch2-b13-splits-administratio.jpg",
+      "badgeText": "GOTHS",
+      "subBadgeText": "Tens of thousands of Goths arrive at the Danube",
+      "framed": true,
+      "cameraMove": "dollyZoom",
+      "particles": "embers"
     },
     {
       "startFrame": 2799,

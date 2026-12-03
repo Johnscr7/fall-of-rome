@@ -769,15 +769,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 469,
       "x": 2583,
       "y": 1052,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch3-b11-illusion-shatters-au.jpg",
+      "placeholder": "POURING STRAIGHT FRANCE SPAIN",
       "caption": "POURING STRAIGHT FRANCE SPAIN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1016,7 +1018,7 @@
       "startFrame": 962,
       "x": 2546,
       "y": 1787,
-      "text": "410 | ILLUSION SHATTERS AUGUST 24",
+      "text": "410 | ILLUSION SHATTERS AUGUST",
       "variant": "blackPill",
       "fontSize": 19,
       "sfx": "audio/keyboard-typing-5997.mp3"
@@ -1247,15 +1249,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 1604,
       "x": 206,
       "y": 3470,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch3-b13-inside-starvation-fo.jpg",
+      "placeholder": "FORUMS STRIPPING GOLD SILVER",
       "caption": "FORUMS STRIPPING GOLD SILVER",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1446,7 +1450,7 @@
       "startFrame": 2118,
       "x": 2610,
       "y": 4238,
-      "text": "ACROSS MEDITERRANEAN SEA FAR",
+      "text": "ACROSS MEDITERRANEAN",
       "variant": "redPill",
       "fontSize": 19,
       "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
@@ -1500,15 +1504,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2294,
       "x": 228,
       "y": 4310,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch3-b15-rome-betrayed.jpg",
+      "placeholder": "SEIZE CARTHAGE 439 AD",
       "caption": "SEIZE CARTHAGE 439 AD",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1640,15 +1646,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2612,
       "x": 3730,
       "y": 5143,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch3-b18-citizens-watch-disbe.jpg",
+      "placeholder": "AFRICAN GOLD WESTERN ARMY",
       "caption": "AFRICAN GOLD WESTERN ARMY",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -1709,15 +1717,17 @@
       "sag": 75
     },
     {
-      "type": "artifact3d",
+      "type": "polaroid",
       "startFrame": 2801,
       "x": 2550,
       "y": 5951,
-      "width": 540,
-      "height": 410,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.4,
+      "image": "images/fall-of-roman-empire/ch3-b19-news-reaches-jerome.jpg",
+      "placeholder": "INSTEAD EMPERORS HIRE BARBARIAN",
       "caption": "INSTEAD EMPERORS HIRE BARBARIAN",
-      "variant": "crown",
-      "sfx": "audio/Gears 1.wav"
+      "sfx": "audio/Cam shutter 1.wav"
     },
     {
       "type": "label",
@@ -4308,24 +4318,23 @@
       ]
     },
     {
+      "type": "paintingChart",
       "startFrame": 723,
       "endFrame": 819,
-      "type": "splitScreen",
-      "leftTitle": "THE OLD ORDER",
-      "leftSub": "Legions guard Britain and the distant provinces.",
-      "rightTitle": "THE NEW FORCE",
-      "rightSub": "Legions pull back to defend Italy."
+      "title": "THE OLD ORDER",
+      "subtitle": "Legions guard Britain and the distant provinces.",
+      "image": "images/fall-of-roman-empire/ch3-b18-citizens-watch-disbe.jpg"
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 1087,
       "endFrame": 1162,
-      "layout": "lone",
-      "headline": "Rome pulls back legions from Britain to defend Italy.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "sword",
-      "mood": "storm"
+      "image": "images/fall-of-roman-empire/ch3-b11-illusion-shatters-au.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "Rome pulls back legions from Britain to defend I",
+      "framed": false,
+      "cameraMove": "panRight",
+      "particles": "embers"
     },
     {
       "startFrame": 1319,
@@ -4376,15 +4385,15 @@
       ]
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 1475,
       "endFrame": 1550,
-      "layout": "march",
-      "headline": "Visigoth warriors march through palaces, temples, and forums.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "flag",
-      "mood": "ember"
+      "image": "images/fall-of-roman-empire/ch3-b13-inside-starvation-fo.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "Visigoth warriors march through palaces, temples",
+      "framed": false,
+      "cameraMove": "dollyZoom",
+      "particles": "embers"
     },
     {
       "startFrame": 1604,
@@ -4440,20 +4449,49 @@
           "value": 3,
           "max": 45
         }
+      ],
+      "variant": "tornPaper",
+      "image": "images/fall-of-roman-empire/ch3-b27-african-wheat-italy.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
+        }
       ]
     },
     {
+      "type": "empireCollage",
       "startFrame": 2294,
       "endFrame": 2369,
-      "type": "empireMap",
+      "title": "CARTHAGE FALLS",
       "center": [
         12,
         38
       ],
-      "scale": 1000,
-      "yearLabel": "439 AD",
-      "empireTitle": "CARTHAGE FALLS",
-      "statBadge": "ROME LOSES ITS GRAIN FLEET",
       "highlights": [
         {
           "match": "Tunisia",
@@ -4468,18 +4506,6 @@
           "color": "#c62828"
         }
       ],
-      "cities": [
-        {
-          "name": "CARTHAGE",
-          "lon": 10.32,
-          "lat": 36.85
-        },
-        {
-          "name": "ROME",
-          "lon": 12.49,
-          "lat": 41.9
-        }
-      ],
       "arrows": [
         {
           "from": [
@@ -4492,6 +4518,11 @@
           ],
           "color": "#c62828"
         }
+      ],
+      "images": [
+        "images/fall-of-roman-empire/ch3-b11-illusion-shatters-au.jpg",
+        "images/fall-of-roman-empire/ch3-b13-inside-starvation-fo.jpg",
+        "images/fall-of-roman-empire/ch3-b15-rome-betrayed.jpg"
       ]
     },
     {
@@ -4512,26 +4543,63 @@
           "value": 45,
           "max": 100
         }
+      ],
+      "variant": "processFlow",
+      "image": "images/fall-of-roman-empire/ch3-b3-comes-winter-406.jpg",
+      "steps": [
+        "EXPANSION",
+        "INFLATION",
+        "DIVISION",
+        "COLLAPSE"
+      ],
+      "cities": [
+        {
+          "name": "Rome",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "Constantinople",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            28.97,
+            41.01
+          ],
+          "to": [
+            12.49,
+            41.9
+          ]
+        }
       ]
     },
     {
-      "type": "stickman",
+      "type": "parallaxPainting",
       "startFrame": 2612,
       "endFrame": 2687,
-      "layout": "march",
-      "headline": "Emperors hire barbarian mercenaries to fight other barbarians.",
-      "leftLabel": "ROME",
-      "rightLabel": "RIVAL",
-      "prop": "sword",
-      "mood": "ember"
+      "image": "images/fall-of-roman-empire/ch3-b15-rome-betrayed.jpg",
+      "badgeText": "ROME",
+      "subBadgeText": "Emperors hire barbarian mercenaries to fight oth",
+      "framed": true,
+      "cameraMove": "panRight",
+      "particles": "embers"
     },
     {
+      "type": "legacyEmbers",
       "startFrame": 2811,
       "endFrame": 2916,
-      "type": "fullBleed",
+      "title": "LEGACY OF ROME",
       "image": "images/fall-of-roman-empire/ch3-b31-rome-defenders-longe.jpg",
-      "quote": "Rome's defenders are no longer Roman citizens.",
-      "label": "ROME, 440s AD"
+      "bullets": [
+        "LAW & ARCHITECTURE",
+        "LATIN & CULTURE",
+        "DIVIDED CONTINENT"
+      ],
+      "bannerText": "THE ETERNAL CITY"
     }
   ]
 }
