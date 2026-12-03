@@ -171,7 +171,7 @@ function buildLabelText(sentence) {
   const ym = sentence.match(/\b(1[0-9]{3}|20[0-2][0-9]|[1-9][0-9]{2})\b/);
   const w = extractMeaningfulWords(sentence).slice(0, 4).join(' ');
   const p = ym && !w.includes(ym[1]) ? `${ym[1]} | ` : '';
-  return `${p}${w}`.toUpperCase().slice(0, 34).trim() || 'ARCHIVE RECORD';
+  const words = `${p}${w}`.toUpperCase().split(/\s+/); let out = ''; for (const wd of words) { if ((out + ' ' + wd).trim().length <= 32) out = (out + ' ' + wd).trim(); else break; } return out || 'ARCHIVE RECORD';
 }
 
 function buildIndexCardData(sentence, startFrame) {

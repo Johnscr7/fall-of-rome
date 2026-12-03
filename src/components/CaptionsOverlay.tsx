@@ -40,7 +40,7 @@ const SubtitlePage: React.FC<{ page: TikTokPage }> = ({ page }) => {
               key={`${token.fromMs}-${idx}`}
               style={{
                 whiteSpace: 'pre',
-                color: active ? '#ffffff' : spoken ? COLORS.paper : 'rgba(234,226,207,0.65)',
+                color: active ? '#ffffff' : spoken ? COLORS.paper : '#f0e6d2',
                 backgroundColor: active ? COLORS.crimson : 'transparent',
                 padding: active ? '2px 4px' : 0,
               }}

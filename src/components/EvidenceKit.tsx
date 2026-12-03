@@ -301,7 +301,7 @@ export const Polaroid: React.FC<{
         left: x,
         top: y,
         width,
-        padding: '22px 22px 54px 22px',
+        padding: '14px 14px 44px 14px',
         background: COLORS.paper,
         boxShadow: '0 22px 48px rgba(0,0,0,0.72)',
         transform: `rotate(${tilt}deg) scale(${scale})`,

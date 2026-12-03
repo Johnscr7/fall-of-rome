@@ -220,7 +220,7 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const { camX, camY, zoom } = getCameraTransform(frame, episode.keyframes);
-  const closeZoom = zoom >= 0.6 ? Math.max(zoom, 1.18) : zoom;
+  const closeZoom = zoom >= 0.6 && zoom <= 0.92 ? 1.42 : zoom;
   const effZoom = height > width ? closeZoom * 0.72 : closeZoom;
   const musicSrc = episode.musicPath ? resolveAudioFile(episode.musicPath) : resolveAudioFile('audio/music.mp3');
   const voSrc = episode.voiceoverPath ? resolveAudioFile(episode.voiceoverPath) : staticFile('audio/voiceover.mp3');
@@ -542,7 +542,21 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
         })}
       </div>
       )}
-      {episode.scenes?.map((sc, idx) => sc.type === 'parallaxPainting' ? <ParallaxPaintingScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'stickman' ? <StickmanScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'tacticalBattle' ? <TacticalBattleScene key={`sc-${idx}`} scene={sc} /> : (sc.type === 'mapHud' || sc.type === 'paintingChart' || sc.type === 'empireCollage' || sc.type === 'legacyEmbers') ? <VoxHistoryHudScene key={`sc-${idx}`} scene={sc} /> : sc.type === 'empireMap' ? <EmpireMapScene key={`sc-${idx}`} scene={sc} /> : <MultiStyleSceneLayer key={`sc-${idx}`} scene={sc} />)}
+      {episode.scenes?.map((sc, idx) => {
+        switch (sc.type) {
+          case 'parallaxPainting': return <ParallaxPaintingScene key={`sc-${idx}`} scene={sc} />;
+          case 'stickman': return <StickmanScene key={`sc-${idx}`} scene={sc} />;
+          case 'tacticalBattle': return <TacticalBattleScene key={`sc-${idx}`} scene={sc} />;
+          case 'empireMap': return <EmpireMapScene key={`sc-${idx}`} scene={sc} />;
+          case 'mapHud':
+          case 'paintingChart':
+          case 'empireCollage':
+          case 'legacyEmbers':
+            return <VoxHistoryHudScene key={`sc-${idx}`} scene={sc} />;
+          default:
+            return <MultiStyleSceneLayer key={`sc-${idx}`} scene={sc} />;
+        }
+      })}
       <DocCinemaOverlay letterbox={episode.letterbox !== false} />
       <CaptionsOverlay captions={episode.captions} />
     </AbsoluteFill>
