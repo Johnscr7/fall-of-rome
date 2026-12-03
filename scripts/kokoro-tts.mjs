@@ -3,6 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { KokoroTTS } from 'kokoro-js';
 import { ensureDir, ROOT_DIR, runCmd, slugify } from './lib/env.mjs';
+import { recordVerifiedAsset } from './lib/asset-licenses.mjs';
 
 export const KOKORO_VOICES = [
   { id: 'bm_george', label: 'George (British Male - Documentary)' },
@@ -72,6 +73,16 @@ export async function generateKokoroVoiceover({ text, voice = 'bm_george', speed
       '-af', 'highpass=f=80,loudnorm=I=-14:TP=-1.0:LRA=11',
       '-ar', '48000', '-ac', '2', '-b:a', '192k', resolvedOut,
     ]);
+    const publicDir = path.join(ROOT_DIR, 'public');
+    const relativeOut = path.relative(publicDir, resolvedOut);
+    if (relativeOut && !relativeOut.startsWith('..') && !path.isAbsolute(relativeOut)) {
+      recordVerifiedAsset({
+        assetPath: `public/${relativeOut.replace(/\\/g, '/')}`,
+        sourceUrl: 'self-made://kokoro-js',
+        license: 'self-made',
+        attribution: 'Generated locally with Kokoro-82M-ONNX via kokoro-js.',
+      });
+    }
     log(`[Kokoro] Saved mastered voiceover: ${resolvedOut}`);
     return resolvedOut;
   } finally {

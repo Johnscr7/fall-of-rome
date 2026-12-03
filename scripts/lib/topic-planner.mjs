@@ -1,7 +1,4 @@
 import fs from 'node:fs';
-import { loadEnv } from './env.mjs';
-
-loadEnv();
 
 const USER_AGENT = 'FallOfRomeDocPipeline/1.0 (https://remotion.dev; local-automation)';
 
@@ -253,19 +250,9 @@ function buildZeroKeyStoryboard(topic, targetMinutes, research) {
       const entity = extractBeatEntity(narration, research.mainTitle, usedEntities);
       const cleanSection = /^overview$/i.test(sectionLabel) ? '' : sectionLabel;
       const headline = (entity || cleanSection || research.mainTitle).toUpperCase().slice(0, 28);
-      const imageQuery =
-        b === 0 && c === 0
-          ? `${research.mainTitle}`
-          : entity
-          ? `${research.mainTitle} ${entity}`
-          : cleanSection
-          ? `${research.mainTitle} ${cleanSection}`
-          : `${research.mainTitle} archive ${b + 1}`;
-
       const beat = {
         title: headline,
         narration,
-        imageQuery,
         caption: headline,
         label: years.length ? `${years[0]} • ${headline.slice(0, 18)}` : headline,
         stamp: b % 2 === 1 ? stampPool[(c + b) % stampPool.length] : undefined,
@@ -297,99 +284,6 @@ function buildZeroKeyStoryboard(topic, targetMinutes, research) {
   return { topic, title: research.mainTitle || topic, targetMinutes, chapters };
 }
 
-async function generatePlanWithLLM(topic, targetMinutes, research) {
-  const chaptersCount = Math.max(1, Math.round(targetMinutes / 2));
-  const summaryContext = research.sections
-    .slice(0, 10)
-    .map((s) => `## ${s.title}\n${s.text.slice(0, 600)}`)
-    .join('\n\n');
-
-  const coordsContext = research.coordinates.length
-    ? `Known coordinates:\n${research.coordinates.map((c) => `- ${c.name}: lon=${c.lon}, lat=${c.lat}`).join('\n')}`
-    : '';
-
-  const prompt = `You are a documentary director in the style of MagnatesMedia, ColdFusion, and Johnny Harris.
-Create a ${targetMinutes}-minute documentary plan for the topic: "${topic}".
-Split it into exactly ${chaptersCount} chapters (~2 minutes each, ~270-300 words per chapter).
-Each chapter MUST have 6 to 8 visual beats. Return ONLY valid JSON matching this schema:
-{
-  "topic": string,
-  "title": string,
-  "chapters": [
-    {
-      "chapterIndex": number,
-      "title": string,
-      "beats": [
-        {
-          "title": string,
-          "narration": string (35-55 words of punchy documentary voiceover),
-          "imageQuery": string (descriptive historical/archival search query for Wikimedia Commons),
-          "caption": string (short uppercase caption),
-          "label": string (short pill badge, e.g. "1943 • LOS ALAMOS"),
-          "stamp": string (optional, e.g. "TOP SECRET" or "COLLAPSE"),
-          "odometer": { "from": number, "to": number, "topLabel": string, "suffix": string } (optional),
-          "indexCard": { "title": string, "bullets": string[] } (optional, 3 concise uppercase bullets),
-          "map": {
-            "title": string,
-            "theme": "sepia" | "dark" | "blueprint",
-            "bounds": { "minLon": number, "maxLon": number, "minLat": number, "maxLat": number },
-            "cities": [{ "name": string, "lon": number, "lat": number, "role": "capital"|"primary"|"secondary", "pulse": boolean }],
-            "routes": [{ "from": [number, number], "to": [number, number], "style": "arrow"|"footsteps"|"train"|"flight"|"dashed", "label": string }]
-          } (optional, include on 1 beat per chapter when geography helps!)
-        }
-      ]
-    }
-  ]
-}
-
-Factual reference context:
-${summaryContext}
-${coordsContext}`;
-
-  if (process.env.OPENAI_API_KEY) {
-    const res = await fetch('https://api.openai.com/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        model: process.env.OPENAI_CHAT_MODEL || 'gpt-4o-mini',
-        response_format: { type: 'json_object' },
-        messages: [{ role: 'user', content: prompt }],
-        temperature: 0.7,
-      }),
-    });
-    if (res.ok) {
-      const data = await res.json();
-      const raw = data.choices?.[0]?.message?.content;
-      if (raw) return JSON.parse(raw);
-    }
-  }
-
-  if (process.env.GEMINI_API_KEY) {
-    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: { responseMimeType: 'application/json', temperature: 0.7 },
-        }),
-      }
-    );
-    if (res.ok) {
-      const data = await res.json();
-      const raw = data.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (raw) return JSON.parse(raw);
-    }
-  }
-
-  return null;
-}
-
 export async function createEpisodePlan({ topic, targetMinutes = 8, customPlanPath }) {
   if (customPlanPath) {
     return JSON.parse(fs.readFileSync(customPlanPath, 'utf8'));
@@ -400,17 +294,6 @@ export async function createEpisodePlan({ topic, targetMinutes = 8, customPlanPa
     sections: [],
     coordinates: [],
   }));
-
-  if (process.env.OPENAI_API_KEY || process.env.GEMINI_API_KEY) {
-    try {
-      const llmPlan = await generatePlanWithLLM(topic, targetMinutes, research);
-      if (llmPlan?.chapters?.length) {
-        return llmPlan;
-      }
-    } catch (err) {
-      console.warn(`LLM planner fallback to Wikipedia planner: ${err.message}`);
-    }
-  }
 
   return buildZeroKeyStoryboard(topic, targetMinutes, research);
 }

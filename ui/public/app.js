@@ -278,6 +278,8 @@ function setupDropZone(dropZone, fileInput, onFile) {
 document.addEventListener('DOMContentLoaded', () => {
   const titleInput = document.getElementById('title-input');
   const slugPreview = document.getElementById('slug-preview');
+  const formatSelect = document.getElementById('format-select');
+  const nicheSelect = document.getElementById('niche-select');
 
   const scriptDrop = document.getElementById('script-drop');
   const scriptFileInput = document.getElementById('script-file');
@@ -287,6 +289,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const voDrop = document.getElementById('vo-drop');
   const voFileInput = document.getElementById('vo-file');
   const voStatus = document.getElementById('vo-status');
+  const kokoroVoice = document.getElementById('kokoro-voice');
+  const kokoroBtn = document.getElementById('kokoro-tts-btn');
+  const kokoroStatus = document.getElementById('kokoro-status');
+  const kokoroLog = document.getElementById('kokoro-log');
 
   const srtFileInput = document.getElementById('srt-file');
   const srtStatus = document.getElementById('srt-status');
@@ -301,9 +307,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const generateLog = document.getElementById('generate-log');
 
   const resultsSection = document.getElementById('results-section');
-  const fetchImagesBtn = document.getElementById('fetch-images-btn');
-  const fetchImagesLog = document.getElementById('fetch-images-log');
-  const imageTodoEl = document.getElementById('image-todo');
+  const storyboardView = document.getElementById('storyboard-view');
+  const storyboardStatus = document.getElementById('storyboard-status');
+  const approveStoryboardBtn = document.getElementById('approve-storyboard-btn');
   const renderSection = document.getElementById('render-section');
   const previewBtn = document.getElementById('preview-btn');
   const renderBtn = document.getElementById('render-btn');
@@ -317,6 +323,10 @@ document.addEventListener('DOMContentLoaded', () => {
   let lastSrtFile = null;
   let uploadedSrtSlug = '';
   let activeEpisodeSlug = '';
+  let ttsSlug = '';
+  let ttsScriptText = '';
+  let storyboardApproved = false;
+  let storyboardData = null;
   let isBusy = false;
 
   const SFX_ROLES = [
@@ -326,7 +336,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { key: 'stamp', label: 'Rubber Stamps' },
     { key: 'click', label: 'Index Cards' },
     { key: 'scribble', label: 'Red Marker Circles' },
-    { key: 'gears', label: 'Odometers / 3D Artifacts' },
+    { key: 'gears', label: 'Odometers / mechanical transitions' },
     { key: 'riser', label: 'Chapter Outro Riser' },
   ];
 
@@ -335,6 +345,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateGenerateButton() {
     const hasTitle = Boolean(titleInput.value.trim()) && Boolean(getSlug());
     const hasScript = scriptText.value.trim().length > 0;
+    if (ttsSlug && ttsSlug !== getSlug()) {
+      voUploaded = false;
+      ttsSlug = '';
+      ttsScriptText = '';
+      setStatus(voStatus, 'Title changed after synthesis. Generate the local voiceover again.');
+    }
     generateBtn.disabled = isBusy || !(hasTitle && hasScript && voUploaded);
   }
 
@@ -343,6 +359,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const words = trimmed ? trimmed.split(/\s+/).length : 0;
     const mins = words === 0 ? 0 : Math.max(1, Math.round(words / 150));
     scriptStats.textContent = `${words} words · ~${mins} min`;
+    if (ttsScriptText && trimmed !== ttsScriptText) {
+      voUploaded = false;
+      ttsSlug = '';
+      ttsScriptText = '';
+      setStatus(voStatus, 'Script changed after synthesis. Generate the local voiceover again.');
+    }
     updateGenerateButton();
   }
 
@@ -446,7 +468,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const data = await res.json();
       const catalog = data.catalog || {};
       const musicTracks = Array.isArray(catalog.music) ? catalog.music : [];
-      const allFiles = Array.isArray(data.allFiles) ? data.allFiles : [];
 
       musicList.innerHTML = '';
 
@@ -495,8 +516,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const sfxPool = Object.entries(catalog)
         .filter(([k]) => k !== 'music')
         .flatMap(([, list]) => (Array.isArray(list) ? list : []));
-      const fallbackPool = sfxPool.length ? sfxPool : allFiles;
-
       for (const role of SFX_ROLES) {
         const row = document.createElement('div');
         row.style.cssText =
@@ -522,7 +541,7 @@ document.addEventListener('DOMContentLoaded', () => {
         autoOpt.textContent = preferred ? `Auto-rotate (${preferred.name})` : 'Auto-select';
         sel.appendChild(autoOpt);
 
-        const roleFiles = [...(catalog[role.key] || []), ...fallbackPool.filter((f) => !(catalog[role.key] || []).some((r) => r.file === f.file))];
+        const roleFiles = [...(catalog[role.key] || []), ...sfxPool.filter((f) => !(catalog[role.key] || []).some((r) => r.file === f.file))];
         roleFiles.forEach((f) => {
           const opt = document.createElement('option');
           opt.value = f.file;
@@ -559,15 +578,45 @@ document.addEventListener('DOMContentLoaded', () => {
     return { enabledCategories, categoryFiles };
   }
 
-  async function fetchImageTodo(slug) {
-    const res = await fetch(`/api/image-todo/${encodeURIComponent(slug)}`);
-    if (!res.ok) throw new Error(`Failed to fetch image TODO (${res.status})`);
-    const contentType = res.headers.get('content-type') || '';
-    if (contentType.includes('application/json')) {
-      const data = await res.json();
-      return data.markdown || data.content || data.todo || '';
-    }
-    return res.text();
+  function renderStoryboard(data) {
+    storyboardData = data;
+    storyboardApproved = false;
+    renderBtn.disabled = true;
+    approveStoryboardBtn.disabled = false;
+    if (formatSelect.querySelector(`option[value="${data.format}"]`)) formatSelect.value = data.format;
+    if (nicheSelect.querySelector(`option[value="${data.niche}"]`)) nicheSelect.value = data.niche;
+    const chapters = Array.isArray(data.chapters) ? data.chapters : [];
+    storyboardView.innerHTML = `
+      <p><strong>${escapeHtml(data.title || data.slug)}</strong> · ${escapeHtml(data.format || 'balanced')} · ${escapeHtml(data.niche || 'general')} · ${chapters.length} chapter(s)</p>
+      ${chapters.map((chapter) => `
+        <section class="storyboard-chapter">
+          <h3>${escapeHtml(chapter.title || `Chapter ${chapter.chapter}`)}</h3>
+          <small>${escapeHtml(String(chapter.durationSeconds ?? ''))} seconds</small>
+          <ul>${(chapter.scenes || []).map((scene) => `
+            <li><strong>${escapeHtml(scene.type)}</strong> · ${escapeHtml(scene.startSeconds)}s · ${escapeHtml(scene.title || 'Untitled visual')}</li>
+          `).join('')}</ul>
+        </section>
+      `).join('')}
+    `;
+    setStatus(storyboardStatus, 'Review the scene order and visual formats before approving the storyboard.');
+  }
+
+  async function loadStoryboard(slug) {
+    const res = await fetch(`/api/storyboard/${encodeURIComponent(slug)}`);
+    if (!res.ok) throw new Error(`Failed to load storyboard (${res.status})`);
+    renderStoryboard(await res.json());
+  }
+
+  async function loadKokoroVoices() {
+    const res = await fetch('/api/tts-voices');
+    if (!res.ok) throw new Error(`Failed to load Kokoro voices (${res.status})`);
+    const voices = await res.json();
+    kokoroVoice.replaceChildren(...voices.map((voice) => {
+      const option = document.createElement('option');
+      option.value = voice.id;
+      option.textContent = voice.label;
+      return option;
+    }));
   }
 
   async function loadEpisodeIntoView(slug) {
@@ -575,11 +624,13 @@ document.addEventListener('DOMContentLoaded', () => {
     titleInput.value = slug;
     slugPreview.textContent = slug;
     try {
-      const todoMd = await fetchImageTodo(slug);
-      imageTodoEl.innerHTML = renderMarkdown(todoMd);
+      await loadStoryboard(slug);
       resultsSection.hidden = false;
       renderSection.hidden = false;
     } catch {
+      storyboardData = null;
+      renderBtn.disabled = true;
+      approveStoryboardBtn.disabled = true;
       resultsSection.hidden = true;
     }
   }
@@ -629,6 +680,45 @@ document.addEventListener('DOMContentLoaded', () => {
     const slug = getSlug();
     slugPreview.textContent = slug || '-';
     updateGenerateButton();
+  });
+
+  approveStoryboardBtn.addEventListener('click', () => {
+    if (!storyboardData) return;
+    storyboardApproved = true;
+    approveStoryboardBtn.disabled = true;
+    renderBtn.disabled = false;
+    setStatus(storyboardStatus, 'Storyboard approved. Rendering is now enabled.', 'success');
+  });
+
+  kokoroBtn.addEventListener('click', async () => {
+    const slug = getSlug();
+    const text = scriptText.value.trim();
+    if (!slug || !text) {
+      setStatus(kokoroStatus, 'Enter an episode title and script before generating voiceover.', 'error');
+      return;
+    }
+    kokoroBtn.disabled = true;
+    generateLog.hidden = true;
+    try {
+      const { hadDone, hadError } = await streamSSE(
+        '/api/tts',
+        { slug, scriptText: text, voice: kokoroVoice.value },
+        kokoroLog
+      );
+      if (!hadDone || hadError) throw new Error('Kokoro synthesis failed; see the log above.');
+      voUploaded = true;
+      uploadedVoSlug = slug;
+      lastVoFile = null;
+      ttsSlug = slug;
+      ttsScriptText = text;
+      setStatus(voStatus, 'Locally generated Kokoro voiceover is ready and licensed as self-made.', 'success');
+      setStatus(kokoroStatus, 'Voiceover synthesized locally and mastered to -14 LUFS.', 'success');
+      updateGenerateButton();
+    } catch (err) {
+      setStatus(kokoroStatus, `Kokoro synthesis failed: ${err.message}`, 'error');
+    } finally {
+      kokoroBtn.disabled = false;
+    }
   });
 
   setupDropZone(scriptDrop, scriptFileInput, handleScriptFile);
@@ -681,6 +771,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const generatePayload = {
         slug,
         title: titleInput.value.trim(),
+        format: formatSelect.value,
+        niche: nicheSelect.value,
         sfxConfig: collectSfxConfig(),
         installWhisper: Boolean(whisperToggle.checked),
         ...(selectedMusic ? { music: selectedMusic } : {}),
@@ -690,10 +782,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (hadDone && !hadError) {
         activeEpisodeSlug = slug;
         try {
-          const todoMd = await fetchImageTodo(slug);
-          imageTodoEl.innerHTML = renderMarkdown(todoMd);
-        } catch (todoErr) {
-          imageTodoEl.innerHTML = `<p class="status error">${escapeHtml(todoErr.message)}</p>`;
+          await loadStoryboard(slug);
+        } catch (storyboardErr) {
+          storyboardView.innerHTML = `<p class="status error">${escapeHtml(storyboardErr.message)}</p>`;
         }
         resultsSection.hidden = false;
         renderSection.hidden = false;
@@ -706,20 +797,6 @@ document.addEventListener('DOMContentLoaded', () => {
     } finally {
       isBusy = false;
       updateGenerateButton();
-    }
-  });
-
-  fetchImagesBtn.addEventListener('click', async () => {
-    const slug = activeEpisodeSlug || getSlug();
-    if (!slug) return;
-    fetchImagesBtn.disabled = true;
-    try {
-      await streamSSE('/api/fetch-images', { slug }, fetchImagesLog);
-    } catch (err) {
-      fetchImagesLog.hidden = false;
-      fetchImagesLog.textContent += `\nError: ${err.message}\n`;
-    } finally {
-      fetchImagesBtn.disabled = false;
     }
   });
 
@@ -736,6 +813,10 @@ document.addEventListener('DOMContentLoaded', () => {
   renderBtn.addEventListener('click', async () => {
     const slug = activeEpisodeSlug || getSlug();
     if (!slug) return;
+    if (!storyboardApproved) {
+      setStatus(storyboardStatus, 'Approve the storyboard before rendering.', 'error');
+      return;
+    }
     renderBtn.disabled = true;
     try {
       await streamSSE('/api/render', { slug }, renderLog);
@@ -750,5 +831,6 @@ document.addEventListener('DOMContentLoaded', () => {
   updateScriptStats();
   checkWhisperStatus();
   loadAudioFiles();
+  loadKokoroVoices().catch((err) => setStatus(kokoroStatus, err.message, 'error'));
   loadEpisodes();
 });

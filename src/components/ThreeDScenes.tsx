@@ -108,7 +108,6 @@ export const GlobeArcs3D: React.FC<{
 );
 
 export type TerrainPalette = 'alpine' | 'desert' | 'ocean';
-export type ArtifactVariant = 'crown' | 'atom' | 'rocket' | 'monolith';
 
 const TERRAIN_COLORS: Record<TerrainPalette, { land: string; water: string }> = {
   alpine: { land: '#8f754e', water: '#1b3448' },
@@ -164,75 +163,5 @@ export const LowPolyTerrain3D: React.FC<{ width?: number; height?: number; start
 }) => (
   <ThreeCanvas width={width} height={height} camera={{ position: [0, 3.8, 6.4], fov: 38 }}>
     <LowPolyContent startFrame={startFrame} palette={palette} />
-  </ThreeCanvas>
-);
-
-const ArtifactContent: React.FC<{ startFrame: number; variant: ArtifactVariant }> = ({ startFrame, variant }) => {
-  const frame = useCurrentFrame();
-  const local = Math.max(0, frame - startFrame);
-  const spin = local * 0.025;
-  const explode = interpolate(local, [18, 55], [0, 0.5], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-
-  const dustGeo = useMemo(() => {
-    const pts: number[] = [];
-    for (let i = 0; i < 90; i++) pts.push(Math.sin(i * 4.1) * 2.5, ((i % 19) - 9) * 0.25, Math.cos(i * 2.7) * 2.5);
-    const g = new THREE.BufferGeometry();
-    g.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
-    return g;
-  }, []);
-
-  return (
-    <>
-      <color attach="background" args={['#100e0c']} />
-      <ambientLight intensity={0.35} />
-      <spotLight position={[2.5, 5, 3]} angle={0.5} penumbra={0.6} intensity={35} color="#ffd180" />
-      <pointLight position={[-3, 2, -2]} intensity={8} color="#c62828" />
-      <points geometry={dustGeo} rotation={[0, local * 0.004, 0]}><pointsMaterial size={0.035} color="#eae2cf" transparent opacity={0.45} /></points>
-      <group rotation={[0.18, spin, 0]}>
-        <mesh position={[0, -1.1, 0]}><cylinderGeometry args={[1.1, 1.25, 0.35, 32]} /><meshStandardMaterial color="#1f1b18" roughness={0.6} metalness={0.3} /></mesh>
-        {variant === 'crown' && (
-          <>
-            <mesh position={[0, -0.05 + explode * 0.2, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.72, 0.11, 16, 48]} /><meshStandardMaterial color="#d4af37" roughness={0.22} metalness={0.88} /></mesh>
-            {[0, 1, 2, 3, 4, 5].map((i) => {
-              const a = (i * Math.PI * 2) / 6;
-              return <mesh key={i} position={[Math.cos(a) * 0.72, 0.18 + explode * 0.55, Math.sin(a) * 0.72]}><coneGeometry args={[0.11, 0.36, 4]} /><meshStandardMaterial color="#d4af37" roughness={0.22} metalness={0.88} /></mesh>;
-            })}
-            <mesh position={[0, 0.22 + explode * 0.9, 0]}><octahedronGeometry args={[0.24, 0]} /><meshStandardMaterial color="#c62828" roughness={0.2} metalness={0.5} /></mesh>
-          </>
-        )}
-        {variant === 'atom' && (
-          <>
-            <mesh position={[0, 0.1, 0]}><sphereGeometry args={[0.28 + explode * 0.15, 24, 24]} /><meshStandardMaterial color="#ff7043" emissive="#c62828" emissiveIntensity={0.8} /></mesh>
-            {[[0.5, 0.4, 0], [-0.5, -0.4, 0.5], [1.1, 0.2, -0.4]].map((r, i) => (
-              <mesh key={i} position={[0, 0.1, 0]} rotation={r as [number, number, number]}><torusGeometry args={[0.9 + explode * 0.35, 0.035, 12, 64]} /><meshStandardMaterial color="#eae2cf" metalness={0.7} roughness={0.3} /></mesh>
-            ))}
-          </>
-        )}
-        {variant === 'rocket' && (
-          <>
-            <mesh position={[0, -0.1, 0]}><cylinderGeometry args={[0.22, 0.28, 1.35, 24]} /><meshStandardMaterial color="#e0ded8" metalness={0.6} roughness={0.35} /></mesh>
-            <mesh position={[0, 0.78 + explode * 0.45, 0]}><coneGeometry args={[0.22, 0.48, 24]} /><meshStandardMaterial color="#c62828" roughness={0.3} metalness={0.4} /></mesh>
-            {[0, 1, 2].map((i) => {
-              const a = (i * Math.PI * 2) / 3;
-              return <mesh key={i} position={[Math.cos(a) * 0.3, -0.58 - explode * 0.2, Math.sin(a) * 0.3]}><boxGeometry args={[0.08, 0.4, 0.26]} /><meshStandardMaterial color="#c62828" /></mesh>;
-            })}
-          </>
-        )}
-        {variant === 'monolith' && (
-          <>
-            <mesh position={[0, -0.05, 0]}><boxGeometry args={[0.52, 1.45, 0.52]} /><meshStandardMaterial color="#b8a274" flatShading roughness={0.85} /></mesh>
-            <mesh position={[0, 0.92 + explode * 0.45, 0]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[0.37, 0.45, 4]} /><meshStandardMaterial color="#d4af37" metalness={0.8} roughness={0.25} /></mesh>
-          </>
-        )}
-      </group>
-    </>
-  );
-};
-
-export const ArtifactPedestal3D: React.FC<{ width?: number; height?: number; startFrame?: number; variant?: ArtifactVariant }> = ({
-  width = 560, height = 430, startFrame = 0, variant = 'crown',
-}) => (
-  <ThreeCanvas width={width} height={height} camera={{ position: [0, 0.7, 4.1], fov: 36 }}>
-    <ArtifactContent startFrame={startFrame} variant={variant} />
   </ThreeCanvas>
 );

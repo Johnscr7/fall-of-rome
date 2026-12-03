@@ -9,5 +9,3 @@ tools/
 *.upload.*
 .DS_Store
 build/
-build/
-build/

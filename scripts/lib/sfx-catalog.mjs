@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { probeDurationSec, ROOT_DIR } from './env.mjs';
+import { ensureDir, probeDurationSec, ROOT_DIR } from './env.mjs';
+import { isAssetLicenseApproved } from './asset-licenses.mjs';
 
 const SFX_EXTS = new Set(['.mp3', '.wav', '.m4a', '.ogg']);
 
@@ -25,7 +26,8 @@ function classifyAudioFile(filename, durationSec) {
 
 export async function buildSfxCatalog() {
   const audioDir = path.join(ROOT_DIR, 'public', 'audio');
-  const cachePath = path.join(audioDir, '.sfx-catalog-cache.json');
+  const cachePath = path.join(ROOT_DIR, 'out', '.cache', 'audio-duration.json');
+  ensureDir(path.dirname(cachePath));
   let cache = {};
   if (fs.existsSync(cachePath)) {
     try {
@@ -55,6 +57,8 @@ export async function buildSfxCatalog() {
     if (!ent.isFile()) continue;
     const ext = path.extname(ent.name).toLowerCase();
     if (!SFX_EXTS.has(ext)) continue;
+    const assetPath = `audio/${ent.name}`;
+    if (!isAssetLicenseApproved(assetPath)) continue;
 
     const fullPath = path.join(audioDir, ent.name);
     const stat = fs.statSync(fullPath);
@@ -62,11 +66,8 @@ export async function buildSfxCatalog() {
 
     let dur = cache[cacheKey];
     if (typeof dur !== 'number') {
-      try {
-        dur = await probeDurationSec(fullPath);
-      } catch {
-        dur = 1.0;
-      }
+      dur = await probeDurationSec(fullPath);
+      if (!Number.isFinite(dur) || dur <= 0) throw new Error(`Could not read audio duration: ${fullPath}`);
       cache[cacheKey] = dur;
       cacheDirty = true;
     }
@@ -100,15 +101,15 @@ export async function buildSfxCatalog() {
   prefer(catalog.music, ['music.mp3']);
 
   const cursors = {};
-  const pick = (category, fallback = 'audio/click.mp3') => {
+  const pick = (category) => {
     const list = catalog[category]?.length ? catalog[category] : catalog.click;
-    if (!list.length) return fallback;
+    if (!list.length) return undefined;
     const idx = cursors[category] || 0;
     cursors[category] = idx + 1;
     return list[idx % list.length].file;
   };
 
-  const bgMusicFile = catalog.music[0]?.file || 'audio/music.mp3';
+  const bgMusicFile = catalog.music[0]?.file || '';
 
   return { catalog, pick, bgMusicFile };
 }

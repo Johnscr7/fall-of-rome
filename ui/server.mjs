@@ -5,6 +5,8 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { buildSfxCatalog } from '../scripts/lib/sfx-catalog.mjs';
 import { DEFAULT_WHISPER_MODEL, isWhisperReady } from '../scripts/process-voiceover.mjs';
+import { KOKORO_VOICES } from '../scripts/kokoro-tts.mjs';
+import { SUPPORTED_NICHES } from '../scripts/lib/scene-router.mjs';
 
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UI_PUBLIC_DIR = path.join(ROOT_DIR, 'ui', 'public');
@@ -261,13 +263,7 @@ function streamProcessSse(res, scriptArgs, onBeforeEnd) {
 
 async function handleAudioFiles(res) {
   const { catalog, bgMusicFile } = await buildSfxCatalog();
-  const rawFiles = fs.existsSync(AUDIO_DIR)
-    ? fs
-        .readdirSync(AUDIO_DIR, { withFileTypes: true })
-        .filter((d) => d.isFile() && AUDIO_EXTS.has(path.extname(d.name).toLowerCase()))
-        .map((d) => ({ file: `audio/${d.name}`, name: d.name }))
-    : [];
-  sendJson(res, 200, { catalog, bgMusicFile, allFiles: rawFiles });
+  sendJson(res, 200, { catalog, bgMusicFile });
 }
 
 async function handleUpload(req, res) {
@@ -378,6 +374,18 @@ async function handleGenerate(req, res) {
   if (typeof musicTrack === 'string' && musicTrack.trim()) {
     args.push('--music', musicTrack.trim());
   }
+  const format = String(payload.format || 'balanced');
+  if (!['balanced', 'campaign', 'portrait', 'systems', 'cinematic'].includes(format)) {
+    sendJson(res, 400, { error: 'format must be balanced, campaign, portrait, systems, or cinematic' });
+    return;
+  }
+  args.push('--format', format);
+  const niche = String(payload.niche || 'general');
+  if (!SUPPORTED_NICHES.includes(niche)) {
+    sendJson(res, 400, { error: `niche must be one of: ${SUPPORTED_NICHES.join(', ')}` });
+    return;
+  }
+  args.push('--niche', niche);
 
   let sfxConfigPath = null;
   if (payload.sfxConfig && typeof payload.sfxConfig === 'object') {
@@ -398,7 +406,7 @@ async function handleGenerate(req, res) {
   });
 }
 
-async function handleFetchImages(req, res) {
+async function handleTts(req, res) {
   let payload;
   try {
     const raw = await readBody(req);
@@ -409,12 +417,32 @@ async function handleFetchImages(req, res) {
   }
 
   const slug = sanitizeSlug(payload.slug);
-  if (!slug) {
-    sendJson(res, 400, { error: 'Valid slug is required' });
+  const scriptText = String(payload.scriptText || '').trim();
+  const voice = String(payload.voice || 'bm_george');
+  if (!slug || !scriptText) {
+    sendJson(res, 400, { error: 'Valid slug and non-empty scriptText are required' });
     return;
   }
-
-  streamProcessSse(res, [path.join(ROOT_DIR, 'scripts', 'fetch-images.mjs'), '--todo', slug]);
+  if (!KOKORO_VOICES.some((candidate) => candidate.id === voice)) {
+    sendJson(res, 400, { error: `Unknown Kokoro voice: ${voice}` });
+    return;
+  }
+  const scriptPath = path.join(DATA_DIR, slug, 'script.txt');
+  const outputPath = path.join(AUDIO_DIR, slug, 'voiceover.mp3');
+  fs.mkdirSync(path.dirname(scriptPath), { recursive: true });
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.writeFileSync(scriptPath, scriptText, 'utf8');
+  streamProcessSse(res, [
+    path.join(ROOT_DIR, 'scripts', 'kokoro-tts.mjs'),
+    '--script',
+    scriptPath,
+    '--slug',
+    slug,
+    '--voice',
+    voice,
+    '--out',
+    outputPath,
+  ]);
 }
 
 async function handleInstallWhisper(req, res) {
@@ -453,7 +481,7 @@ async function handleRender(req, res) {
 
 function handleOpenStudio(res) {
   if (!remotionStudioProc || remotionStudioProc.killed) {
-    remotionStudioProc = spawn('cmd.exe', ['/c', 'npm.cmd', 'run', 'dev'], {
+    remotionStudioProc = spawn(process.execPath, [path.join(ROOT_DIR, 'node_modules', '@remotion', 'cli', 'remotion-cli.js'), 'studio'], {
       cwd: ROOT_DIR,
       stdio: 'ignore',
       windowsHide: true,
@@ -465,21 +493,20 @@ function handleOpenStudio(res) {
   sendJson(res, 200, { url: 'http://localhost:3000' });
 }
 
-function handleImageTodo(res, rawSlug) {
+function handleStoryboard(res, rawSlug) {
   const slug = sanitizeSlug(decodeURIComponent(rawSlug));
   if (!slug) {
     sendJson(res, 400, { error: 'Valid slug is required' });
     return;
   }
 
-  const todoPath = path.join(DATA_DIR, slug, 'IMAGE_TODO.md');
-  if (!fs.existsSync(todoPath)) {
-    sendJson(res, 404, { error: `IMAGE_TODO.md not found for ${slug}` });
+  const storyboardPath = path.join(DATA_DIR, slug, 'storyboard.json');
+  if (!fs.existsSync(storyboardPath)) {
+    sendJson(res, 404, { error: `storyboard.json not found for ${slug}` });
     return;
   }
 
-  const content = fs.readFileSync(todoPath, 'utf8');
-  sendJson(res, 200, { content });
+  sendJson(res, 200, JSON.parse(fs.readFileSync(storyboardPath, 'utf8')));
 }
 
 function handleEpisodes(res) {
@@ -554,8 +581,12 @@ async function handler(req, res) {
       await handleGenerate(req, res);
       return;
     }
-    if (method === 'POST' && pathname === '/api/fetch-images') {
-      await handleFetchImages(req, res);
+    if (method === 'POST' && pathname === '/api/tts') {
+      await handleTts(req, res);
+      return;
+    }
+    if (method === 'GET' && pathname === '/api/tts-voices') {
+      sendJson(res, 200, KOKORO_VOICES);
       return;
     }
     if (method === 'POST' && pathname === '/api/open-studio') {
@@ -566,13 +597,13 @@ async function handler(req, res) {
       await handleRender(req, res);
       return;
     }
-    if (method === 'GET' && pathname.startsWith('/api/image-todo/')) {
-      const rawSlug = pathname.slice('/api/image-todo/'.length);
+    if (method === 'GET' && pathname.startsWith('/api/storyboard/')) {
+      const rawSlug = pathname.slice('/api/storyboard/'.length);
       if (!rawSlug || rawSlug.includes('/')) {
         sendJson(res, 404, { error: 'Not found' });
         return;
       }
-      handleImageTodo(res, rawSlug);
+      handleStoryboard(res, rawSlug);
       return;
     }
     if (method === 'GET' && pathname === '/api/episodes') {

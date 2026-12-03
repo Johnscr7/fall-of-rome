@@ -1,5 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
+import { spawn } from 'node:child_process';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 import { pathToFileURL } from 'node:url';
 import { parseSrt as remotionParseSrt } from '@remotion/captions';
 import {
@@ -28,16 +32,51 @@ export function isWhisperReady(model = DEFAULT_WHISPER_MODEL) {
   return fs.existsSync(getLocalWhisperExePath()) && fs.existsSync(getLocalModelPath(model));
 }
 
+async function installWhisperOnWindows() {
+  const url = WHISPER_VERSION === '1.5.5'
+    ? 'https://remotion-ffmpeg-binaries.s3.eu-central-1.amazonaws.com/whisper-bin-x64-1-5-5.zip'
+    : `https://github.com/ggerganov/whisper.cpp/releases/download/v${WHISPER_VERSION}/whisper-bin-x64.zip`;
+  const archivePath = path.join(os.tmpdir(), `whisper-bin-x64-${process.pid}.zip`);
+  const response = await fetch(url);
+  if (!response.ok || !response.body) {
+    throw new Error(`Whisper.cpp download failed with HTTP ${response.status}: ${url}`);
+  }
+
+  try {
+    await pipeline(Readable.fromWeb(response.body), fs.createWriteStream(archivePath));
+    ensureDir(WHISPER_DIR);
+    await new Promise((resolve, reject) => {
+      const child = spawn('tar.exe', ['-xf', archivePath, '-C', WHISPER_DIR], {
+        stdio: 'inherit',
+        windowsHide: true,
+      });
+      child.once('error', reject);
+      child.once('exit', (code) => {
+        if (code === 0) resolve();
+        else reject(new Error(`Whisper.cpp ZIP extraction with tar.exe failed with exit code ${code}.`));
+      });
+    });
+  } finally {
+    fs.rmSync(archivePath, { force: true });
+  }
+}
+
 export async function setupWhisper(model = DEFAULT_WHISPER_MODEL) {
   if (!fs.existsSync(getLocalWhisperExePath()) && fs.existsSync(WHISPER_DIR)) {
     fs.rmSync(WHISPER_DIR, { recursive: true, force: true });
   }
   console.log(`[Whisper] Installing whisper.cpp v${WHISPER_VERSION} to ${WHISPER_DIR}...`);
-  await installWhisperCpp({
-    to: WHISPER_DIR,
-    version: WHISPER_VERSION,
-    printOutput: true,
-  });
+  if (!fs.existsSync(getLocalWhisperExePath())) {
+    if (process.platform === 'win32') {
+      await installWhisperOnWindows();
+    } else {
+      await installWhisperCpp({
+        to: WHISPER_DIR,
+        version: WHISPER_VERSION,
+        printOutput: true,
+      });
+    }
+  }
   console.log(`[Whisper] Ensuring local model "${model}"...`);
   await downloadWhisperModel({
     model,

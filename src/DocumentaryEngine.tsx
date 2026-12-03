@@ -25,8 +25,6 @@ import {
 } from './components/GeoMap';
 import { CaptionsOverlay } from './components/CaptionsOverlay';
 import {
-  ArtifactPedestal3D,
-  ArtifactVariant,
   GlobeArc,
   GlobeArcs3D,
   GlobeCity,
@@ -41,6 +39,7 @@ import { TacticalBattleScene, TacticalBattleProps } from './components/TacticalB
 import { EmpireMapScene, EmpireMapProps } from './components/EmpireMapScene';
 import { VoxHistoryHudProps, VoxHistoryHudScene } from './components/VoxHistoryHudScene';
 import { ParallaxPaintingProps, ParallaxPaintingScene } from './components/ParallaxPaintingScene';
+import { assertEpisodeAssetsLicensed } from './lib/assetLicenses';
 
 export interface CameraKeyframe {
   frame: number;
@@ -219,12 +218,13 @@ const ThreeDCardFrame: React.FC<{
 export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
+  React.useMemo(() => assertEpisodeAssetsLicensed(episode), [episode]);
   const { camX, camY, zoom } = getCameraTransform(frame, episode.keyframes);
   const closeZoom = zoom >= 0.6 && zoom <= 0.92 ? 1.42 : zoom;
   const effZoom = height > width ? closeZoom * 0.72 : closeZoom;
-  const musicSrc = episode.musicPath ? resolveAudioFile(episode.musicPath) : resolveAudioFile('audio/music.mp3');
-  const voSrc = episode.voiceoverPath ? resolveAudioFile(episode.voiceoverPath) : staticFile('audio/voiceover.mp3');
-  const scribbleSrc = episode.scribbleSfx === '' ? null : resolveAudioFile(episode.scribbleSfx || 'audio/scribble.mp3');
+  const musicSrc = episode.musicPath ? resolveAudioFile(episode.musicPath) : null;
+  const voSrc = episode.voiceoverPath ? resolveAudioFile(episode.voiceoverPath) : null;
+  const scribbleSrc = episode.scribbleSfx ? resolveAudioFile(episode.scribbleSfx) : null;
   const hideBoard = Boolean(episode.scenes?.some((sc) => frame >= sc.startFrame + 8 && frame < sc.endFrame - 8));
   const halfW = width / 2 / Math.max(0.25, effZoom) + 600;
   const halfH = height / 2 / Math.max(0.25, effZoom) + 500;
@@ -238,8 +238,8 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
         overflow: 'hidden',
       }}
     >
-      {episode.musicPath !== '' && <Audio src={musicSrc} volume={episode.musicVolume ?? 0.28} loop />}
-      {episode.hasVoiceover && <Audio src={voSrc} />}
+      {musicSrc && <Audio src={musicSrc} volume={episode.musicVolume ?? 0.28} loop />}
+      {episode.hasVoiceover && voSrc && <Audio src={voSrc} />}
       {episode.keyframes.map((kf, idx) =>
         kf.sfx ? (
           <Sequence key={`kfsfx-${idx}`} from={Math.max(0, kf.frame)} durationInFrames={35}>
@@ -363,26 +363,6 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                     height={(item.height || 620) - 62}
                     startFrame={sf}
                   /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D TERRAIN ARCHIVE]</div>}
-                </ThreeDCardFrame>
-              );
-            case 'artifact3d':
-              return (
-                <ThreeDCardFrame
-                  key={idx}
-                  x={item.x ?? 0}
-                  y={item.y ?? 0}
-                  width={item.width || 560}
-                  height={item.height || 430}
-                  caption={item.caption || '3D ARTIFACT RECONSTRUCTION'}
-                  startFrame={sf}
-                  tilt={item.tilt ?? 1.4}
-                >
-                  {effZoom >= 0.58 ? <ArtifactPedestal3D
-                    variant={item.variant as ArtifactVariant | undefined}
-                    width={(item.width || 560) - 32}
-                    height={(item.height || 430) - 62}
-                    startFrame={sf}
-                  /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D ARTIFACT]</div>}
                 </ThreeDCardFrame>
               );
             case 'geomap':

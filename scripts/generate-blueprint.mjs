@@ -3,7 +3,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT_DIR, slugify, ensureDir, probeDurationSec, runCmd } from './lib/env.mjs';
 import { buildSfxCatalog } from './lib/sfx-catalog.mjs';
-import { applyMultiStyleDirector, detectTopicProfile, directSentenceBeat } from './lib/story-director.mjs';
+import { detectTopicProfile, directSentenceBeat } from './lib/story-director.mjs';
+import { getAssetLicenseEntry, isAssetLicenseApproved, recordVerifiedAsset } from './lib/asset-licenses.mjs';
+import { normalizeNiche, routeChapterScenes } from './lib/scene-router.mjs';
 import { processVoiceover } from './process-voiceover.mjs';
 
 const ZOOM_CYCLE = [0.76, 0.84, 0.72, 0.88];
@@ -250,10 +252,9 @@ function alignSentencesToCaptions(sentences, captions, totalDurationMs) {
 
 const msToFrame = (ms, fps) => Math.max(0, Math.round((ms / 1000) * fps));
 const rand = (min, max) => min + Math.random() * (max - min);
-const escMd = (t) => String(t || '').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim();
 const normMusic = (m) =>
   !m
-    ? 'audio/music.mp3'
+    ? ''
     : String(m)
         .replace(/\\/g, '/')
         .replace(/^public\//, '')
@@ -267,7 +268,13 @@ function createSfxPicker(sfxCatalog, sfxConfig) {
       if (enabled && enabled[category] === false) return undefined;
       if (assigned && assigned[category]) {
         const chosen = String(assigned[category]).trim();
-        if (chosen) return chosen.startsWith('audio/') ? chosen : `audio/${chosen}`;
+        if (chosen) {
+          const normalized = chosen.startsWith('audio/') ? chosen : `audio/${chosen}`;
+          if (!isAssetLicenseApproved(normalized)) {
+            throw new Error(`Selected SFX is not verified in assets-license.json: public/${normalized}`);
+          }
+          return normalized;
+        }
       }
       return sfxCatalog.pick(category);
     },
@@ -303,12 +310,11 @@ export function syncGeneratedRegistry() {
 async function createDuckedMusic(bgRel, voPath, outDir, durSec) {
   if (!bgRel) return '';
   const bgAbs = path.join(ROOT_DIR, 'public', bgRel);
-  if (!fs.existsSync(bgAbs)) return bgRel;
+  if (!fs.existsSync(bgAbs)) throw new Error(`Verified background music file is missing: ${bgAbs}`);
   const out = path.join(outDir, 'music-ducked.mp3');
   const fade = Math.max(0.5, durSec - 1.5).toFixed(2);
   const filter = `[0:a]volume=0.32,afade=t=in:st=0:d=1.2,afade=t=out:st=${fade}:d=1.5[bg];[1:a]apad=whole_dur=${durSec.toFixed(2)}[vo];[bg][vo]sidechaincompress=threshold=0.025:ratio=6:attack=35:release=420:makeup=1[ducked]`;
-  try {
-    await runCmd('ffmpeg', [
+  await runCmd('ffmpeg', [
       '-y',
       '-stream_loop',
       '-1',
@@ -329,11 +335,8 @@ async function createDuckedMusic(bgRel, voPath, outDir, durSec) {
       '-b:a',
       '160k',
       out,
-    ]);
-    return path.relative(path.join(ROOT_DIR, 'public'), out).replace(/\\/g, '/');
-  } catch {
-    return bgRel;
-  }
+  ]);
+  return path.relative(path.join(ROOT_DIR, 'public'), out).replace(/\\/g, '/');
 }
 
 async function extractChapterAudio(fullPath, startSec, durSec, outMp3) {
@@ -368,9 +371,12 @@ export async function generateBlueprint({
   srtPath,
   musicTrack,
   sfxConfig,
+  format = 'balanced',
+  niche = 'general',
   installWhisper = false,
   fps = 30,
 }) {
+  const selectedNiche = normalizeNiche(niche);
   const episodeSlug = slugify(slug);
   const episodeTitle = titleCase(episodeSlug);
   const resolvedAudio = path.resolve(audioPath);
@@ -384,14 +390,17 @@ export async function generateBlueprint({
   const profile = detectTopicProfile(episodeTitle, scriptText);
   const sfxCatalog = await buildSfxCatalog();
   const sfx = createSfxPicker(sfxCatalog, sfxConfig);
-  const baseMusic = musicTrack === 'none' ? '' : normMusic(musicTrack || sfxCatalog.bgMusicFile);
+  const baseMusic = musicTrack === 'none' ? '' : normMusic(musicTrack);
+  if (baseMusic && !isAssetLicenseApproved(baseMusic)) {
+    throw new Error(`Selected music is not verified in assets-license.json: public/${baseMusic}`);
+  }
 
   const dataDir = path.join(ROOT_DIR, 'src', 'data', episodeSlug);
   ensureDir(dataDir);
   ensureDir(path.join(ROOT_DIR, 'public', 'images', episodeSlug));
 
   const chapterFiles = [];
-  const todoSections = [`# Image Requirements for ${episodeTitle}\n`];
+  const storyboardChapters = [];
   let totalDurationSec = 0;
 
   for (let i = 1; i <= numChapters; i++) {
@@ -417,6 +426,16 @@ export async function generateBlueprint({
       fps,
       installWhisper: installWhisper && i === 1,
     });
+    const sourceLicense = getAssetLicenseEntry(audioPath);
+    const chapterVoiceoverPath = `public/audio/${episodeSlug}/chapter-${i}/voiceover.mp3`;
+    if (sourceLicense?.status === 'verified') {
+      recordVerifiedAsset({
+        assetPath: chapterVoiceoverPath,
+        sourceUrl: sourceLicense.sourceUrl,
+        license: sourceLicense.license,
+        attribution: sourceLicense.attribution,
+      });
+    }
 
     const captions = JSON.parse(fs.readFileSync(path.join(chAudioDir, 'captions.json'), 'utf8'));
     const meta = JSON.parse(fs.readFileSync(path.join(chAudioDir, 'audio-meta.json'), 'utf8'));
@@ -428,7 +447,7 @@ export async function generateBlueprint({
 
     const items = [];
     const keyframes = [];
-    const todos = [];
+    const sceneCandidates = [];
     let prevCenter = null;
     let prevZoom = ZOOM_CYCLE[0];
     let prevStart = -1;
@@ -449,6 +468,7 @@ export async function generateBlueprint({
       const x = Math.round(col * 1180 + 180 + rand(0, 70));
       const y = Math.round(row * 820 + 180 + rand(0, 70));
       const tilt = Number(rand(-5, 5).toFixed(1));
+      let sceneImage;
       let cx = x + 280;
       let cy = y + 200;
 
@@ -500,20 +520,6 @@ export async function generateBlueprint({
         });
         cx = x + 460;
         cy = y + 280;
-      } else if (dir.mode === 'artifact3d') {
-        items.push({
-          type: 'artifact3d',
-          startFrame,
-          x,
-          y,
-          width: 540,
-          height: 410,
-          caption: buildLabelText(sent),
-          variant: dir.artifactVariant,
-          sfx: sfx.pick('gears'),
-        });
-        cx = x + 270;
-        cy = y + 205;
       } else if (dir.mode === 'indexCard') {
         const card = buildIndexCardData(sent, startFrame);
         items.push({
@@ -533,6 +539,9 @@ export async function generateBlueprint({
       } else {
         const relImage = `images/${episodeSlug}/ch${i}-b${beatNum}-${buildShortDesc(sent)}.jpg`;
         const subj = extractMeaningfulWords(sent).slice(0, 4).join(' ').toUpperCase().slice(0, 28) || 'ARCHIVE EVIDENCE';
+        const imagePath = path.join(ROOT_DIR, 'public', relImage);
+        const licensedImage = fs.existsSync(imagePath) && isAssetLicenseApproved(relImage);
+        if (licensedImage) sceneImage = relImage;
         items.push({
           type: 'polaroid',
           startFrame,
@@ -541,7 +550,7 @@ export async function generateBlueprint({
           width: 500,
           height: 360,
           tilt,
-          image: relImage,
+          ...(licensedImage ? { image: relImage } : {}),
           placeholder: subj,
           caption: subj,
           sfx: sfx.pick('shutter'),
@@ -549,13 +558,9 @@ export async function generateBlueprint({
         });
         cx = x + 250;
         cy = y + 180;
-        todos.push({
-          index: todos.length + 1,
-          filename: `public/${relImage}`,
-          spokenLine: sent,
-          imageNeeded: buildImageNeeded(sent),
-        });
       }
+
+      sceneCandidates.push({ text: sent, startFrame, ...(sceneImage ? { image: sceneImage } : {}) });
 
       items.push({
         type: 'label',
@@ -638,6 +643,13 @@ export async function generateBlueprint({
     }
 
     const scribbleChoice = sfx.pick('scribble');
+    const scenes = routeChapterScenes({
+      beats: sceneCandidates,
+      durationFrames: totalFrames,
+      fps,
+      format,
+      niche: selectedNiche,
+    });
     const chJsonPath = path.join(dataDir, `chapter-${i}.json`);
     fs.writeFileSync(
       chJsonPath,
@@ -645,6 +657,7 @@ export async function generateBlueprint({
         {
           id: `${episodeSlug}-ch${i}`,
           title: `${episodeTitle} - Chapter ${i}`,
+          niche: selectedNiche,
           chapterIndex: i,
           totalChapters: numChapters,
           fps,
@@ -657,6 +670,7 @@ export async function generateBlueprint({
           letterbox: true,
           keyframes,
           items,
+          scenes,
           captions,
         },
         null,
@@ -666,19 +680,33 @@ export async function generateBlueprint({
     );
 
     chapterFiles.push(path.relative(ROOT_DIR, chJsonPath).replace(/\\/g, '/'));
+    storyboardChapters.push({
+      chapter: i,
+      title: `${episodeTitle} - Chapter ${i}`,
+      durationSeconds: chDurSec,
+      scenes: scenes.map((scene) => ({
+        type: scene.type,
+        startSeconds: Number((scene.startFrame / fps).toFixed(2)),
+        durationSeconds: Number(((scene.endFrame - scene.startFrame) / fps).toFixed(2)),
+        title: scene.title || scene.headline || scene.empireTitle || scene.quote || scene.leftTitle || '',
+      })),
+    });
     totalDurationSec += chDurSec;
-
-    const rows = todos.length
-      ? todos.map((r) => `| ${r.index} | \`${r.filename}\` | "${escMd(r.spokenLine)}" | ${escMd(r.imageNeeded)} |`)
-      : ['| - | - | - | No polaroid images required |'];
-    todoSections.push(`## Chapter ${i}\n| # | Filename | Spoken Line | Image Needed |\n|---|----------|-------------|--------------|\n${rows.join('\n')}\n`);
   }
 
-  fs.writeFileSync(path.join(dataDir, 'IMAGE_TODO.md'), todoSections.join('\n'), 'utf8');
+  const storyboardPath = path.join(dataDir, 'storyboard.json');
+  fs.writeFileSync(
+    storyboardPath,
+    JSON.stringify({ version: 1, slug: episodeSlug, title: episodeTitle, format, niche: selectedNiche, reviewRequired: true, chapters: storyboardChapters }, null, 2),
+    'utf8'
+  );
   const manifest = {
     slug: episodeSlug,
     title: episodeTitle,
+    format,
+    niche: selectedNiche,
     chapters: chapterFiles,
+    storyboard: path.relative(ROOT_DIR, storyboardPath).replace(/\\/g, '/'),
     totalDurationSec: Number(totalDurationSec.toFixed(2)),
     createdAt: new Date().toISOString(),
   };
@@ -702,7 +730,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
   const audioPath = getArg('--audio');
   if (!slug || !scriptFile || !audioPath) {
     console.error(
-      'Usage: node scripts/generate-blueprint.mjs --slug <slug> --script <file> --audio <mp3> [--srt <srt>] [--music <track>] [--sfx-config <json>] [--install-whisper]'
+      'Usage: node scripts/generate-blueprint.mjs --slug <slug> --script <file> --audio <mp3> [--srt <srt>] [--music <track>] [--format balanced|campaign|portrait|systems|cinematic] [--niche general|military|geopolitical|biography|political|economy] [--sfx-config <json>] [--install-whisper]'
     );
     process.exit(1);
   }
@@ -717,6 +745,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
     audioPath,
     srtPath: getArg('--srt'),
     musicTrack: getArg('--music'),
+    format: getArg('--format') || 'balanced',
+    niche: getArg('--niche') || 'general',
     sfxConfig,
     installWhisper: hasFlag('--install-whisper'),
     fps: getArg('--fps') ? Number(getArg('--fps')) : 30,
