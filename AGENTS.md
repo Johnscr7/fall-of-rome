@@ -29,3 +29,8 @@
 - Do NOT run Wikimedia search (`fetch-images.mjs`) when Muse AI is generating episode assets.
 - Do NOT spawn stickman NPCs unless requested.
 - Prefer `parallaxPainting` (2.5D depth parallax with `badgeText` crimson+gold callouts), `aiVideo`, `mapHud`, `paintingChart`, `empireCollage`, `tacticalBattle`, and sparse `voxPaper` (`<=15%`).
+
+## Updated Visual Rules (No Modern Tech UI / No Wikimedia Guesswork)
+- Do NOT run Wikimedia search (`fetch-images.mjs`) when Muse AI is generating episode assets.
+- Do NOT spawn stickman NPCs unless requested.
+- Prefer `parallaxPainting` (2.5D depth parallax with `badgeText` crimson+gold callouts), `aiVideo`, `mapHud`, `paintingChart`, `empireCollage`, `tacticalBattle`, and sparse `voxPaper` (`<=15%`).
