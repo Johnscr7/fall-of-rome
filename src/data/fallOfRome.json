@@ -1,0 +1,73 @@
+{
+  "id": "FallOfRome",
+  "fps": 30,
+  "durationSeconds": 40,
+  "hasVoiceover": false,
+  "letterbox": true,
+  "keyframes": [
+    { "frame": 0, "x": 960, "y": 540, "zoom": 1.15 },
+    { "frame": 16, "x": 1030, "y": 540, "zoom": 1.02 },
+    { "frame": 165, "x": 1030, "y": 540, "zoom": 1.02 },
+    { "frame": 183, "x": 2400, "y": 620, "zoom": 1.02 },
+    { "frame": 370, "x": 2400, "y": 620, "zoom": 1.02 },
+    { "frame": 388, "x": 2400, "y": 1520, "zoom": 1.02 },
+    { "frame": 630, "x": 2400, "y": 1520, "zoom": 1.02 },
+    { "frame": 648, "x": 3760, "y": 1450, "zoom": 1.02 },
+    { "frame": 900, "x": 3760, "y": 1450, "zoom": 1.02 },
+    { "frame": 924, "x": 2400, "y": 1150, "zoom": 0.44 },
+    { "frame": 1060, "x": 2400, "y": 1150, "zoom": 0.44 },
+    { "frame": 1085, "x": 1030, "y": 540, "zoom": 1.08 }
+  ],
+  "items": [
+    { "type": "polaroid", "startFrame": 0, "x": 380, "y": 330, "width": 560, "height": 380, "tilt": -1.8, "placeholder": "RAVENNA IMPERIAL THRONE", "caption": "RAVENNA | 476 AD", "sfx": "whoosh", "circle": { "x": 195, "y": 120, "w": 170, "h": 110, "startFrame": 58 } },
+    { "type": "artifact3d", "startFrame": 22, "x": 1020, "y": 320, "width": 560, "height": 420, "tilt": 1.4, "caption": "3D IMPERIAL CROWN | TURNTABLE", "sfx": "gears" },
+    { "type": "label", "startFrame": 14, "x": 395, "y": 275, "text": "4 SEPTEMBER 476 AD", "variant": "blackPill", "fontSize": 22, "sfx": "click" },
+    { "type": "yarn", "startFrame": 172, "x1": 1300, "y1": 330, "x2": 2400, "y2": 320, "sag": 80 },
+    { "type": "odometer", "startFrame": 184, "x": 2040, "y": 145, "from": 476, "to": 117, "suffix": "AD", "topLabel": "PEAK OF ROME", "durationFrames": 24, "fontSize": 88, "sfx": "click" },
+    { "type": "geomap", "startFrame": 190, "x": 1840, "y": 320, "width": 1120, "height": 620, "title": "MEDITERRANEAN THEATRE | D3-GEO + ROUGHJS", "center": [15, 41], "scale": 1050, "sfx": "whoosh",
+      "cities": [
+        { "name": "Rome", "lon": 12.49, "lat": 41.9, "appearFrame": 200 },
+        { "name": "Constantinople", "lon": 28.97, "lat": 41.01, "appearFrame": 216 },
+        { "name": "Carthage", "lon": 10.32, "lat": 36.85, "appearFrame": 232 }
+      ],
+      "routes": [
+        { "from": [28.97, 41.01], "to": [12.49, 41.9], "startFrame": 250, "color": "#c62828" },
+        { "from": [10.32, 36.85], "to": [12.49, 41.9], "startFrame": 285, "color": "#8e1b1b" }
+      ]
+    },
+    { "type": "stamp", "startFrame": 310, "x": 2200, "y": 560, "label": "EMPIRE DIVIDED", "tiltDeg": -7, "fontSize": 34, "sfx": "stamp" },
+    { "type": "yarn", "startFrame": 382, "x1": 2400, "y1": 620, "x2": 2400, "y2": 1200, "sag": 50 },
+    { "type": "globe3d", "startFrame": 392, "x": 1880, "y": 1190, "width": 1040, "height": 620, "caption": "THREE.JS 3D GLOBE ARCS | INVASION VECTORS", "focusLon": 14, "focusLat": 41, "sfx": "whoosh" },
+    { "type": "stamp", "startFrame": 540, "x": 2200, "y": 1480, "label": "SACKED | 410 AD", "tiltDeg": -9, "fontSize": 34, "sfx": "stamp" },
+    { "type": "yarn", "startFrame": 642, "x1": 2920, "y1": 1500, "x2": 3760, "y2": 1450, "sag": 90 },
+    { "type": "terrain3d", "startFrame": 652, "x": 3240, "y": 1140, "width": 1040, "height": 620, "caption": "THREE.JS LOW-POLY ALPINE FRONTIER", "sfx": "whoosh" },
+    { "type": "stamp", "startFrame": 790, "x": 3550, "y": 1410, "label": "DEPOSED | 476 AD", "tiltDeg": -8, "fontSize": 38, "sfx": "stamp" },
+    { "type": "odometer", "startFrame": 935, "x": 2050, "y": 1920, "from": 117, "to": 476, "suffix": "AD", "topLabel": "WESTERN EMPIRE", "durationFrames": 25, "fontSize": 115, "sfx": "stamp" }
+  ],
+  "captions": [
+    { "text": "September", "startMs": 200, "endMs": 700, "timestampMs": null, "confidence": null },
+    { "text": " 4,", "startMs": 700, "endMs": 1050, "timestampMs": null, "confidence": null },
+    { "text": " 476 AD.", "startMs": 1050, "endMs": 1950, "timestampMs": null, "confidence": null },
+    { "text": " Inside", "startMs": 2200, "endMs": 2650, "timestampMs": null, "confidence": null },
+    { "text": " Ravenna,", "startMs": 2650, "endMs": 3300, "timestampMs": null, "confidence": null },
+    { "text": " the crown", "startMs": 3300, "endMs": 4100, "timestampMs": null, "confidence": null },
+    { "text": " is handed", "startMs": 4100, "endMs": 4800, "timestampMs": null, "confidence": null },
+    { "text": " over.", "startMs": 4800, "endMs": 5500, "timestampMs": null, "confidence": null },
+    { "text": " Across the", "startMs": 6200, "endMs": 7000, "timestampMs": null, "confidence": null },
+    { "text": " Mediterranean,", "startMs": 7000, "endMs": 8100, "timestampMs": null, "confidence": null },
+    { "text": " an empire", "startMs": 8100, "endMs": 9000, "timestampMs": null, "confidence": null },
+    { "text": " splits in", "startMs": 9000, "endMs": 9800, "timestampMs": null, "confidence": null },
+    { "text": " two.", "startMs": 9800, "endMs": 10600, "timestampMs": null, "confidence": null },
+    { "text": " Global trade", "startMs": 13000, "endMs": 14100, "timestampMs": null, "confidence": null },
+    { "text": " fractures as", "startMs": 14100, "endMs": 15200, "timestampMs": null, "confidence": null },
+    { "text": " armies strike", "startMs": 15200, "endMs": 16400, "timestampMs": null, "confidence": null },
+    { "text": " toward Rome.", "startMs": 16400, "endMs": 17600, "timestampMs": null, "confidence": null },
+    { "text": " Over the", "startMs": 21800, "endMs": 22600, "timestampMs": null, "confidence": null },
+    { "text": " frozen frontier,", "startMs": 22600, "endMs": 24000, "timestampMs": null, "confidence": null },
+    { "text": " the Western", "startMs": 24000, "endMs": 25000, "timestampMs": null, "confidence": null },
+    { "text": " Empire falls.", "startMs": 25000, "endMs": 26500, "timestampMs": null, "confidence": null },
+    { "text": " Rome did not", "startMs": 31000, "endMs": 32100, "timestampMs": null, "confidence": null },
+    { "text": " fall in", "startMs": 32100, "endMs": 32800, "timestampMs": null, "confidence": null },
+    { "text": " a day.", "startMs": 32800, "endMs": 34000, "timestampMs": null, "confidence": null }
+  ]
+}

@@ -1,0 +1,1920 @@
+[
+  {
+    "text": "Navy",
+    "startMs": 100,
+    "endMs": 475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " awarded",
+    "startMs": 488,
+    "endMs": 875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Columbia",
+    "startMs": 888,
+    "endMs": 1400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " University",
+    "startMs": 1413,
+    "endMs": 2088,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " $6,000,",
+    "startMs": 2100,
+    "endMs": 3225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " most",
+    "startMs": 3375,
+    "endMs": 3663,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 3675,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 3750,
+    "endMs": 3913,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fermi",
+    "startMs": 3925,
+    "endMs": 4400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 4413,
+    "endMs": 4513,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Szilard",
+    "startMs": 4525,
+    "endMs": 4988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " spent",
+    "startMs": 5000,
+    "endMs": 5288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 5300,
+    "endMs": 5413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " graphite.",
+    "startMs": 5425,
+    "endMs": 6050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 6413,
+    "endMs": 6600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " team",
+    "startMs": 6613,
+    "endMs": 6825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 6838,
+    "endMs": 6918,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Columbia",
+    "startMs": 6925,
+    "endMs": 7413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " professors",
+    "startMs": 7425,
+    "endMs": 8000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " including",
+    "startMs": 8013,
+    "endMs": 8450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fermi,",
+    "startMs": 8463,
+    "endMs": 8950,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Szilard,",
+    "startMs": 9275,
+    "endMs": 9763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Eugene",
+    "startMs": 10125,
+    "endMs": 10563,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " T.",
+    "startMs": 10575,
+    "endMs": 10925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Booth",
+    "startMs": 11338,
+    "endMs": 11650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 11663,
+    "endMs": 11763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " John",
+    "startMs": 11775,
+    "endMs": 12150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Dunning",
+    "startMs": 12175,
+    "endMs": 12463,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " created",
+    "startMs": 12475,
+    "endMs": 12938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 12950,
+    "endMs": 13030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 13038,
+    "endMs": 13475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 13488,
+    "endMs": 13913,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fission",
+    "startMs": 13925,
+    "endMs": 14300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reaction",
+    "startMs": 14313,
+    "endMs": 14788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 14800,
+    "endMs": 14880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 14888,
+    "endMs": 14975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Americas,",
+    "startMs": 14988,
+    "endMs": 15575,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " verifying",
+    "startMs": 15875,
+    "endMs": 16438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 16450,
+    "endMs": 16538,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work",
+    "startMs": 16550,
+    "endMs": 16813,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 16825,
+    "endMs": 16913,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hahn",
+    "startMs": 16925,
+    "endMs": 17375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 17400,
+    "endMs": 17480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Strassmann.",
+    "startMs": 17488,
+    "endMs": 18100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 18463,
+    "endMs": 18650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " same",
+    "startMs": 18663,
+    "endMs": 18963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " team",
+    "startMs": 18975,
+    "endMs": 19213,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " subsequently",
+    "startMs": 19225,
+    "endMs": 19838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " built",
+    "startMs": 19850,
+    "endMs": 20113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 20125,
+    "endMs": 20175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " series",
+    "startMs": 20175,
+    "endMs": 20613,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 20625,
+    "endMs": 20713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " prototype",
+    "startMs": 20725,
+    "endMs": 21288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 21300,
+    "endMs": 21738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reactors",
+    "startMs": 21750,
+    "endMs": 22375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (then",
+    "startMs": 22638,
+    "endMs": 22838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " called",
+    "startMs": 22850,
+    "endMs": 23188,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " \"atomic",
+    "startMs": 23425,
+    "endMs": 23850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " piles,\"",
+    "startMs": 23863,
+    "endMs": 24338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 24600,
+    "endMs": 24663,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " term",
+    "startMs": 24663,
+    "endMs": 24988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " coined",
+    "startMs": 25000,
+    "endMs": 25300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 25313,
+    "endMs": 25438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fermi)",
+    "startMs": 25450,
+    "endMs": 25975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 26225,
+    "endMs": 26313,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Pupin",
+    "startMs": 26325,
+    "endMs": 26675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hall",
+    "startMs": 26688,
+    "endMs": 26975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 26988,
+    "endMs": 27075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Columbia",
+    "startMs": 27088,
+    "endMs": 27675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " but",
+    "startMs": 27700,
+    "endMs": 27825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 27838,
+    "endMs": 27938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " not",
+    "startMs": 27950,
+    "endMs": 28200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " yet",
+    "startMs": 28213,
+    "endMs": 28413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " able",
+    "startMs": 28450,
+    "endMs": 28688,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 28700,
+    "endMs": 28825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " achieve",
+    "startMs": 28838,
+    "endMs": 29213,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 29225,
+    "endMs": 29288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " chain",
+    "startMs": 29288,
+    "endMs": 29600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reaction.",
+    "startMs": 29613,
+    "endMs": 30100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 30463,
+    "endMs": 30638,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work",
+    "startMs": 30650,
+    "endMs": 30850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 30863,
+    "endMs": 30963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Briggs'",
+    "startMs": 30975,
+    "endMs": 31238,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " committee",
+    "startMs": 31250,
+    "endMs": 31675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 31700,
+    "endMs": 31863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " seen",
+    "startMs": 31875,
+    "endMs": 32175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 32188,
+    "endMs": 32313,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " insufficiently",
+    "startMs": 32350,
+    "endMs": 33088,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " urgent",
+    "startMs": 33100,
+    "endMs": 33463,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 33475,
+    "endMs": 33625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " some",
+    "startMs": 33638,
+    "endMs": 33825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 33838,
+    "endMs": 33900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 33900,
+    "endMs": 33963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " scientists",
+    "startMs": 33963,
+    "endMs": 34575,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " who",
+    "startMs": 34588,
+    "endMs": 34675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 34688,
+    "endMs": 34775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " familiar",
+    "startMs": 34788,
+    "endMs": 35263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 35275,
+    "endMs": 35438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it.",
+    "startMs": 35450,
+    "endMs": 35588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " When",
+    "startMs": 35950,
+    "endMs": 36138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 36150,
+    "endMs": 36225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " National",
+    "startMs": 36225,
+    "endMs": 36675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Defense",
+    "startMs": 36688,
+    "endMs": 37075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Research",
+    "startMs": 37088,
+    "endMs": 37525,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Committee",
+    "startMs": 37538,
+    "endMs": 38000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (NDRC)",
+    "startMs": 38138,
+    "endMs": 38775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 39125,
+    "endMs": 39250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " formed",
+    "startMs": 39263,
+    "endMs": 39638,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 39650,
+    "endMs": 39763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 27 June 1940",
+    "startMs": 39775,
+    "endMs": 41788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 41800,
+    "endMs": 41888,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " coordinate",
+    "startMs": 41900,
+    "endMs": 42450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " scientific",
+    "startMs": 42463,
+    "endMs": 43063,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " research,",
+    "startMs": 43075,
+    "endMs": 43713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 43925,
+    "endMs": 44013,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Advisory",
+    "startMs": 44025,
+    "endMs": 44575,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Committee",
+    "startMs": 44588,
+    "endMs": 44975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 44988,
+    "endMs": 45100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Uranium",
+    "startMs": 45113,
+    "endMs": 45625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 45650,
+    "endMs": 45788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " absorbed",
+    "startMs": 45800,
+    "endMs": 46225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 46238,
+    "endMs": 46413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 46425,
+    "endMs": 46513,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " organization.",
+    "startMs": 46525,
+    "endMs": 47313,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " On",
+    "startMs": 47675,
+    "endMs": 47888,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 28 June 1941,",
+    "startMs": 47900,
+    "endMs": 50100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Roosevelt",
+    "startMs": 50488,
+    "endMs": 50938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " signed",
+    "startMs": 50950,
+    "endMs": 51263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Executive",
+    "startMs": 51275,
+    "endMs": 51825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Order",
+    "startMs": 51850,
+    "endMs": 52150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 8807,",
+    "startMs": 52313,
+    "endMs": 53375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 53688,
+    "endMs": 53825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " created",
+    "startMs": 53838,
+    "endMs": 54250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 54263,
+    "endMs": 54363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Office",
+    "startMs": 54375,
+    "endMs": 54788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 54800,
+    "endMs": 54913,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Scientific",
+    "startMs": 54925,
+    "endMs": 55588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Research",
+    "startMs": 55600,
+    "endMs": 56125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 56150,
+    "endMs": 56213,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Development",
+    "startMs": 56213,
+    "endMs": 56763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (OSRD),",
+    "startMs": 57288,
+    "endMs": 57938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 58238,
+    "endMs": 58438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " director",
+    "startMs": 58450,
+    "endMs": 58875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Vannevar",
+    "startMs": 58888,
+    "endMs": 59288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Bush.",
+    "startMs": 59300,
+    "endMs": 59688,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 60050,
+    "endMs": 60263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " office",
+    "startMs": 60275,
+    "endMs": 60638,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 60650,
+    "endMs": 60800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " empowered",
+    "startMs": 60813,
+    "endMs": 61313,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 61325,
+    "endMs": 61438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " engage",
+    "startMs": 61450,
+    "endMs": 62000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 62013,
+    "endMs": 62125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " research",
+    "startMs": 62138,
+    "endMs": 62650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 62675,
+    "endMs": 62813,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " large",
+    "startMs": 62825,
+    "endMs": 63188,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " engineering",
+    "startMs": 63213,
+    "endMs": 63700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " projects,",
+    "startMs": 63713,
+    "endMs": 64363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 64650,
+    "endMs": 64763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 64775,
+    "endMs": 64925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " immediately",
+    "startMs": 64938,
+    "endMs": 65500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " converted",
+    "startMs": 65513,
+    "endMs": 66063,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 66075,
+    "endMs": 66238,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 66250,
+    "endMs": 66388,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " OSRD",
+    "startMs": 66413,
+    "endMs": 67013,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Section",
+    "startMs": 67025,
+    "endMs": 67413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 67425,
+    "endMs": 67538,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Uranium.",
+    "startMs": 67550,
+    "endMs": 68038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 68400,
+    "endMs": 68588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " July 1941,",
+    "startMs": 68600,
+    "endMs": 70013,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Briggs",
+    "startMs": 70338,
+    "endMs": 70600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " proposed",
+    "startMs": 70613,
+    "endMs": 71113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " spending",
+    "startMs": 71125,
+    "endMs": 71475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " $167,000",
+    "startMs": 71488,
+    "endMs": 73463,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 73475,
+    "endMs": 73613,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " researching",
+    "startMs": 73625,
+    "endMs": 74100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium,",
+    "startMs": 74113,
+    "endMs": 74650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " particularly",
+    "startMs": 74925,
+    "endMs": 75588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 75600,
+    "endMs": 75680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium-235",
+    "startMs": 75688,
+    "endMs": 77338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " isotope,",
+    "startMs": 77350,
+    "endMs": 77850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 78125,
+    "endMs": 78200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plutonium,",
+    "startMs": 78200,
+    "endMs": 78763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 79175,
+    "endMs": 79413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " had",
+    "startMs": 79425,
+    "endMs": 79505,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " been",
+    "startMs": 79513,
+    "endMs": 79663,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " isolated",
+    "startMs": 79675,
+    "endMs": 80225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 80238,
+    "endMs": 80338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 80350,
+    "endMs": 80430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 80438,
+    "endMs": 80838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 80850,
+    "endMs": 81138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 81163,
+    "endMs": 81250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 81263,
+    "endMs": 81338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " University",
+    "startMs": 81338,
+    "endMs": 82138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 82150,
+    "endMs": 82250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " California",
+    "startMs": 82263,
+    "endMs": 82988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 83000,
+    "endMs": 83100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " February 1941.",
+    "startMs": 83113,
+    "endMs": 84938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 85300,
+    "endMs": 85475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work,",
+    "startMs": 85488,
+    "endMs": 85850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " however,",
+    "startMs": 86075,
+    "endMs": 86500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 86775,
+    "endMs": 86900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 86913,
+    "endMs": 87200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " being",
+    "startMs": 87213,
+    "endMs": 87400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " conducted",
+    "startMs": 87413,
+    "endMs": 87975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 87988,
+    "endMs": 88088,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 88100,
+    "endMs": 88163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " relatively",
+    "startMs": 88163,
+    "endMs": 88738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " small",
+    "startMs": 88750,
+    "endMs": 89150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " scale",
+    "startMs": 89163,
+    "endMs": 89588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 89600,
+    "endMs": 89675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " scope,",
+    "startMs": 89675,
+    "endMs": 90125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 90488,
+    "endMs": 90588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Bush",
+    "startMs": 90600,
+    "endMs": 91038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 91113,
+    "endMs": 91250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " other",
+    "startMs": 91263,
+    "endMs": 91500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " administrators",
+    "startMs": 91513,
+    "endMs": 92250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 92263,
+    "endMs": 92400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 92413,
+    "endMs": 92713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " skeptical",
+    "startMs": 92725,
+    "endMs": 93263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 93275,
+    "endMs": 93413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 93425,
+    "endMs": 93513,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work",
+    "startMs": 93525,
+    "endMs": 93863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 93875,
+    "endMs": 94038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " achieve",
+    "startMs": 94050,
+    "endMs": 94388,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quick",
+    "startMs": 94400,
+    "endMs": 94625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " success.",
+    "startMs": 94638,
+    "endMs": 95300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 95764,
+    "endMs": 95964,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Britain,",
+    "startMs": 95977,
+    "endMs": 96327,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Otto",
+    "startMs": 96627,
+    "endMs": 96802,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Robert",
+    "startMs": 96814,
+    "endMs": 97164,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Frisch",
+    "startMs": 97177,
+    "endMs": 97564,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 97639,
+    "endMs": 97789,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Rudolf",
+    "startMs": 97802,
+    "endMs": 98277,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Peierls",
+    "startMs": 98289,
+    "endMs": 98752,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 98764,
+    "endMs": 98844,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 98852,
+    "endMs": 98927,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " University",
+    "startMs": 98927,
+    "endMs": 99689,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 99702,
+    "endMs": 99814,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Birmingham",
+    "startMs": 99827,
+    "endMs": 100502,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " had",
+    "startMs": 100739,
+    "endMs": 100877,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " made",
+    "startMs": 100902,
+    "endMs": 101089,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 101102,
+    "endMs": 101164,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " breakthrough",
+    "startMs": 101164,
+    "endMs": 101677,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " investigating",
+    "startMs": 101689,
+    "endMs": 102402,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 102414,
+    "endMs": 102502,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " critical",
+    "startMs": 102514,
+    "endMs": 102952,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mass",
+    "startMs": 102964,
+    "endMs": 103264,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 103277,
+    "endMs": 103352,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium-235",
+    "startMs": 103352,
+    "endMs": 104977,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 104989,
+    "endMs": 105069,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " June 1939.",
+    "startMs": 105077,
+    "endMs": 106439,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Their",
+    "startMs": 106802,
+    "endMs": 107039,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " calculations",
+    "startMs": 107052,
+    "endMs": 107777,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " indicated",
+    "startMs": 107789,
+    "endMs": 108339,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 108352,
+    "endMs": 108477,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 108489,
+    "endMs": 108564,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 108564,
+    "endMs": 108664,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " within",
+    "startMs": 108677,
+    "endMs": 109027,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 109039,
+    "endMs": 109127,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " order",
+    "startMs": 109139,
+    "endMs": 109439,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 109452,
+    "endMs": 109539,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " magnitude",
+    "startMs": 109552,
+    "endMs": 110277,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 110289,
+    "endMs": 110452,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 110464,
+    "endMs": 110739,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " kilograms",
+    "startMs": 110752,
+    "endMs": 111414,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (22 lb),",
+    "startMs": 111527,
+    "endMs": 112539,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " small",
+    "startMs": 112877,
+    "endMs": 113164,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " enough",
+    "startMs": 113177,
+    "endMs": 113414,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 113427,
+    "endMs": 113507,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " be",
+    "startMs": 113514,
+    "endMs": 113639,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " carried",
+    "startMs": 113652,
+    "endMs": 114027,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 114039,
+    "endMs": 114177,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contemporary",
+    "startMs": 114189,
+    "endMs": 114852,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " bombers.",
+    "startMs": 114864,
+    "endMs": 115414,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

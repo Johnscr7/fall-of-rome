@@ -1,7 +1,13 @@
-node_modules
-dist
-.DS_Store
+node_modules/
+out/
+.whisper/
+.remotion/
+tools/
 .env
-
-# Ignore the output video from Git but not videos you import into src/.
-out
+*.log
+*.tmp.*
+*.upload.*
+.DS_Store
+build/
+build/
+build/

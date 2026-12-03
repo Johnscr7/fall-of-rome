@@ -1,0 +1,1885 @@
+[
+  {
+    "text": "The",
+    "startMs": 100,
+    "endMs": 263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Manhattan",
+    "startMs": 275,
+    "endMs": 763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 775,
+    "endMs": 1288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 1300,
+    "endMs": 1413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 1425,
+    "endMs": 1488,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " research",
+    "startMs": 1488,
+    "endMs": 2100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 2138,
+    "endMs": 2188,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " development",
+    "startMs": 2188,
+    "endMs": 2725,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " program",
+    "startMs": 2738,
+    "endMs": 3250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " undertaken",
+    "startMs": 3275,
+    "endMs": 3838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " during",
+    "startMs": 3875,
+    "endMs": 4138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " World",
+    "startMs": 4150,
+    "endMs": 4475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " War",
+    "startMs": 4488,
+    "endMs": 4725,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " II",
+    "startMs": 4738,
+    "endMs": 5050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 5113,
+    "endMs": 5200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " produce",
+    "startMs": 5213,
+    "endMs": 5563,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 5575,
+    "endMs": 5675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 5688,
+    "endMs": 6125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 6138,
+    "endMs": 6563,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " weapons.",
+    "startMs": 6575,
+    "endMs": 7075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 7438,
+    "endMs": 7600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 7613,
+    "endMs": 7750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " led",
+    "startMs": 7763,
+    "endMs": 7925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 7938,
+    "endMs": 8038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 8050,
+    "endMs": 8130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " United",
+    "startMs": 8138,
+    "endMs": 8613,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " States",
+    "startMs": 8625,
+    "endMs": 9025,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 9038,
+    "endMs": 9150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " collaboration",
+    "startMs": 9163,
+    "endMs": 9963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 9975,
+    "endMs": 10138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 10150,
+    "endMs": 10225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " United",
+    "startMs": 10225,
+    "endMs": 10713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Kingdom",
+    "startMs": 10725,
+    "endMs": 11175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 11263,
+    "endMs": 11363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Canada.",
+    "startMs": 11375,
+    "endMs": 11875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 12238,
+    "endMs": 12400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Manhattan",
+    "startMs": 12413,
+    "endMs": 12900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Project",
+    "startMs": 12913,
+    "endMs": 13400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " employed",
+    "startMs": 13413,
+    "endMs": 13863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nearly",
+    "startMs": 13875,
+    "endMs": 14225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 130,000",
+    "startMs": 14238,
+    "endMs": 15550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " people",
+    "startMs": 15563,
+    "endMs": 15925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 15938,
+    "endMs": 16018,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " its",
+    "startMs": 16025,
+    "endMs": 16163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " peak",
+    "startMs": 16175,
+    "endMs": 16538,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 16650,
+    "endMs": 16763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cost",
+    "startMs": 16775,
+    "endMs": 17150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nearly",
+    "startMs": 17163,
+    "endMs": 17475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " US$2 billion",
+    "startMs": 17488,
+    "endMs": 18988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (equivalent",
+    "startMs": 19225,
+    "endMs": 19713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 19725,
+    "endMs": 19875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " about",
+    "startMs": 19888,
+    "endMs": 20163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " $28 billion",
+    "startMs": 20175,
+    "endMs": 21475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in 2025).",
+    "startMs": 21488,
+    "endMs": 22663,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " From 1942 to 1946,",
+    "startMs": 23025,
+    "endMs": 25600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 25750,
+    "endMs": 25863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 25875,
+    "endMs": 26375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 26388,
+    "endMs": 26500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " directed",
+    "startMs": 26513,
+    "endMs": 26975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 26988,
+    "endMs": 27125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Major",
+    "startMs": 27138,
+    "endMs": 27588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " General",
+    "startMs": 27613,
+    "endMs": 28038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Leslie",
+    "startMs": 28050,
+    "endMs": 28388,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Groves",
+    "startMs": 28400,
+    "endMs": 28813,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 28825,
+    "endMs": 28905,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 28913,
+    "endMs": 28975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " U.S.",
+    "startMs": 28975,
+    "endMs": 29400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Robert",
+    "startMs": 29413,
+    "endMs": 29750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Oppenheimer",
+    "startMs": 29775,
+    "endMs": 30463,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 30550,
+    "endMs": 30675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 30688,
+    "endMs": 30788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " director",
+    "startMs": 30800,
+    "endMs": 31300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 31313,
+    "endMs": 31400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 31413,
+    "endMs": 31500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Los",
+    "startMs": 31513,
+    "endMs": 31850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alamos",
+    "startMs": 31863,
+    "endMs": 32363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Laboratory",
+    "startMs": 32375,
+    "endMs": 33063,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 33075,
+    "endMs": 33200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " designed",
+    "startMs": 33213,
+    "endMs": 33650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 33663,
+    "endMs": 33738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " bombs.",
+    "startMs": 33738,
+    "endMs": 34275,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 34638,
+    "endMs": 34838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Army",
+    "startMs": 34850,
+    "endMs": 35138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " program",
+    "startMs": 35150,
+    "endMs": 35650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 35663,
+    "endMs": 35800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " designated",
+    "startMs": 35813,
+    "endMs": 36413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 36425,
+    "endMs": 36500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Manhattan",
+    "startMs": 36500,
+    "endMs": 37113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " District,",
+    "startMs": 37125,
+    "endMs": 37650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 37950,
+    "endMs": 38038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " its",
+    "startMs": 38050,
+    "endMs": 38175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 38188,
+    "endMs": 38625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " headquarters",
+    "startMs": 38638,
+    "endMs": 39163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 39175,
+    "endMs": 39338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 39350,
+    "endMs": 39430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Manhattan;",
+    "startMs": 39438,
+    "endMs": 40075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 40388,
+    "endMs": 40468,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " name",
+    "startMs": 40475,
+    "endMs": 40713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " superseded",
+    "startMs": 40725,
+    "endMs": 41413,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 41425,
+    "endMs": 41505,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " initial",
+    "startMs": 41513,
+    "endMs": 41938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " codename,",
+    "startMs": 41950,
+    "endMs": 42500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Development",
+    "startMs": 42825,
+    "endMs": 43338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 43350,
+    "endMs": 43438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Substitute",
+    "startMs": 43450,
+    "endMs": 44075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Materials,",
+    "startMs": 44088,
+    "endMs": 44800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 45000,
+    "endMs": 45113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 45125,
+    "endMs": 45213,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " entire",
+    "startMs": 45225,
+    "endMs": 45738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project.",
+    "startMs": 45750,
+    "endMs": 46338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 46700,
+    "endMs": 46888,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 46900,
+    "endMs": 47375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " absorbed",
+    "startMs": 47388,
+    "endMs": 47775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " its",
+    "startMs": 47788,
+    "endMs": 47938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " earlier",
+    "startMs": 47963,
+    "endMs": 48400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " British",
+    "startMs": 48413,
+    "endMs": 48700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " counterpart,",
+    "startMs": 48713,
+    "endMs": 49313,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Tube",
+    "startMs": 49600,
+    "endMs": 49875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alloys.",
+    "startMs": 49888,
+    "endMs": 50500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Over",
+    "startMs": 50863,
+    "endMs": 51200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 80 percent",
+    "startMs": 51263,
+    "endMs": 51838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 51850,
+    "endMs": 51938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 51950,
+    "endMs": 52475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cost",
+    "startMs": 52488,
+    "endMs": 52850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 52863,
+    "endMs": 52988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 53000,
+    "endMs": 53163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " building",
+    "startMs": 53175,
+    "endMs": 53625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 53650,
+    "endMs": 53813,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " operating",
+    "startMs": 53838,
+    "endMs": 54338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 54350,
+    "endMs": 54430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fissile",
+    "startMs": 54438,
+    "endMs": 54800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " material",
+    "startMs": 54813,
+    "endMs": 55238,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " production",
+    "startMs": 55250,
+    "endMs": 55700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plants.",
+    "startMs": 55713,
+    "endMs": 56213,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 56575,
+    "endMs": 56750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 56763,
+    "endMs": 57250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " proposed",
+    "startMs": 57263,
+    "endMs": 57688,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " both",
+    "startMs": 57700,
+    "endMs": 57963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " highly",
+    "startMs": 57975,
+    "endMs": 58363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " enriched",
+    "startMs": 58375,
+    "endMs": 58775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium",
+    "startMs": 58788,
+    "endMs": 59300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 59313,
+    "endMs": 59400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plutonium",
+    "startMs": 59413,
+    "endMs": 60113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 60225,
+    "endMs": 60350,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fuel",
+    "startMs": 60363,
+    "endMs": 60688,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 60700,
+    "endMs": 60838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 60850,
+    "endMs": 61288,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " weapons.",
+    "startMs": 61300,
+    "endMs": 61800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Enriched",
+    "startMs": 62163,
+    "endMs": 62600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium",
+    "startMs": 62613,
+    "endMs": 63088,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 63100,
+    "endMs": 63225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " produced",
+    "startMs": 63238,
+    "endMs": 63638,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 63650,
+    "endMs": 63738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 63750,
+    "endMs": 63838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Clinton",
+    "startMs": 63850,
+    "endMs": 64238,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Engineer",
+    "startMs": 64250,
+    "endMs": 64700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Works",
+    "startMs": 64713,
+    "endMs": 65025,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 65038,
+    "endMs": 65125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Tennessee.",
+    "startMs": 65138,
+    "endMs": 65788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Plutonium",
+    "startMs": 66150,
+    "endMs": 66788,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 66800,
+    "endMs": 66938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " produced",
+    "startMs": 66950,
+    "endMs": 67363,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 67375,
+    "endMs": 67438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 67438,
+    "endMs": 67538,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " world's",
+    "startMs": 67550,
+    "endMs": 67963,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 67975,
+    "endMs": 68388,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " industrial-scale",
+    "startMs": 68400,
+    "endMs": 69300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuclear",
+    "startMs": 69313,
+    "endMs": 69738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reactors",
+    "startMs": 69750,
+    "endMs": 70338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 70363,
+    "endMs": 70463,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 70475,
+    "endMs": 70550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hanford",
+    "startMs": 70550,
+    "endMs": 71050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Engineer",
+    "startMs": 71063,
+    "endMs": 71525,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Works",
+    "startMs": 71538,
+    "endMs": 71838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 71850,
+    "endMs": 71938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Washington.",
+    "startMs": 71950,
+    "endMs": 72538,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " These",
+    "startMs": 72900,
+    "endMs": 73188,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sites",
+    "startMs": 73200,
+    "endMs": 73500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 73513,
+    "endMs": 73625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " supported",
+    "startMs": 73638,
+    "endMs": 74113,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 74125,
+    "endMs": 74263,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dozens",
+    "startMs": 74288,
+    "endMs": 74763,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 74775,
+    "endMs": 74863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " other",
+    "startMs": 74875,
+    "endMs": 75075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " facilities",
+    "startMs": 75088,
+    "endMs": 75663,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " across",
+    "startMs": 75675,
+    "endMs": 76063,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Canada,",
+    "startMs": 76075,
+    "endMs": 76513,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 76813,
+    "endMs": 76875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " US",
+    "startMs": 76875,
+    "endMs": 77438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 77450,
+    "endMs": 77600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 77613,
+    "endMs": 77675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " UK.",
+    "startMs": 77675,
+    "endMs": 78163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 78628,
+    "endMs": 78816,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " weapons'",
+    "startMs": 78828,
+    "endMs": 79141,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " designs",
+    "startMs": 79153,
+    "endMs": 79603,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 79616,
+    "endMs": 79741,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " produced",
+    "startMs": 79753,
+    "endMs": 80128,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 80141,
+    "endMs": 80228,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 80241,
+    "endMs": 80328,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Los",
+    "startMs": 80341,
+    "endMs": 80641,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alamos",
+    "startMs": 80653,
+    "endMs": 81116,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Laboratory",
+    "startMs": 81128,
+    "endMs": 81828,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (Project",
+    "startMs": 81916,
+    "endMs": 82428,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Y)",
+    "startMs": 82441,
+    "endMs": 82766,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 83003,
+    "endMs": 83128,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " New",
+    "startMs": 83141,
+    "endMs": 83278,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mexico,",
+    "startMs": 83291,
+    "endMs": 83866,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 84153,
+    "endMs": 84266,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " resulted",
+    "startMs": 84278,
+    "endMs": 84753,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 84766,
+    "endMs": 84866,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " two",
+    "startMs": 84878,
+    "endMs": 85141,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " weapon",
+    "startMs": 85153,
+    "endMs": 85428,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " designs",
+    "startMs": 85441,
+    "endMs": 85891,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " used",
+    "startMs": 85903,
+    "endMs": 86116,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " during",
+    "startMs": 86128,
+    "endMs": 86366,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 86378,
+    "endMs": 86466,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " war:",
+    "startMs": 86478,
+    "endMs": 86828,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Little",
+    "startMs": 87216,
+    "endMs": 87428,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Boy",
+    "startMs": 87441,
+    "endMs": 87753,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (enriched",
+    "startMs": 88016,
+    "endMs": 88416,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " uranium",
+    "startMs": 88428,
+    "endMs": 88841,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gun-type)",
+    "startMs": 88853,
+    "endMs": 89416,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 89853,
+    "endMs": 89928,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fat",
+    "startMs": 89928,
+    "endMs": 90278,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Man",
+    "startMs": 90291,
+    "endMs": 90591,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " (plutonium",
+    "startMs": 90753,
+    "endMs": 91328,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " implosion).",
+    "startMs": 91341,
+    "endMs": 91866,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 92228,
+    "endMs": 92403,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fat",
+    "startMs": 92416,
+    "endMs": 92678,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Man",
+    "startMs": 92691,
+    "endMs": 92891,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " design",
+    "startMs": 92903,
+    "endMs": 93316,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 93328,
+    "endMs": 93478,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " initially",
+    "startMs": 93491,
+    "endMs": 93991,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 94003,
+    "endMs": 94083,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " low",
+    "startMs": 94091,
+    "endMs": 94378,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " priority",
+    "startMs": 94391,
+    "endMs": 94953,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fallback",
+    "startMs": 94966,
+    "endMs": 95491,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " option,",
+    "startMs": 95503,
+    "endMs": 95916,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 96203,
+    "endMs": 96303,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 96316,
+    "endMs": 96391,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 96391,
+    "endMs": 96516,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " complex",
+    "startMs": 96528,
+    "endMs": 97091,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 97103,
+    "endMs": 97266,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " required",
+    "startMs": 97278,
+    "endMs": 97753,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " explosive",
+    "startMs": 97766,
+    "endMs": 98353,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lenses,",
+    "startMs": 98366,
+    "endMs": 98878,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " but",
+    "startMs": 99378,
+    "endMs": 99566,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in 1944",
+    "startMs": 99578,
+    "endMs": 100741,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 100753,
+    "endMs": 100833,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 100841,
+    "endMs": 100953,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " confirmed",
+    "startMs": 100966,
+    "endMs": 101503,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 101516,
+    "endMs": 101641,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plutonium",
+    "startMs": 101653,
+    "endMs": 102291,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 102303,
+    "endMs": 102466,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hanford",
+    "startMs": 102478,
+    "endMs": 102991,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 103016,
+    "endMs": 103166,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " not",
+    "startMs": 103178,
+    "endMs": 103416,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " suitable",
+    "startMs": 103428,
+    "endMs": 103903,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 103916,
+    "endMs": 104091,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 104103,
+    "endMs": 104178,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gun-type",
+    "startMs": 104178,
+    "endMs": 104678,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " bomb",
+    "startMs": 104691,
+    "endMs": 105003,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " because",
+    "startMs": 105028,
+    "endMs": 105341,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 105353,
+    "endMs": 105428,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 105428,
+    "endMs": 105503,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " high",
+    "startMs": 105503,
+    "endMs": 105766,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " proportion",
+    "startMs": 105778,
+    "endMs": 106353,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 106366,
+    "endMs": 106446,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plutonium-240.",
+    "startMs": 106453,
+    "endMs": 107816,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

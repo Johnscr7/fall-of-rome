@@ -1,0 +1,10 @@
+{
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "voDurationSec": 108.17,
+  "durationSeconds": 109.7,
+  "durationMs": 109700,
+  "wordCount": 269,
+  "voiceoverFile": "audio/the-manhattan-project/chapter-1/voiceover.mp3",
+  "musicFile": "audio/the-manhattan-project/chapter-1/music-ducked.mp3"
+}

@@ -1,0 +1,4520 @@
+{
+  "id": "fall-of-roman-empire-ch3",
+  "title": "Fall Of Roman Empire - Chapter 3",
+  "chapterIndex": 3,
+  "totalChapters": 4,
+  "fps": 30,
+  "durationSeconds": 107.51,
+  "hasVoiceover": true,
+  "voiceoverPath": "audio/fall-of-roman-empire/chapter-3/voiceover.mp3",
+  "musicPath": "audio/fall-of-roman-empire/chapter-3/music-ducked.mp3",
+  "musicVolume": 0.92,
+  "scribbleSfx": "audio/scribble.mp3",
+  "letterbox": true,
+  "keyframes": [
+    {
+      "frame": 0,
+      "x": 672,
+      "y": 489,
+      "zoom": 1.06,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 16,
+      "x": 672,
+      "y": 489,
+      "zoom": 0.94
+    },
+    {
+      "frame": 75,
+      "x": 672,
+      "y": 489,
+      "zoom": 0.94
+    },
+    {
+      "frame": 90,
+      "x": 1670,
+      "y": 416,
+      "zoom": 0.84,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 131,
+      "x": 1670,
+      "y": 416,
+      "zoom": 0.9
+    },
+    {
+      "frame": 171,
+      "x": 1670,
+      "y": 416,
+      "zoom": 0.84
+    },
+    {
+      "frame": 186,
+      "x": 2803,
+      "y": 388,
+      "zoom": 0.72,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 226,
+      "x": 2803,
+      "y": 388,
+      "zoom": 0.78
+    },
+    {
+      "frame": 266,
+      "x": 2803,
+      "y": 388,
+      "zoom": 0.72
+    },
+    {
+      "frame": 281,
+      "x": 4215,
+      "y": 474,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 351,
+      "x": 4215,
+      "y": 474,
+      "zoom": 0.94
+    },
+    {
+      "frame": 366,
+      "x": 3951,
+      "y": 1176,
+      "zoom": 0.76,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 410,
+      "x": 3951,
+      "y": 1176,
+      "zoom": 0.82
+    },
+    {
+      "frame": 454,
+      "x": 3951,
+      "y": 1176,
+      "zoom": 0.76
+    },
+    {
+      "frame": 469,
+      "x": 2853,
+      "y": 1257,
+      "zoom": 0.84,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 527,
+      "x": 2853,
+      "y": 1257,
+      "zoom": 0.84
+    },
+    {
+      "frame": 542,
+      "x": 1864,
+      "y": 1347,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 614,
+      "x": 1864,
+      "y": 1347,
+      "zoom": 0.94
+    },
+    {
+      "frame": 629,
+      "x": 451,
+      "y": 1235,
+      "zoom": 0.88,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 698,
+      "x": 451,
+      "y": 1235,
+      "zoom": 0.88
+    },
+    {
+      "frame": 713,
+      "x": 464,
+      "y": 2045,
+      "zoom": 0.76,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 759,
+      "x": 464,
+      "y": 2045,
+      "zoom": 0.82
+    },
+    {
+      "frame": 804,
+      "x": 464,
+      "y": 2045,
+      "zoom": 0.76
+    },
+    {
+      "frame": 819,
+      "x": 1632,
+      "y": 2001,
+      "zoom": 0.84,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 878,
+      "x": 1632,
+      "y": 2001,
+      "zoom": 0.9
+    },
+    {
+      "frame": 937,
+      "x": 1632,
+      "y": 2001,
+      "zoom": 0.84
+    },
+    {
+      "frame": 952,
+      "x": 2796,
+      "y": 2015,
+      "zoom": 0.72,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1012,
+      "x": 2796,
+      "y": 2015,
+      "zoom": 0.78
+    },
+    {
+      "frame": 1072,
+      "x": 2796,
+      "y": 2015,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1087,
+      "x": 3983,
+      "y": 1993,
+      "zoom": 0.88,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1162,
+      "x": 3983,
+      "y": 1993,
+      "zoom": 0.88
+    },
+    {
+      "frame": 1177,
+      "x": 4018,
+      "y": 2848,
+      "zoom": 0.76,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1236,
+      "x": 4018,
+      "y": 2848,
+      "zoom": 0.82
+    },
+    {
+      "frame": 1294,
+      "x": 4018,
+      "y": 2848,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1309,
+      "x": 2806,
+      "y": 2820,
+      "zoom": 0.84,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1359,
+      "x": 2806,
+      "y": 2820,
+      "zoom": 0.9
+    },
+    {
+      "frame": 1409,
+      "x": 2806,
+      "y": 2820,
+      "zoom": 0.84
+    },
+    {
+      "frame": 1424,
+      "x": 1619,
+      "y": 2864,
+      "zoom": 0.72,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1460,
+      "x": 1619,
+      "y": 2864,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1475,
+      "x": 405,
+      "y": 2835,
+      "zoom": 0.88,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1532,
+      "x": 405,
+      "y": 2835,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1589,
+      "x": 405,
+      "y": 2835,
+      "zoom": 0.88
+    },
+    {
+      "frame": 1604,
+      "x": 476,
+      "y": 3675,
+      "zoom": 0.76,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1661,
+      "x": 476,
+      "y": 3675,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1676,
+      "x": 1613,
+      "y": 3703,
+      "zoom": 0.84,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1727,
+      "x": 1613,
+      "y": 3703,
+      "zoom": 0.84
+    },
+    {
+      "frame": 1742,
+      "x": 2837,
+      "y": 3647,
+      "zoom": 0.72,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1800,
+      "x": 2837,
+      "y": 3647,
+      "zoom": 0.78
+    },
+    {
+      "frame": 1857,
+      "x": 2837,
+      "y": 3647,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1872,
+      "x": 3956,
+      "y": 3653,
+      "zoom": 0.88,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1922,
+      "x": 3956,
+      "y": 3653,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1971,
+      "x": 3956,
+      "y": 3653,
+      "zoom": 0.88
+    },
+    {
+      "frame": 1986,
+      "x": 4024,
+      "y": 4494,
+      "zoom": 0.76,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2040,
+      "x": 4024,
+      "y": 4494,
+      "zoom": 0.82
+    },
+    {
+      "frame": 2093,
+      "x": 4024,
+      "y": 4494,
+      "zoom": 0.76
+    },
+    {
+      "frame": 2108,
+      "x": 3070,
+      "y": 4566,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2167,
+      "x": 3070,
+      "y": 4566,
+      "zoom": 1
+    },
+    {
+      "frame": 2225,
+      "x": 3070,
+      "y": 4566,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2240,
+      "x": 1660,
+      "y": 4516,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2279,
+      "x": 1660,
+      "y": 4516,
+      "zoom": 0.72
+    },
+    {
+      "frame": 2294,
+      "x": 498,
+      "y": 4515,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2366,
+      "x": 498,
+      "y": 4515,
+      "zoom": 0.88
+    },
+    {
+      "frame": 2381,
+      "x": 461,
+      "y": 5321,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2426,
+      "x": 461,
+      "y": 5321,
+      "zoom": 0.82
+    },
+    {
+      "frame": 2471,
+      "x": 461,
+      "y": 5321,
+      "zoom": 0.76
+    },
+    {
+      "frame": 2486,
+      "x": 1619,
+      "y": 5345,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2520,
+      "x": 1619,
+      "y": 5345,
+      "zoom": 0.84
+    },
+    {
+      "frame": 2535,
+      "x": 2849,
+      "y": 5305,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2597,
+      "x": 2849,
+      "y": 5305,
+      "zoom": 0.72
+    },
+    {
+      "frame": 2612,
+      "x": 4000,
+      "y": 5348,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2651,
+      "x": 4000,
+      "y": 5348,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2690,
+      "x": 4000,
+      "y": 5348,
+      "zoom": 0.88
+    },
+    {
+      "frame": 2705,
+      "x": 3974,
+      "y": 6150,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2746,
+      "x": 3974,
+      "y": 6150,
+      "zoom": 0.82
+    },
+    {
+      "frame": 2786,
+      "x": 3974,
+      "y": 6150,
+      "zoom": 0.76
+    },
+    {
+      "frame": 2801,
+      "x": 2820,
+      "y": 6156,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2851,
+      "x": 2820,
+      "y": 6156,
+      "zoom": 0.9
+    },
+    {
+      "frame": 2901,
+      "x": 2820,
+      "y": 6156,
+      "zoom": 0.84
+    },
+    {
+      "frame": 2916,
+      "x": 1634,
+      "y": 6130,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2989,
+      "x": 1634,
+      "y": 6130,
+      "zoom": 0.72
+    },
+    {
+      "frame": 3004,
+      "x": 432,
+      "y": 6141,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 3061,
+      "x": 432,
+      "y": 6141,
+      "zoom": 0.88
+    },
+    {
+      "frame": 3076,
+      "x": 476,
+      "y": 6956,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 3178,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.44,
+      "sfx": "audio/Riser 1.wav",
+      "sfxVolume": 0.45
+    },
+    {
+      "frame": 3226,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.48
+    }
+  ],
+  "items": [
+    {
+      "type": "terrain3d",
+      "startFrame": 0,
+      "x": 212,
+      "y": 209,
+      "width": 920,
+      "height": 560,
+      "caption": "KILL EMPEROR VALENS BATTLEFIELD",
+      "palette": "ocean",
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 10,
+      "x": 212,
+      "y": 161,
+      "text": "KILL EMPEROR VALENS BATTLEFIELD",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 24,
+      "x": 632,
+      "y": 519,
+      "label": "FATAL BLOW",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 90,
+      "x": 1420,
+      "y": 236,
+      "width": 500,
+      "height": 360,
+      "tilt": -2,
+      "image": "images/fall-of-roman-empire/ch3-b2-first-time-legions.jpg",
+      "placeholder": "FIRST TIME LEGIONS LOOK",
+      "caption": "FIRST TIME LEGIONS LOOK",
+      "sfx": "audio/camera shot flash 4.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 100,
+      "x": 1420,
+      "y": 188,
+      "text": "FIRST TIME LEGIONS LOOK",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 85,
+      "x1": 672,
+      "y1": 439,
+      "x2": 1670,
+      "y2": 366,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 186,
+      "x": 2553,
+      "y": 208,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.9,
+      "image": "images/fall-of-roman-empire/ch3-b3-comes-winter-406.jpg",
+      "placeholder": "COMES WINTER 406 AD",
+      "caption": "COMES WINTER 406 AD",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 208
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 196,
+      "x": 2553,
+      "y": 160,
+      "text": "COMES WINTER 406 AD",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 181,
+      "x1": 1670,
+      "y1": 366,
+      "x2": 2803,
+      "y2": 338,
+      "sag": 75
+    },
+    {
+      "type": "terrain3d",
+      "startFrame": 281,
+      "x": 3755,
+      "y": 194,
+      "width": 920,
+      "height": 560,
+      "caption": "RHINE RIVER FREEZES SOLID",
+      "palette": "ocean",
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 291,
+      "x": 3755,
+      "y": 146,
+      "text": "RHINE RIVER FREEZES SOLID",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 276,
+      "x1": 2803,
+      "y1": 338,
+      "x2": 4215,
+      "y2": 424,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 366,
+      "x": 3726,
+      "y": 1026,
+      "width": 450,
+      "height": 300,
+      "tilt": 4.6,
+      "title": "ACROSS ICE MARCH",
+      "bullets": [
+        {
+          "text": "- ACROSS THE ICE MARCH VANDALS",
+          "startFrame": 376
+        },
+        {
+          "text": "- ALANS",
+          "startFrame": 394
+        },
+        {
+          "text": "- AND SUEBI",
+          "startFrame": 412
+        }
+      ],
+      "sfx": "audio/pop_7e9Is8L.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 376,
+      "x": 3726,
+      "y": 978,
+      "text": "ACROSS ICE MARCH VANDALS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 361,
+      "x1": 4215,
+      "y1": 424,
+      "x2": 3951,
+      "y2": 1126,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 469,
+      "x": 2583,
+      "y": 1052,
+      "width": 540,
+      "height": 410,
+      "caption": "POURING STRAIGHT FRANCE SPAIN",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 479,
+      "x": 2583,
+      "y": 1004,
+      "text": "POURING STRAIGHT FRANCE SPAIN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 464,
+      "x1": 3951,
+      "y1": 1126,
+      "x2": 2853,
+      "y2": 1207,
+      "sag": 75
+    },
+    {
+      "type": "geomap",
+      "startFrame": 542,
+      "x": 1374,
+      "y": 1067,
+      "width": 980,
+      "height": 560,
+      "title": "ROME PULLS BACK LEGIONS",
+      "center": [
+        12.49,
+        41.9
+      ],
+      "scale": 980,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9,
+          "appearFrame": 542
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87,
+          "appearFrame": 556
+        },
+        {
+          "name": "BRITAIN",
+          "lon": -1.5,
+          "lat": 52.5,
+          "appearFrame": 570
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ],
+          "startFrame": 560
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            -1.5,
+            52.5
+          ],
+          "startFrame": 574
+        }
+      ],
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 552,
+      "x": 1374,
+      "y": 1019,
+      "text": "ROME PULLS BACK LEGIONS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 537,
+      "x1": 2853,
+      "y1": 1207,
+      "x2": 1864,
+      "y2": 1297,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 629,
+      "x": 201,
+      "y": 1055,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.5,
+      "image": "images/fall-of-roman-empire/ch3-b8-leaving-distant-prov.jpg",
+      "placeholder": "LEAVING DISTANT PROVINCES FE",
+      "caption": "LEAVING DISTANT PROVINCES FE",
+      "sfx": "audio/camera shot flash 2.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 639,
+      "x": 201,
+      "y": 1007,
+      "text": "LEAVING DISTANT PROVINCES FEND",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 624,
+      "x1": 1864,
+      "y1": 1297,
+      "x2": 451,
+      "y2": 1185,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 713,
+      "x": 214,
+      "y": 1865,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.2,
+      "image": "images/fall-of-roman-empire/ch3-b9-capital-clings-one.jpg",
+      "placeholder": "CAPITAL CLINGS ONE PROUD",
+      "caption": "CAPITAL CLINGS ONE PROUD",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 735
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 723,
+      "x": 214,
+      "y": 1817,
+      "text": "CAPITAL CLINGS ONE PROUD",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 708,
+      "x1": 451,
+      "y1": 1185,
+      "x2": 464,
+      "y2": 1995,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 819,
+      "x": 1407,
+      "y": 1851,
+      "width": 450,
+      "height": 300,
+      "tilt": -1.7,
+      "title": "FOREIGN ARMY STEPPED",
+      "bullets": [
+        {
+          "text": "- NO FOREIGN ARMY HAS STEPPED",
+          "startFrame": 829
+        },
+        {
+          "text": "- INSIDE ROME FOR EIGHT HUNDRED",
+          "startFrame": 847
+        },
+        {
+          "text": "- YEARS.",
+          "startFrame": 865
+        }
+      ],
+      "sfx": "audio/mouse-click-sound.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 829,
+      "x": 1407,
+      "y": 1803,
+      "text": "FOREIGN ARMY STEPPED INSIDE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 814,
+      "x1": 464,
+      "y1": 1995,
+      "x2": 1632,
+      "y2": 1951,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 952,
+      "x": 2546,
+      "y": 1835,
+      "width": 500,
+      "height": 360,
+      "tilt": 3.1,
+      "image": "images/fall-of-roman-empire/ch3-b11-illusion-shatters-au.jpg",
+      "placeholder": "ILLUSION SHATTERS AUGUST 24",
+      "caption": "ILLUSION SHATTERS AUGUST 24",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 974
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 962,
+      "x": 2546,
+      "y": 1787,
+      "text": "410 | ILLUSION SHATTERS AUGUST 24",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 947,
+      "x1": 1632,
+      "y1": 1951,
+      "x2": 2796,
+      "y2": 1965,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1087,
+      "x": 3758,
+      "y": 1843,
+      "width": 450,
+      "height": 300,
+      "tilt": 1.2,
+      "title": "ALARIC KING VISIGOTHS",
+      "bullets": [
+        {
+          "text": "- ALARIC",
+          "startFrame": 1097
+        },
+        {
+          "text": "- KING OF THE VISIGOTHS",
+          "startFrame": 1115
+        },
+        {
+          "text": "- SURROUNDS THE CITY.",
+          "startFrame": 1133
+        }
+      ],
+      "sfx": "audio/click.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1097,
+      "x": 3758,
+      "y": 1795,
+      "text": "ALARIC KING VISIGOTHS SURROUNDS",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1082,
+      "x1": 2796,
+      "y1": 1965,
+      "x2": 3983,
+      "y2": 1943,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1177,
+      "x": 3768,
+      "y": 2668,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.3,
+      "image": "images/fall-of-roman-empire/ch3-b13-inside-starvation-fo.jpg",
+      "placeholder": "INSIDE STARVATION FORCES DES",
+      "caption": "INSIDE STARVATION FORCES DES",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1199
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1187,
+      "x": 3768,
+      "y": 2620,
+      "text": "INSIDE STARVATION FORCES DESPERATE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1172,
+      "x1": 3983,
+      "y1": 1943,
+      "x2": 4018,
+      "y2": 2798,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1309,
+      "x": 2581,
+      "y": 2670,
+      "width": 450,
+      "height": 300,
+      "tilt": -3.3,
+      "title": "NIGHT SOMEONE OPENS",
+      "bullets": [
+        {
+          "text": "- AT NIGHT",
+          "startFrame": 1319
+        },
+        {
+          "text": "- SOMEONE OPENS THE SALARIAN GATE FROM",
+          "startFrame": 1337
+        }
+      ],
+      "sfx": "audio/pop-up-something-160353.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1319,
+      "x": 2581,
+      "y": 2622,
+      "text": "NIGHT SOMEONE OPENS SALARIAN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1304,
+      "x1": 4018,
+      "y1": 2798,
+      "x2": 2806,
+      "y2": 2770,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1424,
+      "x": 1369,
+      "y": 2684,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.4,
+      "image": "images/fall-of-roman-empire/ch3-b15-rome-betrayed.jpg",
+      "placeholder": "ROME BETRAYED",
+      "caption": "ROME BETRAYED",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1446
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1434,
+      "x": 1369,
+      "y": 2636,
+      "text": "ROME BETRAYED",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 1448,
+      "x": 1579,
+      "y": 2894,
+      "label": "BETRAYED",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1419,
+      "x1": 2806,
+      "y1": 2770,
+      "x2": 1619,
+      "y2": 2814,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1475,
+      "x": 180,
+      "y": 2685,
+      "width": 450,
+      "height": 300,
+      "tilt": -1.7,
+      "title": "THREE DAYS VISIGOTH",
+      "bullets": [
+        {
+          "text": "- FOR THREE DAYS",
+          "startFrame": 1485
+        },
+        {
+          "text": "- VISIGOTH WARRIORS MARCH THROUGH PALACES",
+          "startFrame": 1503
+        },
+        {
+          "text": "- TEMPLES",
+          "startFrame": 1521
+        }
+      ],
+      "sfx": "audio/Mouse Click.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1485,
+      "x": 180,
+      "y": 2637,
+      "text": "THREE DAYS VISIGOTH WARRIORS",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1470,
+      "x1": 1619,
+      "y1": 2814,
+      "x2": 405,
+      "y2": 2785,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 1604,
+      "x": 206,
+      "y": 3470,
+      "width": 540,
+      "height": 410,
+      "caption": "FORUMS STRIPPING GOLD SILVER",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1614,
+      "x": 206,
+      "y": 3422,
+      "text": "FORUMS STRIPPING GOLD SILVER",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1599,
+      "x1": 405,
+      "y1": 2785,
+      "x2": 476,
+      "y2": 3625,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1676,
+      "x": 1363,
+      "y": 3523,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.9,
+      "image": "images/fall-of-roman-empire/ch3-b18-citizens-watch-disbe.jpg",
+      "placeholder": "CITIZENS WATCH DISBELIEF",
+      "caption": "CITIZENS WATCH DISBELIEF",
+      "sfx": "audio/Cam shutter 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1686,
+      "x": 1363,
+      "y": 3475,
+      "text": "CITIZENS WATCH DISBELIEF",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1671,
+      "x1": 476,
+      "y1": 3625,
+      "x2": 1613,
+      "y2": 3653,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1742,
+      "x": 2587,
+      "y": 3467,
+      "width": 500,
+      "height": 360,
+      "tilt": 3.1,
+      "image": "images/fall-of-roman-empire/ch3-b19-news-reaches-jerome.jpg",
+      "placeholder": "NEWS REACHES JEROME DISTANT",
+      "caption": "NEWS REACHES JEROME DISTANT",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1764
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1752,
+      "x": 2587,
+      "y": 3419,
+      "text": "NEWS REACHES JEROME DISTANT",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1737,
+      "x1": 1613,
+      "y1": 3653,
+      "x2": 2837,
+      "y2": 3597,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1872,
+      "x": 3731,
+      "y": 3503,
+      "width": 450,
+      "height": 300,
+      "tilt": -0.8,
+      "title": "IF ROME PERISH",
+      "bullets": [
+        {
+          "text": "- IF ROME CAN PERISH",
+          "startFrame": 1882
+        },
+        {
+          "text": "- HE WRITES",
+          "startFrame": 1900
+        },
+        {
+          "text": "- WHAT CAN BE SAFE?",
+          "startFrame": 1918
+        }
+      ],
+      "sfx": "audio/pop_7e9Is8L (1).mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1882,
+      "x": 3731,
+      "y": 3455,
+      "text": "IF ROME PERISH WRITES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1867,
+      "x1": 2837,
+      "y1": 3597,
+      "x2": 3956,
+      "y2": 3603,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1986,
+      "x": 3774,
+      "y": 4314,
+      "width": 500,
+      "height": 360,
+      "tilt": -1.8,
+      "image": "images/fall-of-roman-empire/ch3-b21-city-survives-anothe.jpg",
+      "placeholder": "CITY SURVIVES ANOTHER FORTY-",
+      "caption": "CITY SURVIVES ANOTHER FORTY-",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2008
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1996,
+      "x": 3774,
+      "y": 4266,
+      "text": "CITY SURVIVES ANOTHER FORTY-FIVE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1981,
+      "x1": 3956,
+      "y1": 3603,
+      "x2": 4024,
+      "y2": 4444,
+      "sag": 75
+    },
+    {
+      "type": "terrain3d",
+      "startFrame": 2108,
+      "x": 2610,
+      "y": 4286,
+      "width": 920,
+      "height": 560,
+      "caption": "ACROSS MEDITERRANEAN SEA FAR",
+      "palette": "ocean",
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2118,
+      "x": 2610,
+      "y": 4238,
+      "text": "ACROSS MEDITERRANEAN SEA FAR",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2103,
+      "x1": 4024,
+      "y1": 4444,
+      "x2": 3070,
+      "y2": 4516,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2240,
+      "x": 1410,
+      "y": 4336,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.8,
+      "image": "images/fall-of-roman-empire/ch3-b23-vandals-cross-north.jpg",
+      "placeholder": "VANDALS CROSS NORTH AFRICA",
+      "caption": "VANDALS CROSS NORTH AFRICA",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2262
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2250,
+      "x": 1410,
+      "y": 4288,
+      "text": "VANDALS CROSS NORTH AFRICA",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2235,
+      "x1": 3070,
+      "y1": 4516,
+      "x2": 1660,
+      "y2": 4466,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 2294,
+      "x": 228,
+      "y": 4310,
+      "width": 540,
+      "height": 410,
+      "caption": "SEIZE CARTHAGE 439 AD",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2304,
+      "x": 228,
+      "y": 4262,
+      "text": "SEIZE CARTHAGE 439 AD",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2289,
+      "x1": 1660,
+      "y1": 4466,
+      "x2": 498,
+      "y2": 4465,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2381,
+      "x": 211,
+      "y": 5141,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.9,
+      "image": "images/fall-of-roman-empire/ch3-b25-single-stroke-rome.jpg",
+      "placeholder": "SINGLE STROKE ROME LOSES",
+      "caption": "SINGLE STROKE ROME LOSES",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2403
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2391,
+      "x": 211,
+      "y": 5093,
+      "text": "SINGLE STROKE ROME LOSES",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2376,
+      "x1": 498,
+      "y1": 4465,
+      "x2": 461,
+      "y2": 5271,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2486,
+      "x": 1369,
+      "y": 5165,
+      "width": 500,
+      "height": 360,
+      "tilt": -1.5,
+      "image": "images/fall-of-roman-empire/ch3-b26-tax-lifeline.jpg",
+      "placeholder": "TAX LIFELINE",
+      "caption": "TAX LIFELINE",
+      "sfx": "audio/camera shot flash 4.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2496,
+      "x": 1369,
+      "y": 5117,
+      "text": "TAX LIFELINE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2481,
+      "x1": 461,
+      "y1": 5271,
+      "x2": 1619,
+      "y2": 5295,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2535,
+      "x": 2599,
+      "y": 5125,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.2,
+      "image": "images/fall-of-roman-empire/ch3-b27-african-wheat-italy.jpg",
+      "placeholder": "AFRICAN WHEAT ITALY STARVES",
+      "caption": "AFRICAN WHEAT ITALY STARVES",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2557
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2545,
+      "x": 2599,
+      "y": 5077,
+      "text": "AFRICAN WHEAT ITALY STARVES",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2530,
+      "x1": 1619,
+      "y1": 5295,
+      "x2": 2849,
+      "y2": 5255,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 2612,
+      "x": 3730,
+      "y": 5143,
+      "width": 540,
+      "height": 410,
+      "caption": "AFRICAN GOLD WESTERN ARMY",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2622,
+      "x": 3730,
+      "y": 5095,
+      "text": "AFRICAN GOLD WESTERN ARMY",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2607,
+      "x1": 2849,
+      "y1": 5255,
+      "x2": 4000,
+      "y2": 5298,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2705,
+      "x": 3724,
+      "y": 5970,
+      "width": 500,
+      "height": 360,
+      "tilt": -4.5,
+      "image": "images/fall-of-roman-empire/ch3-b29-rome-longer-pay.jpg",
+      "placeholder": "ROME LONGER PAY OWN",
+      "caption": "ROME LONGER PAY OWN",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2727
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2715,
+      "x": 3724,
+      "y": 5922,
+      "text": "ROME LONGER PAY OWN",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2700,
+      "x1": 4000,
+      "y1": 5298,
+      "x2": 3974,
+      "y2": 6100,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 2801,
+      "x": 2550,
+      "y": 5951,
+      "width": 540,
+      "height": 410,
+      "caption": "INSTEAD EMPERORS HIRE BARBARIAN",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2811,
+      "x": 2550,
+      "y": 5903,
+      "text": "INSTEAD EMPERORS HIRE BARBARIAN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2796,
+      "x1": 3974,
+      "y1": 6100,
+      "x2": 2820,
+      "y2": 6106,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2916,
+      "x": 1384,
+      "y": 5950,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.3,
+      "image": "images/fall-of-roman-empire/ch3-b31-rome-defenders-longe.jpg",
+      "placeholder": "ROME DEFENDERS LONGER ROMAN",
+      "caption": "ROME DEFENDERS LONGER ROMAN",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2938
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2926,
+      "x": 1384,
+      "y": 5902,
+      "text": "ROME DEFENDERS LONGER ROMAN",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2911,
+      "x1": 2820,
+      "y1": 6106,
+      "x2": 1634,
+      "y2": 6080,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 3004,
+      "x": 182,
+      "y": 5961,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.8,
+      "image": "images/fall-of-roman-empire/ch3-b32-warlords-private-loy.jpg",
+      "placeholder": "WARLORDS PRIVATE LOYALTIES",
+      "caption": "WARLORDS PRIVATE LOYALTIES",
+      "sfx": "audio/Cam shutter 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 3014,
+      "x": 182,
+      "y": 5913,
+      "text": "WARLORDS PRIVATE LOYALTIES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2999,
+      "x1": 1634,
+      "y1": 6080,
+      "x2": 432,
+      "y2": 6091,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 3076,
+      "x": 226,
+      "y": 6776,
+      "width": 500,
+      "height": 360,
+      "tilt": 0.5,
+      "image": "images/fall-of-roman-empire/ch3-b33-455-ad-vandals.jpg",
+      "placeholder": "455 AD VANDALS LAUNCH",
+      "caption": "455 AD VANDALS LAUNCH",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 3098
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 3086,
+      "x": 226,
+      "y": 6728,
+      "text": "455 AD VANDALS LAUNCH",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 3071,
+      "x1": 432,
+      "y1": 6091,
+      "x2": 476,
+      "y2": 6906,
+      "sag": 75
+    }
+  ],
+  "captions": [
+    {
+      "text": "and",
+      "startMs": 20,
+      "endMs": 230,
+      "timestampMs": 520,
+      "confidence": 0.0810186
+    },
+    {
+      "text": " kill",
+      "startMs": 230,
+      "endMs": 530,
+      "timestampMs": 800,
+      "confidence": 0.988817
+    },
+    {
+      "text": " Emperor",
+      "startMs": 530,
+      "endMs": 1060,
+      "timestampMs": 1280,
+      "confidence": 0.909911
+    },
+    {
+      "text": " Val",
+      "startMs": 1060,
+      "endMs": 1290,
+      "timestampMs": 1600,
+      "confidence": 0.91601
+    },
+    {
+      "text": "ens",
+      "startMs": 1290,
+      "endMs": 1520,
+      "timestampMs": 1780,
+      "confidence": 0.814975
+    },
+    {
+      "text": " on",
+      "startMs": 1520,
+      "endMs": 1670,
+      "timestampMs": 1940,
+      "confidence": 0.988108
+    },
+    {
+      "text": " the",
+      "startMs": 1670,
+      "endMs": 1900,
+      "timestampMs": 2020,
+      "confidence": 0.991936
+    },
+    {
+      "text": " battlefield",
+      "startMs": 1900,
+      "endMs": 3000,
+      "timestampMs": 2280,
+      "confidence": 0.979672
+    },
+    {
+      "text": ".",
+      "startMs": 3000,
+      "endMs": 3000,
+      "timestampMs": 3080,
+      "confidence": 0.928511
+    },
+    {
+      "text": " For",
+      "startMs": 3000,
+      "endMs": 3350,
+      "timestampMs": 3080,
+      "confidence": 0.996485
+    },
+    {
+      "text": " the",
+      "startMs": 3350,
+      "endMs": 3420,
+      "timestampMs": 3160,
+      "confidence": 0.998216
+    },
+    {
+      "text": " first",
+      "startMs": 3420,
+      "endMs": 3770,
+      "timestampMs": 3420,
+      "confidence": 0.998908
+    },
+    {
+      "text": " time",
+      "startMs": 3770,
+      "endMs": 4220,
+      "timestampMs": 3800,
+      "confidence": 0.999462
+    },
+    {
+      "text": ",",
+      "startMs": 4220,
+      "endMs": 4270,
+      "timestampMs": 4120,
+      "confidence": 0.923182
+    },
+    {
+      "text": " the",
+      "startMs": 4270,
+      "endMs": 4470,
+      "timestampMs": 4300,
+      "confidence": 0.94415
+    },
+    {
+      "text": " legions",
+      "startMs": 4470,
+      "endMs": 5070,
+      "timestampMs": 4640,
+      "confidence": 0.88812
+    },
+    {
+      "text": " look",
+      "startMs": 5070,
+      "endMs": 5410,
+      "timestampMs": 5120,
+      "confidence": 0.981227
+    },
+    {
+      "text": " mortal",
+      "startMs": 5410,
+      "endMs": 6190,
+      "timestampMs": 5420,
+      "confidence": 0.993636
+    },
+    {
+      "text": ".",
+      "startMs": 6190,
+      "endMs": 6200,
+      "timestampMs": 6180,
+      "confidence": 0.964854
+    },
+    {
+      "text": " Then",
+      "startMs": 6200,
+      "endMs": 6590,
+      "timestampMs": 6360,
+      "confidence": 0.997421
+    },
+    {
+      "text": " comes",
+      "startMs": 6590,
+      "endMs": 6960,
+      "timestampMs": 6680,
+      "confidence": 0.982827
+    },
+    {
+      "text": " the",
+      "startMs": 6960,
+      "endMs": 7210,
+      "timestampMs": 6880,
+      "confidence": 0.996875
+    },
+    {
+      "text": " winter",
+      "startMs": 7210,
+      "endMs": 7720,
+      "timestampMs": 7120,
+      "confidence": 0.793174
+    },
+    {
+      "text": " of",
+      "startMs": 7720,
+      "endMs": 7880,
+      "timestampMs": 7420,
+      "confidence": 0.997103
+    },
+    {
+      "text": " 406",
+      "startMs": 7880,
+      "endMs": 8660,
+      "timestampMs": 7740,
+      "confidence": 0.86773
+    },
+    {
+      "text": " AD",
+      "startMs": 8660,
+      "endMs": 9120,
+      "timestampMs": 8520,
+      "confidence": 0.867948
+    },
+    {
+      "text": ".",
+      "startMs": 9120,
+      "endMs": 9120,
+      "timestampMs": 9140,
+      "confidence": 0.913215
+    },
+    {
+      "text": " The",
+      "startMs": 9120,
+      "endMs": 9350,
+      "timestampMs": 9200,
+      "confidence": 0.994837
+    },
+    {
+      "text": " Rh",
+      "startMs": 9350,
+      "endMs": 9500,
+      "timestampMs": 9360,
+      "confidence": 0.831473
+    },
+    {
+      "text": "ine",
+      "startMs": 9500,
+      "endMs": 9720,
+      "timestampMs": 9460,
+      "confidence": 0.944444
+    },
+    {
+      "text": " River",
+      "startMs": 9720,
+      "endMs": 10110,
+      "timestampMs": 9680,
+      "confidence": 0.956412
+    },
+    {
+      "text": " freezes",
+      "startMs": 10110,
+      "endMs": 10630,
+      "timestampMs": 10240,
+      "confidence": 0.986852
+    },
+    {
+      "text": " solid",
+      "startMs": 10630,
+      "endMs": 11020,
+      "timestampMs": 10740,
+      "confidence": 0.99694
+    },
+    {
+      "text": " in",
+      "startMs": 11020,
+      "endMs": 11210,
+      "timestampMs": 11000,
+      "confidence": 0.984891
+    },
+    {
+      "text": " bitter",
+      "startMs": 11210,
+      "endMs": 11630,
+      "timestampMs": 11300,
+      "confidence": 0.994916
+    },
+    {
+      "text": " cold",
+      "startMs": 11630,
+      "endMs": 11920,
+      "timestampMs": 11640,
+      "confidence": 0.993265
+    },
+    {
+      "text": ".",
+      "startMs": 11920,
+      "endMs": 12200,
+      "timestampMs": 12200,
+      "confidence": 0.974658
+    },
+    {
+      "text": " Across",
+      "startMs": 12200,
+      "endMs": 12640,
+      "timestampMs": 12360,
+      "confidence": 0.99521
+    },
+    {
+      "text": " the",
+      "startMs": 12640,
+      "endMs": 12830,
+      "timestampMs": 12680,
+      "confidence": 0.99963
+    },
+    {
+      "text": " ice",
+      "startMs": 12830,
+      "endMs": 13040,
+      "timestampMs": 12860,
+      "confidence": 0.989018
+    },
+    {
+      "text": ",",
+      "startMs": 13040,
+      "endMs": 13180,
+      "timestampMs": 13120,
+      "confidence": 0.77268
+    },
+    {
+      "text": " march",
+      "startMs": 13180,
+      "endMs": 13530,
+      "timestampMs": 13240,
+      "confidence": 0.728592
+    },
+    {
+      "text": " V",
+      "startMs": 13530,
+      "endMs": 13600,
+      "timestampMs": 13500,
+      "confidence": 0.635118
+    },
+    {
+      "text": "andals",
+      "startMs": 13600,
+      "endMs": 14010,
+      "timestampMs": 13740,
+      "confidence": 0.969442
+    },
+    {
+      "text": ",",
+      "startMs": 14010,
+      "endMs": 14220,
+      "timestampMs": 14240,
+      "confidence": 0.991189
+    },
+    {
+      "text": " All",
+      "startMs": 14220,
+      "endMs": 14480,
+      "timestampMs": 14360,
+      "confidence": 0.187602
+    },
+    {
+      "text": "ens",
+      "startMs": 14480,
+      "endMs": 14770,
+      "timestampMs": 14600,
+      "confidence": 0.954794
+    },
+    {
+      "text": ",",
+      "startMs": 14770,
+      "endMs": 14930,
+      "timestampMs": 14780,
+      "confidence": 0.473317
+    },
+    {
+      "text": " and",
+      "startMs": 14930,
+      "endMs": 15190,
+      "timestampMs": 14840,
+      "confidence": 0.945056
+    },
+    {
+      "text": " Su",
+      "startMs": 15190,
+      "endMs": 15350,
+      "timestampMs": 15060,
+      "confidence": 0.496418
+    },
+    {
+      "text": "ibi",
+      "startMs": 15350,
+      "endMs": 15640,
+      "timestampMs": 15260,
+      "confidence": 0.364458
+    },
+    {
+      "text": ",",
+      "startMs": 15640,
+      "endMs": 15640,
+      "timestampMs": 15560,
+      "confidence": 0.800454
+    },
+    {
+      "text": " pouring",
+      "startMs": 15640,
+      "endMs": 16100,
+      "timestampMs": 15780,
+      "confidence": 0.995921
+    },
+    {
+      "text": " straight",
+      "startMs": 16100,
+      "endMs": 16810,
+      "timestampMs": 16200,
+      "confidence": 0.998957
+    },
+    {
+      "text": " into",
+      "startMs": 16810,
+      "endMs": 16920,
+      "timestampMs": 16580,
+      "confidence": 0.99631
+    },
+    {
+      "text": " France",
+      "startMs": 16920,
+      "endMs": 17320,
+      "timestampMs": 16900,
+      "confidence": 0.99918
+    },
+    {
+      "text": " and",
+      "startMs": 17320,
+      "endMs": 17520,
+      "timestampMs": 17220,
+      "confidence": 0.992135
+    },
+    {
+      "text": " Spain",
+      "startMs": 17520,
+      "endMs": 18080,
+      "timestampMs": 17500,
+      "confidence": 0.999533
+    },
+    {
+      "text": ".",
+      "startMs": 18080,
+      "endMs": 18080,
+      "timestampMs": 18080,
+      "confidence": 0.891331
+    },
+    {
+      "text": " Rome",
+      "startMs": 18080,
+      "endMs": 18310,
+      "timestampMs": 18260,
+      "confidence": 0.991692
+    },
+    {
+      "text": " pulls",
+      "startMs": 18310,
+      "endMs": 18600,
+      "timestampMs": 18560,
+      "confidence": 0.99878
+    },
+    {
+      "text": " back",
+      "startMs": 18600,
+      "endMs": 18830,
+      "timestampMs": 18840,
+      "confidence": 0.998129
+    },
+    {
+      "text": " legions",
+      "startMs": 18830,
+      "endMs": 19240,
+      "timestampMs": 19080,
+      "confidence": 0.983386
+    },
+    {
+      "text": " from",
+      "startMs": 19240,
+      "endMs": 19470,
+      "timestampMs": 19440,
+      "confidence": 0.991276
+    },
+    {
+      "text": " Britain",
+      "startMs": 19470,
+      "endMs": 19920,
+      "timestampMs": 19680,
+      "confidence": 0.994789
+    },
+    {
+      "text": " to",
+      "startMs": 19920,
+      "endMs": 20080,
+      "timestampMs": 19980,
+      "confidence": 0.850497
+    },
+    {
+      "text": " defend",
+      "startMs": 20080,
+      "endMs": 20560,
+      "timestampMs": 20200,
+      "confidence": 0.999075
+    },
+    {
+      "text": " Italy",
+      "startMs": 20560,
+      "endMs": 20980,
+      "timestampMs": 20520,
+      "confidence": 0.999645
+    },
+    {
+      "text": ",",
+      "startMs": 20980,
+      "endMs": 20980,
+      "timestampMs": 20960,
+      "confidence": 0.948476
+    },
+    {
+      "text": " leaving",
+      "startMs": 20980,
+      "endMs": 21410,
+      "timestampMs": 21180,
+      "confidence": 0.99943
+    },
+    {
+      "text": " distant",
+      "startMs": 21410,
+      "endMs": 21840,
+      "timestampMs": 21500,
+      "confidence": 0.999093
+    },
+    {
+      "text": " provinces",
+      "startMs": 21840,
+      "endMs": 22390,
+      "timestampMs": 21880,
+      "confidence": 0.995815
+    },
+    {
+      "text": " to",
+      "startMs": 22390,
+      "endMs": 22520,
+      "timestampMs": 22360,
+      "confidence": 0.996236
+    },
+    {
+      "text": " fend",
+      "startMs": 22520,
+      "endMs": 22750,
+      "timestampMs": 22560,
+      "confidence": 0.999159
+    },
+    {
+      "text": " for",
+      "startMs": 22750,
+      "endMs": 22930,
+      "timestampMs": 22760,
+      "confidence": 0.999375
+    },
+    {
+      "text": " themselves",
+      "startMs": 22930,
+      "endMs": 23760,
+      "timestampMs": 22920,
+      "confidence": 0.999819
+    },
+    {
+      "text": ".",
+      "startMs": 23760,
+      "endMs": 23760,
+      "timestampMs": 23760,
+      "confidence": 0.998411
+    },
+    {
+      "text": " Still",
+      "startMs": 23760,
+      "endMs": 24160,
+      "timestampMs": 24060,
+      "confidence": 0.998795
+    },
+    {
+      "text": ",",
+      "startMs": 24160,
+      "endMs": 24450,
+      "timestampMs": 24380,
+      "confidence": 0.934374
+    },
+    {
+      "text": " the",
+      "startMs": 24450,
+      "endMs": 24560,
+      "timestampMs": 24480,
+      "confidence": 0.99752
+    },
+    {
+      "text": " capital",
+      "startMs": 24560,
+      "endMs": 25140,
+      "timestampMs": 24780,
+      "confidence": 0.792285
+    },
+    {
+      "text": " cl",
+      "startMs": 25140,
+      "endMs": 25280,
+      "timestampMs": 25140,
+      "confidence": 0.897694
+    },
+    {
+      "text": "ings",
+      "startMs": 25280,
+      "endMs": 25600,
+      "timestampMs": 25360,
+      "confidence": 0.997591
+    },
+    {
+      "text": " to",
+      "startMs": 25600,
+      "endMs": 25760,
+      "timestampMs": 25520,
+      "confidence": 0.99899
+    },
+    {
+      "text": " one",
+      "startMs": 25760,
+      "endMs": 25990,
+      "timestampMs": 25820,
+      "confidence": 0.995813
+    },
+    {
+      "text": " proud",
+      "startMs": 25990,
+      "endMs": 26390,
+      "timestampMs": 26220,
+      "confidence": 0.997368
+    },
+    {
+      "text": " illusion",
+      "startMs": 26390,
+      "endMs": 27300,
+      "timestampMs": 26600,
+      "confidence": 0.931147
+    },
+    {
+      "text": ".",
+      "startMs": 27300,
+      "endMs": 27300,
+      "timestampMs": 27280,
+      "confidence": 0.976938
+    },
+    {
+      "text": " No",
+      "startMs": 27310,
+      "endMs": 27460,
+      "timestampMs": 27520,
+      "confidence": 0.987138
+    },
+    {
+      "text": " foreign",
+      "startMs": 27460,
+      "endMs": 28040,
+      "timestampMs": 27820,
+      "confidence": 0.988297
+    },
+    {
+      "text": " army",
+      "startMs": 28040,
+      "endMs": 28370,
+      "timestampMs": 28280,
+      "confidence": 0.995883
+    },
+    {
+      "text": " has",
+      "startMs": 28370,
+      "endMs": 28620,
+      "timestampMs": 28540,
+      "confidence": 0.997927
+    },
+    {
+      "text": " stepped",
+      "startMs": 28620,
+      "endMs": 29200,
+      "timestampMs": 28760,
+      "confidence": 0.99756
+    },
+    {
+      "text": " inside",
+      "startMs": 29200,
+      "endMs": 29690,
+      "timestampMs": 29220,
+      "confidence": 0.997868
+    },
+    {
+      "text": " Rome",
+      "startMs": 29690,
+      "endMs": 30050,
+      "timestampMs": 29500,
+      "confidence": 0.998255
+    },
+    {
+      "text": " for",
+      "startMs": 30050,
+      "endMs": 30370,
+      "timestampMs": 29840,
+      "confidence": 0.997229
+    },
+    {
+      "text": " 800",
+      "startMs": 30370,
+      "endMs": 31010,
+      "timestampMs": 30200,
+      "confidence": 0.901621
+    },
+    {
+      "text": " years",
+      "startMs": 31010,
+      "endMs": 31720,
+      "timestampMs": 31020,
+      "confidence": 0.999174
+    },
+    {
+      "text": ".",
+      "startMs": 31720,
+      "endMs": 31720,
+      "timestampMs": 31720,
+      "confidence": 0.986828
+    },
+    {
+      "text": " That",
+      "startMs": 31720,
+      "endMs": 32050,
+      "timestampMs": 31860,
+      "confidence": 0.998843
+    },
+    {
+      "text": " illusion",
+      "startMs": 32050,
+      "endMs": 32720,
+      "timestampMs": 32120,
+      "confidence": 0.97847
+    },
+    {
+      "text": " sh",
+      "startMs": 32720,
+      "endMs": 32890,
+      "timestampMs": 32620,
+      "confidence": 0.942518
+    },
+    {
+      "text": "atters",
+      "startMs": 32890,
+      "endMs": 33390,
+      "timestampMs": 32800,
+      "confidence": 0.99613
+    },
+    {
+      "text": " on",
+      "startMs": 33390,
+      "endMs": 33560,
+      "timestampMs": 33180,
+      "confidence": 0.984652
+    },
+    {
+      "text": " August",
+      "startMs": 33560,
+      "endMs": 34060,
+      "timestampMs": 33500,
+      "confidence": 0.941879
+    },
+    {
+      "text": " 24",
+      "startMs": 34060,
+      "endMs": 34590,
+      "timestampMs": 33820,
+      "confidence": 0.997994
+    },
+    {
+      "text": "th",
+      "startMs": 34590,
+      "endMs": 34720,
+      "timestampMs": 34380,
+      "confidence": 0.646452
+    },
+    {
+      "text": " 410",
+      "startMs": 34720,
+      "endMs": 35470,
+      "timestampMs": 34820,
+      "confidence": 0.616383
+    },
+    {
+      "text": " AD",
+      "startMs": 35470,
+      "endMs": 35960,
+      "timestampMs": 35440,
+      "confidence": 0.952538
+    },
+    {
+      "text": ".",
+      "startMs": 35960,
+      "endMs": 35960,
+      "timestampMs": 35860,
+      "confidence": 0.994617
+    },
+    {
+      "text": " Al",
+      "startMs": 35960,
+      "endMs": 36090,
+      "timestampMs": 36100,
+      "confidence": 0.757068
+    },
+    {
+      "text": "ar",
+      "startMs": 36090,
+      "endMs": 36220,
+      "timestampMs": 36240,
+      "confidence": 0.718951
+    },
+    {
+      "text": "ic",
+      "startMs": 36220,
+      "endMs": 36400,
+      "timestampMs": 36400,
+      "confidence": 0.969023
+    },
+    {
+      "text": ",",
+      "startMs": 36400,
+      "endMs": 36650,
+      "timestampMs": 36620,
+      "confidence": 0.945152
+    },
+    {
+      "text": " king",
+      "startMs": 36650,
+      "endMs": 36750,
+      "timestampMs": 36780,
+      "confidence": 0.64656
+    },
+    {
+      "text": " of",
+      "startMs": 36750,
+      "endMs": 36880,
+      "timestampMs": 36940,
+      "confidence": 0.999283
+    },
+    {
+      "text": " the",
+      "startMs": 36880,
+      "endMs": 37080,
+      "timestampMs": 37040,
+      "confidence": 0.995636
+    },
+    {
+      "text": " Vis",
+      "startMs": 37080,
+      "endMs": 37280,
+      "timestampMs": 37200,
+      "confidence": 0.968271
+    },
+    {
+      "text": "ig",
+      "startMs": 37280,
+      "endMs": 37410,
+      "timestampMs": 37360,
+      "confidence": 0.982545
+    },
+    {
+      "text": "oths",
+      "startMs": 37410,
+      "endMs": 37680,
+      "timestampMs": 37500,
+      "confidence": 0.9961
+    },
+    {
+      "text": ",",
+      "startMs": 37680,
+      "endMs": 37850,
+      "timestampMs": 37840,
+      "confidence": 0.974896
+    },
+    {
+      "text": " surrounds",
+      "startMs": 37850,
+      "endMs": 38440,
+      "timestampMs": 38060,
+      "confidence": 0.987512
+    },
+    {
+      "text": " the",
+      "startMs": 38440,
+      "endMs": 38630,
+      "timestampMs": 38480,
+      "confidence": 0.99938
+    },
+    {
+      "text": " city",
+      "startMs": 38630,
+      "endMs": 39220,
+      "timestampMs": 38700,
+      "confidence": 0.99721
+    },
+    {
+      "text": ".",
+      "startMs": 39220,
+      "endMs": 39220,
+      "timestampMs": 39260,
+      "confidence": 0.995853
+    },
+    {
+      "text": " Inside",
+      "startMs": 39220,
+      "endMs": 39650,
+      "timestampMs": 39520,
+      "confidence": 0.990609
+    },
+    {
+      "text": ",",
+      "startMs": 39650,
+      "endMs": 40010,
+      "timestampMs": 40400,
+      "confidence": 0.971908
+    },
+    {
+      "text": " starvation",
+      "startMs": 40010,
+      "endMs": 40520,
+      "timestampMs": 40400,
+      "confidence": 0.982078
+    },
+    {
+      "text": " forces",
+      "startMs": 40520,
+      "endMs": 40950,
+      "timestampMs": 40920,
+      "confidence": 0.996423
+    },
+    {
+      "text": " desperate",
+      "startMs": 40950,
+      "endMs": 41610,
+      "timestampMs": 41340,
+      "confidence": 0.999125
+    },
+    {
+      "text": " citizens",
+      "startMs": 41610,
+      "endMs": 42220,
+      "timestampMs": 41900,
+      "confidence": 0.996396
+    },
+    {
+      "text": " to",
+      "startMs": 42220,
+      "endMs": 42360,
+      "timestampMs": 42280,
+      "confidence": 0.999916
+    },
+    {
+      "text": " turn",
+      "startMs": 42360,
+      "endMs": 42620,
+      "timestampMs": 42540,
+      "confidence": 0.999502
+    },
+    {
+      "text": " on",
+      "startMs": 42620,
+      "endMs": 42740,
+      "timestampMs": 42720,
+      "confidence": 0.99698
+    },
+    {
+      "text": " one",
+      "startMs": 42740,
+      "endMs": 42950,
+      "timestampMs": 42880,
+      "confidence": 0.998468
+    },
+    {
+      "text": " another",
+      "startMs": 42950,
+      "endMs": 43630,
+      "timestampMs": 43160,
+      "confidence": 0.999258
+    },
+    {
+      "text": ".",
+      "startMs": 43630,
+      "endMs": 43640,
+      "timestampMs": 43620,
+      "confidence": 0.994518
+    },
+    {
+      "text": " At",
+      "startMs": 43640,
+      "endMs": 43780,
+      "timestampMs": 43720,
+      "confidence": 0.999622
+    },
+    {
+      "text": " night",
+      "startMs": 43780,
+      "endMs": 44010,
+      "timestampMs": 43960,
+      "confidence": 0.999706
+    },
+    {
+      "text": ",",
+      "startMs": 44010,
+      "endMs": 44380,
+      "timestampMs": 44280,
+      "confidence": 0.96408
+    },
+    {
+      "text": " someone",
+      "startMs": 44380,
+      "endMs": 44820,
+      "timestampMs": 44600,
+      "confidence": 0.997193
+    },
+    {
+      "text": " opens",
+      "startMs": 44820,
+      "endMs": 45140,
+      "timestampMs": 45020,
+      "confidence": 0.999066
+    },
+    {
+      "text": " the",
+      "startMs": 45140,
+      "endMs": 45350,
+      "timestampMs": 45260,
+      "confidence": 0.994558
+    },
+    {
+      "text": " Sal",
+      "startMs": 45350,
+      "endMs": 45560,
+      "timestampMs": 45440,
+      "confidence": 0.238764
+    },
+    {
+      "text": "arian",
+      "startMs": 45560,
+      "endMs": 45920,
+      "timestampMs": 45780,
+      "confidence": 0.957707
+    },
+    {
+      "text": " Gate",
+      "startMs": 45920,
+      "endMs": 46280,
+      "timestampMs": 46040,
+      "confidence": 0.595467
+    },
+    {
+      "text": " from",
+      "startMs": 46280,
+      "endMs": 46560,
+      "timestampMs": 46360,
+      "confidence": 0.937596
+    },
+    {
+      "text": " the",
+      "startMs": 46560,
+      "endMs": 46780,
+      "timestampMs": 46480,
+      "confidence": 0.995655
+    },
+    {
+      "text": " inside",
+      "startMs": 46780,
+      "endMs": 47460,
+      "timestampMs": 46680,
+      "confidence": 0.998009
+    },
+    {
+      "text": ".",
+      "startMs": 47460,
+      "endMs": 47460,
+      "timestampMs": 47440,
+      "confidence": 0.969267
+    },
+    {
+      "text": " Rome",
+      "startMs": 47460,
+      "endMs": 47860,
+      "timestampMs": 47680,
+      "confidence": 0.996371
+    },
+    {
+      "text": " is",
+      "startMs": 47860,
+      "endMs": 48060,
+      "timestampMs": 48140,
+      "confidence": 0.997588
+    },
+    {
+      "text": " betrayed",
+      "startMs": 48060,
+      "endMs": 48860,
+      "timestampMs": 48440,
+      "confidence": 0.994284
+    },
+    {
+      "text": ".",
+      "startMs": 48860,
+      "endMs": 49180,
+      "timestampMs": 49220,
+      "confidence": 0.991647
+    },
+    {
+      "text": " For",
+      "startMs": 49180,
+      "endMs": 49490,
+      "timestampMs": 49280,
+      "confidence": 0.999102
+    },
+    {
+      "text": " three",
+      "startMs": 49490,
+      "endMs": 49770,
+      "timestampMs": 49520,
+      "confidence": 0.991401
+    },
+    {
+      "text": " days",
+      "startMs": 49770,
+      "endMs": 50050,
+      "timestampMs": 49920,
+      "confidence": 0.999256
+    },
+    {
+      "text": ",",
+      "startMs": 50050,
+      "endMs": 50200,
+      "timestampMs": 50260,
+      "confidence": 0.992935
+    },
+    {
+      "text": " Vis",
+      "startMs": 50200,
+      "endMs": 50420,
+      "timestampMs": 50460,
+      "confidence": 0.983081
+    },
+    {
+      "text": "ig",
+      "startMs": 50420,
+      "endMs": 50560,
+      "timestampMs": 50640,
+      "confidence": 0.996106
+    },
+    {
+      "text": "oth",
+      "startMs": 50560,
+      "endMs": 50780,
+      "timestampMs": 50760,
+      "confidence": 0.994564
+    },
+    {
+      "text": " warriors",
+      "startMs": 50780,
+      "endMs": 51420,
+      "timestampMs": 51120,
+      "confidence": 0.876725
+    },
+    {
+      "text": " march",
+      "startMs": 51420,
+      "endMs": 51850,
+      "timestampMs": 51540,
+      "confidence": 0.731247
+    },
+    {
+      "text": " through",
+      "startMs": 51850,
+      "endMs": 52060,
+      "timestampMs": 51920,
+      "confidence": 0.8021
+    },
+    {
+      "text": " pal",
+      "startMs": 52060,
+      "endMs": 52300,
+      "timestampMs": 52180,
+      "confidence": 0.774303
+    },
+    {
+      "text": "aces",
+      "startMs": 52300,
+      "endMs": 52670,
+      "timestampMs": 52400,
+      "confidence": 0.994843
+    },
+    {
+      "text": ",",
+      "startMs": 52670,
+      "endMs": 52860,
+      "timestampMs": 52800,
+      "confidence": 0.995815
+    },
+    {
+      "text": " temples",
+      "startMs": 52860,
+      "endMs": 53340,
+      "timestampMs": 53020,
+      "confidence": 0.994664
+    },
+    {
+      "text": ",",
+      "startMs": 53340,
+      "endMs": 53470,
+      "timestampMs": 53420,
+      "confidence": 0.83828
+    },
+    {
+      "text": " and",
+      "startMs": 53470,
+      "endMs": 53680,
+      "timestampMs": 53480,
+      "confidence": 0.999716
+    },
+    {
+      "text": " forums",
+      "startMs": 53680,
+      "endMs": 54100,
+      "timestampMs": 53800,
+      "confidence": 0.904413
+    },
+    {
+      "text": ",",
+      "startMs": 54100,
+      "endMs": 54310,
+      "timestampMs": 54240,
+      "confidence": 0.949843
+    },
+    {
+      "text": " stripping",
+      "startMs": 54310,
+      "endMs": 54890,
+      "timestampMs": 54580,
+      "confidence": 0.822401
+    },
+    {
+      "text": " gold",
+      "startMs": 54890,
+      "endMs": 55180,
+      "timestampMs": 54940,
+      "confidence": 0.996839
+    },
+    {
+      "text": " and",
+      "startMs": 55180,
+      "endMs": 55390,
+      "timestampMs": 55220,
+      "confidence": 0.964575
+    },
+    {
+      "text": " silver",
+      "startMs": 55390,
+      "endMs": 55820,
+      "timestampMs": 55480,
+      "confidence": 0.999465
+    },
+    {
+      "text": " while",
+      "startMs": 55860,
+      "endMs": 56170,
+      "timestampMs": 55940,
+      "confidence": 0.992426
+    },
+    {
+      "text": " citizens",
+      "startMs": 56170,
+      "endMs": 56730,
+      "timestampMs": 56320,
+      "confidence": 0.997219
+    },
+    {
+      "text": " watch",
+      "startMs": 56730,
+      "endMs": 57080,
+      "timestampMs": 56780,
+      "confidence": 0.993509
+    },
+    {
+      "text": " in",
+      "startMs": 57080,
+      "endMs": 57220,
+      "timestampMs": 56980,
+      "confidence": 0.994879
+    },
+    {
+      "text": " disbelief",
+      "startMs": 57220,
+      "endMs": 58080,
+      "timestampMs": 57340,
+      "confidence": 0.995184
+    },
+    {
+      "text": ".",
+      "startMs": 58080,
+      "endMs": 58080,
+      "timestampMs": 58120,
+      "confidence": 0.997383
+    },
+    {
+      "text": " When",
+      "startMs": 58080,
+      "endMs": 58340,
+      "timestampMs": 58200,
+      "confidence": 0.997215
+    },
+    {
+      "text": " news",
+      "startMs": 58340,
+      "endMs": 58590,
+      "timestampMs": 58400,
+      "confidence": 0.995251
+    },
+    {
+      "text": " reaches",
+      "startMs": 58590,
+      "endMs": 59060,
+      "timestampMs": 58800,
+      "confidence": 0.997149
+    },
+    {
+      "text": " Jerome",
+      "startMs": 59060,
+      "endMs": 59460,
+      "timestampMs": 59200,
+      "confidence": 0.975986
+    },
+    {
+      "text": " in",
+      "startMs": 59460,
+      "endMs": 59620,
+      "timestampMs": 59500,
+      "confidence": 0.944997
+    },
+    {
+      "text": " distant",
+      "startMs": 59620,
+      "endMs": 60050,
+      "timestampMs": 59800,
+      "confidence": 0.872652
+    },
+    {
+      "text": " Bethlehem",
+      "startMs": 60050,
+      "endMs": 60820,
+      "timestampMs": 60220,
+      "confidence": 0.997523
+    },
+    {
+      "text": ",",
+      "startMs": 60820,
+      "endMs": 60820,
+      "timestampMs": 60820,
+      "confidence": 0.992858
+    },
+    {
+      "text": " his",
+      "startMs": 60820,
+      "endMs": 61080,
+      "timestampMs": 60920,
+      "confidence": 0.998559
+    },
+    {
+      "text": " voice",
+      "startMs": 61080,
+      "endMs": 61440,
+      "timestampMs": 61180,
+      "confidence": 0.999485
+    },
+    {
+      "text": " tremb",
+      "startMs": 61440,
+      "endMs": 61830,
+      "timestampMs": 61540,
+      "confidence": 0.987692
+    },
+    {
+      "text": "les",
+      "startMs": 61830,
+      "endMs": 62320,
+      "timestampMs": 61820,
+      "confidence": 0.994756
+    },
+    {
+      "text": ".",
+      "startMs": 62320,
+      "endMs": 62320,
+      "timestampMs": 62360,
+      "confidence": 0.910835
+    },
+    {
+      "text": " \"",
+      "startMs": 62320,
+      "endMs": 62400,
+      "timestampMs": 62360,
+      "confidence": 0.751482
+    },
+    {
+      "text": "If",
+      "startMs": 62400,
+      "endMs": 62560,
+      "timestampMs": 62460,
+      "confidence": 0.993013
+    },
+    {
+      "text": " Rome",
+      "startMs": 62560,
+      "endMs": 62880,
+      "timestampMs": 62720,
+      "confidence": 0.998961
+    },
+    {
+      "text": " can",
+      "startMs": 62880,
+      "endMs": 63120,
+      "timestampMs": 62980,
+      "confidence": 0.99911
+    },
+    {
+      "text": " perish",
+      "startMs": 63120,
+      "endMs": 63600,
+      "timestampMs": 63320,
+      "confidence": 0.996881
+    },
+    {
+      "text": ",\"",
+      "startMs": 63600,
+      "endMs": 63940,
+      "timestampMs": 63820,
+      "confidence": 0.875947
+    },
+    {
+      "text": " he",
+      "startMs": 63940,
+      "endMs": 64000,
+      "timestampMs": 63940,
+      "confidence": 0.994416
+    },
+    {
+      "text": " writes",
+      "startMs": 64000,
+      "endMs": 64680,
+      "timestampMs": 64160,
+      "confidence": 0.999485
+    },
+    {
+      "text": ",",
+      "startMs": 64680,
+      "endMs": 64760,
+      "timestampMs": 64640,
+      "confidence": 0.958433
+    },
+    {
+      "text": " \"",
+      "startMs": 64760,
+      "endMs": 64780,
+      "timestampMs": 64640,
+      "confidence": 0.691135
+    },
+    {
+      "text": "what",
+      "startMs": 64780,
+      "endMs": 65090,
+      "timestampMs": 64840,
+      "confidence": 0.760267
+    },
+    {
+      "text": " can",
+      "startMs": 65090,
+      "endMs": 65340,
+      "timestampMs": 65020,
+      "confidence": 0.999413
+    },
+    {
+      "text": " be",
+      "startMs": 65340,
+      "endMs": 65500,
+      "timestampMs": 65160,
+      "confidence": 0.999363
+    },
+    {
+      "text": " safe",
+      "startMs": 65500,
+      "endMs": 66200,
+      "timestampMs": 65480,
+      "confidence": 0.998129
+    },
+    {
+      "text": "?\"",
+      "startMs": 66200,
+      "endMs": 66200,
+      "timestampMs": 66180,
+      "confidence": 0.801322
+    },
+    {
+      "text": " Yet",
+      "startMs": 66200,
+      "endMs": 66650,
+      "timestampMs": 66340,
+      "confidence": 0.9855
+    },
+    {
+      "text": ",",
+      "startMs": 66650,
+      "endMs": 66680,
+      "timestampMs": 66600,
+      "confidence": 0.522732
+    },
+    {
+      "text": " the",
+      "startMs": 66680,
+      "endMs": 66920,
+      "timestampMs": 66720,
+      "confidence": 0.997916
+    },
+    {
+      "text": " city",
+      "startMs": 66920,
+      "endMs": 67290,
+      "timestampMs": 66940,
+      "confidence": 0.997038
+    },
+    {
+      "text": " survives",
+      "startMs": 67290,
+      "endMs": 68120,
+      "timestampMs": 67340,
+      "confidence": 0.999701
+    },
+    {
+      "text": " for",
+      "startMs": 68120,
+      "endMs": 68300,
+      "timestampMs": 68120,
+      "confidence": 0.741988
+    },
+    {
+      "text": " another",
+      "startMs": 68300,
+      "endMs": 68940,
+      "timestampMs": 68400,
+      "confidence": 0.999205
+    },
+    {
+      "text": " 45",
+      "startMs": 68940,
+      "endMs": 69490,
+      "timestampMs": 69000,
+      "confidence": 0.996291
+    },
+    {
+      "text": " years",
+      "startMs": 69490,
+      "endMs": 70280,
+      "timestampMs": 69520,
+      "confidence": 0.999546
+    },
+    {
+      "text": ".",
+      "startMs": 70280,
+      "endMs": 70280,
+      "timestampMs": 70260,
+      "confidence": 0.998317
+    },
+    {
+      "text": " Across",
+      "startMs": 70280,
+      "endMs": 70710,
+      "timestampMs": 70420,
+      "confidence": 0.998982
+    },
+    {
+      "text": " the",
+      "startMs": 70710,
+      "endMs": 70880,
+      "timestampMs": 70760,
+      "confidence": 0.99724
+    },
+    {
+      "text": " Mediterranean",
+      "startMs": 70880,
+      "endMs": 71750,
+      "timestampMs": 71100,
+      "confidence": 0.984091
+    },
+    {
+      "text": " Sea",
+      "startMs": 71750,
+      "endMs": 72070,
+      "timestampMs": 71700,
+      "confidence": 0.832293
+    },
+    {
+      "text": ",",
+      "startMs": 72070,
+      "endMs": 72120,
+      "timestampMs": 72140,
+      "confidence": 0.938451
+    },
+    {
+      "text": " a",
+      "startMs": 72120,
+      "endMs": 72370,
+      "timestampMs": 72140,
+      "confidence": 0.74091
+    },
+    {
+      "text": " far",
+      "startMs": 72370,
+      "endMs": 72440,
+      "timestampMs": 72400,
+      "confidence": 0.993574
+    },
+    {
+      "text": "-",
+      "startMs": 72440,
+      "endMs": 72520,
+      "timestampMs": 72400,
+      "confidence": 0.427698
+    },
+    {
+      "text": "dead",
+      "startMs": 72520,
+      "endMs": 72860,
+      "timestampMs": 72820,
+      "confidence": 0.987909
+    },
+    {
+      "text": "lier",
+      "startMs": 72860,
+      "endMs": 73220,
+      "timestampMs": 73060,
+      "confidence": 0.784383
+    },
+    {
+      "text": " rival",
+      "startMs": 73220,
+      "endMs": 73660,
+      "timestampMs": 73360,
+      "confidence": 0.974718
+    },
+    {
+      "text": " rises",
+      "startMs": 73660,
+      "endMs": 74100,
+      "timestampMs": 73840,
+      "confidence": 0.992202
+    },
+    {
+      "text": ".",
+      "startMs": 74100,
+      "endMs": 74420,
+      "timestampMs": 74420,
+      "confidence": 0.816453
+    },
+    {
+      "text": " The",
+      "startMs": 74420,
+      "endMs": 74620,
+      "timestampMs": 74480,
+      "confidence": 0.996428
+    },
+    {
+      "text": " V",
+      "startMs": 74620,
+      "endMs": 74680,
+      "timestampMs": 74640,
+      "confidence": 0.894988
+    },
+    {
+      "text": "andals",
+      "startMs": 74680,
+      "endMs": 75130,
+      "timestampMs": 74860,
+      "confidence": 0.998641
+    },
+    {
+      "text": " cross",
+      "startMs": 75130,
+      "endMs": 75420,
+      "timestampMs": 75200,
+      "confidence": 0.991639
+    },
+    {
+      "text": " into",
+      "startMs": 75420,
+      "endMs": 75690,
+      "timestampMs": 75520,
+      "confidence": 0.996698
+    },
+    {
+      "text": " North",
+      "startMs": 75690,
+      "endMs": 76110,
+      "timestampMs": 75760,
+      "confidence": 0.962045
+    },
+    {
+      "text": " Africa",
+      "startMs": 76110,
+      "endMs": 76460,
+      "timestampMs": 76160,
+      "confidence": 0.999283
+    },
+    {
+      "text": " and",
+      "startMs": 76460,
+      "endMs": 76730,
+      "timestampMs": 76540,
+      "confidence": 0.999855
+    },
+    {
+      "text": " seize",
+      "startMs": 76730,
+      "endMs": 77180,
+      "timestampMs": 76800,
+      "confidence": 0.95478
+    },
+    {
+      "text": " Carth",
+      "startMs": 77180,
+      "endMs": 77630,
+      "timestampMs": 77140,
+      "confidence": 0.996318
+    },
+    {
+      "text": "age",
+      "startMs": 77630,
+      "endMs": 77900,
+      "timestampMs": 77480,
+      "confidence": 0.999777
+    },
+    {
+      "text": " in",
+      "startMs": 77900,
+      "endMs": 78090,
+      "timestampMs": 77620,
+      "confidence": 0.990554
+    },
+    {
+      "text": " 4",
+      "startMs": 78090,
+      "endMs": 78350,
+      "timestampMs": 77860,
+      "confidence": 0.64662
+    },
+    {
+      "text": "39",
+      "startMs": 78350,
+      "endMs": 78890,
+      "timestampMs": 78360,
+      "confidence": 0.998557
+    },
+    {
+      "text": " AD",
+      "startMs": 78890,
+      "endMs": 79380,
+      "timestampMs": 78860,
+      "confidence": 0.996822
+    },
+    {
+      "text": ".",
+      "startMs": 79380,
+      "endMs": 79380,
+      "timestampMs": 79340,
+      "confidence": 0.991522
+    },
+    {
+      "text": " In",
+      "startMs": 79380,
+      "endMs": 79520,
+      "timestampMs": 79440,
+      "confidence": 0.999114
+    },
+    {
+      "text": " a",
+      "startMs": 79520,
+      "endMs": 79590,
+      "timestampMs": 79520,
+      "confidence": 0.99963
+    },
+    {
+      "text": " single",
+      "startMs": 79590,
+      "endMs": 80020,
+      "timestampMs": 79800,
+      "confidence": 0.999842
+    },
+    {
+      "text": " stroke",
+      "startMs": 80020,
+      "endMs": 80440,
+      "timestampMs": 80220,
+      "confidence": 0.992869
+    },
+    {
+      "text": ",",
+      "startMs": 80440,
+      "endMs": 80670,
+      "timestampMs": 80580,
+      "confidence": 0.993504
+    },
+    {
+      "text": " Rome",
+      "startMs": 80670,
+      "endMs": 80970,
+      "timestampMs": 80840,
+      "confidence": 0.982665
+    },
+    {
+      "text": " loses",
+      "startMs": 80970,
+      "endMs": 81420,
+      "timestampMs": 81200,
+      "confidence": 0.99314
+    },
+    {
+      "text": " its",
+      "startMs": 81420,
+      "endMs": 81620,
+      "timestampMs": 81500,
+      "confidence": 0.962404
+    },
+    {
+      "text": " richest",
+      "startMs": 81620,
+      "endMs": 82140,
+      "timestampMs": 81900,
+      "confidence": 0.996782
+    },
+    {
+      "text": " grain",
+      "startMs": 82140,
+      "endMs": 82500,
+      "timestampMs": 82220,
+      "confidence": 0.923899
+    },
+    {
+      "text": " fleet",
+      "startMs": 82500,
+      "endMs": 82860,
+      "timestampMs": 82520,
+      "confidence": 0.951866
+    },
+    {
+      "text": " and",
+      "startMs": 82860,
+      "endMs": 83090,
+      "timestampMs": 83020,
+      "confidence": 0.700059
+    },
+    {
+      "text": " its",
+      "startMs": 83090,
+      "endMs": 83360,
+      "timestampMs": 83260,
+      "confidence": 0.9728
+    },
+    {
+      "text": " tax",
+      "startMs": 83360,
+      "endMs": 83590,
+      "timestampMs": 83500,
+      "confidence": 0.996645
+    },
+    {
+      "text": " lif",
+      "startMs": 83590,
+      "endMs": 83820,
+      "timestampMs": 83800,
+      "confidence": 0.941823
+    },
+    {
+      "text": "eline",
+      "startMs": 83820,
+      "endMs": 84480,
+      "timestampMs": 84100,
+      "confidence": 0.987929
+    },
+    {
+      "text": ".",
+      "startMs": 84480,
+      "endMs": 84480,
+      "timestampMs": 84460,
+      "confidence": 0.997213
+    },
+    {
+      "text": " Without",
+      "startMs": 84510,
+      "endMs": 85050,
+      "timestampMs": 84740,
+      "confidence": 0.991686
+    },
+    {
+      "text": " African",
+      "startMs": 85050,
+      "endMs": 85480,
+      "timestampMs": 85100,
+      "confidence": 0.994232
+    },
+    {
+      "text": " wheat",
+      "startMs": 85480,
+      "endMs": 85880,
+      "timestampMs": 85420,
+      "confidence": 0.960875
+    },
+    {
+      "text": ",",
+      "startMs": 85880,
+      "endMs": 85980,
+      "timestampMs": 85840,
+      "confidence": 0.990546
+    },
+    {
+      "text": " Italy",
+      "startMs": 85980,
+      "endMs": 86370,
+      "timestampMs": 86040,
+      "confidence": 0.994747
+    },
+    {
+      "text": " star",
+      "startMs": 86370,
+      "endMs": 86620,
+      "timestampMs": 86460,
+      "confidence": 0.467263
+    },
+    {
+      "text": "ves",
+      "startMs": 86620,
+      "endMs": 86830,
+      "timestampMs": 86780,
+      "confidence": 0.978246
+    },
+    {
+      "text": ".",
+      "startMs": 86830,
+      "endMs": 87080,
+      "timestampMs": 87260,
+      "confidence": 0.97792
+    },
+    {
+      "text": " Without",
+      "startMs": 87080,
+      "endMs": 87590,
+      "timestampMs": 87260,
+      "confidence": 0.996075
+    },
+    {
+      "text": " African",
+      "startMs": 87590,
+      "endMs": 88000,
+      "timestampMs": 87640,
+      "confidence": 0.998285
+    },
+    {
+      "text": " gold",
+      "startMs": 88000,
+      "endMs": 88420,
+      "timestampMs": 87960,
+      "confidence": 0.991098
+    },
+    {
+      "text": ",",
+      "startMs": 88420,
+      "endMs": 88450,
+      "timestampMs": 88440,
+      "confidence": 0.990777
+    },
+    {
+      "text": " the",
+      "startMs": 88450,
+      "endMs": 88590,
+      "timestampMs": 88480,
+      "confidence": 0.92006
+    },
+    {
+      "text": " Western",
+      "startMs": 88590,
+      "endMs": 88980,
+      "timestampMs": 88740,
+      "confidence": 0.855546
+    },
+    {
+      "text": " army",
+      "startMs": 88980,
+      "endMs": 89220,
+      "timestampMs": 89140,
+      "confidence": 0.833567
+    },
+    {
+      "text": " shr",
+      "startMs": 89220,
+      "endMs": 89480,
+      "timestampMs": 89440,
+      "confidence": 0.934683
+    },
+    {
+      "text": "inks",
+      "startMs": 89480,
+      "endMs": 89840,
+      "timestampMs": 89640,
+      "confidence": 0.999345
+    },
+    {
+      "text": " until",
+      "startMs": 89840,
+      "endMs": 90180,
+      "timestampMs": 90000,
+      "confidence": 0.999497
+    },
+    {
+      "text": " Rome",
+      "startMs": 90180,
+      "endMs": 90490,
+      "timestampMs": 90240,
+      "confidence": 0.999567
+    },
+    {
+      "text": " can",
+      "startMs": 90490,
+      "endMs": 90670,
+      "timestampMs": 90500,
+      "confidence": 0.999108
+    },
+    {
+      "text": " no",
+      "startMs": 90670,
+      "endMs": 90810,
+      "timestampMs": 90760,
+      "confidence": 0.999655
+    },
+    {
+      "text": " longer",
+      "startMs": 90810,
+      "endMs": 91260,
+      "timestampMs": 91080,
+      "confidence": 0.999685
+    },
+    {
+      "text": " pay",
+      "startMs": 91260,
+      "endMs": 91430,
+      "timestampMs": 91320,
+      "confidence": 0.996814
+    },
+    {
+      "text": " its",
+      "startMs": 91430,
+      "endMs": 91640,
+      "timestampMs": 91520,
+      "confidence": 0.996443
+    },
+    {
+      "text": " own",
+      "startMs": 91640,
+      "endMs": 91850,
+      "timestampMs": 91660,
+      "confidence": 0.998647
+    },
+    {
+      "text": " soldiers",
+      "startMs": 91850,
+      "endMs": 92640,
+      "timestampMs": 92080,
+      "confidence": 0.999214
+    },
+    {
+      "text": ".",
+      "startMs": 92640,
+      "endMs": 92640,
+      "timestampMs": 92660,
+      "confidence": 0.996934
+    },
+    {
+      "text": " Instead",
+      "startMs": 92640,
+      "endMs": 93110,
+      "timestampMs": 92940,
+      "confidence": 0.999548
+    },
+    {
+      "text": ",",
+      "startMs": 93110,
+      "endMs": 93380,
+      "timestampMs": 93280,
+      "confidence": 0.99782
+    },
+    {
+      "text": " em",
+      "startMs": 93380,
+      "endMs": 93400,
+      "timestampMs": 93480,
+      "confidence": 0.610322
+    },
+    {
+      "text": "perors",
+      "startMs": 93400,
+      "endMs": 93790,
+      "timestampMs": 93660,
+      "confidence": 0.999308
+    },
+    {
+      "text": " hire",
+      "startMs": 93790,
+      "endMs": 94060,
+      "timestampMs": 94000,
+      "confidence": 0.978719
+    },
+    {
+      "text": " barb",
+      "startMs": 94060,
+      "endMs": 94400,
+      "timestampMs": 94220,
+      "confidence": 0.958487
+    },
+    {
+      "text": "arian",
+      "startMs": 94400,
+      "endMs": 94670,
+      "timestampMs": 94620,
+      "confidence": 0.99984
+    },
+    {
+      "text": " mercenaries",
+      "startMs": 94670,
+      "endMs": 95480,
+      "timestampMs": 94960,
+      "confidence": 0.997407
+    },
+    {
+      "text": " to",
+      "startMs": 95480,
+      "endMs": 95690,
+      "timestampMs": 95540,
+      "confidence": 0.999966
+    },
+    {
+      "text": " fight",
+      "startMs": 95690,
+      "endMs": 95950,
+      "timestampMs": 95760,
+      "confidence": 0.998628
+    },
+    {
+      "text": " other",
+      "startMs": 95950,
+      "endMs": 96290,
+      "timestampMs": 96060,
+      "confidence": 0.999159
+    },
+    {
+      "text": " barbar",
+      "startMs": 96290,
+      "endMs": 96700,
+      "timestampMs": 96320,
+      "confidence": 0.895649
+    },
+    {
+      "text": "ians",
+      "startMs": 96700,
+      "endMs": 97200,
+      "timestampMs": 96760,
+      "confidence": 0.999765
+    },
+    {
+      "text": ".",
+      "startMs": 97200,
+      "endMs": 97200,
+      "timestampMs": 97200,
+      "confidence": 0.998504
+    },
+    {
+      "text": " Rome",
+      "startMs": 97200,
+      "endMs": 97470,
+      "timestampMs": 97340,
+      "confidence": 0.995331
+    },
+    {
+      "text": "'s",
+      "startMs": 97470,
+      "endMs": 97600,
+      "timestampMs": 97500,
+      "confidence": 0.999704
+    },
+    {
+      "text": " defenders",
+      "startMs": 97600,
+      "endMs": 98220,
+      "timestampMs": 97660,
+      "confidence": 0.998904
+    },
+    {
+      "text": " are",
+      "startMs": 98220,
+      "endMs": 98420,
+      "timestampMs": 98180,
+      "confidence": 0.999085
+    },
+    {
+      "text": " no",
+      "startMs": 98420,
+      "endMs": 98550,
+      "timestampMs": 98400,
+      "confidence": 0.999781
+    },
+    {
+      "text": " longer",
+      "startMs": 98550,
+      "endMs": 98960,
+      "timestampMs": 98800,
+      "confidence": 0.999396
+    },
+    {
+      "text": " Roman",
+      "startMs": 98960,
+      "endMs": 99300,
+      "timestampMs": 99020,
+      "confidence": 0.995837
+    },
+    {
+      "text": " citizens",
+      "startMs": 99300,
+      "endMs": 99850,
+      "timestampMs": 99440,
+      "confidence": 0.998881
+    },
+    {
+      "text": ".",
+      "startMs": 99850,
+      "endMs": 100120,
+      "timestampMs": 100160,
+      "confidence": 0.906644
+    },
+    {
+      "text": " They",
+      "startMs": 100120,
+      "endMs": 100370,
+      "timestampMs": 100200,
+      "confidence": 0.987052
+    },
+    {
+      "text": " are",
+      "startMs": 100370,
+      "endMs": 100550,
+      "timestampMs": 100280,
+      "confidence": 0.841298
+    },
+    {
+      "text": " war",
+      "startMs": 100550,
+      "endMs": 100730,
+      "timestampMs": 100520,
+      "confidence": 0.965583
+    },
+    {
+      "text": "lords",
+      "startMs": 100730,
+      "endMs": 101030,
+      "timestampMs": 100800,
+      "confidence": 0.992662
+    },
+    {
+      "text": " with",
+      "startMs": 101030,
+      "endMs": 101330,
+      "timestampMs": 101140,
+      "confidence": 0.974728
+    },
+    {
+      "text": " private",
+      "startMs": 101330,
+      "endMs": 101730,
+      "timestampMs": 101540,
+      "confidence": 0.999169
+    },
+    {
+      "text": " l",
+      "startMs": 101730,
+      "endMs": 101790,
+      "timestampMs": 101760,
+      "confidence": 0.958185
+    },
+    {
+      "text": "oy",
+      "startMs": 101790,
+      "endMs": 101910,
+      "timestampMs": 101860,
+      "confidence": 0.991857
+    },
+    {
+      "text": "alties",
+      "startMs": 101910,
+      "endMs": 102280,
+      "timestampMs": 101980,
+      "confidence": 0.998471
+    },
+    {
+      "text": ".",
+      "startMs": 102280,
+      "endMs": 102520,
+      "timestampMs": 102540,
+      "confidence": 0.997482
+    },
+    {
+      "text": " In",
+      "startMs": 102520,
+      "endMs": 102810,
+      "timestampMs": 102620,
+      "confidence": 0.998582
+    },
+    {
+      "text": " 455",
+      "startMs": 102810,
+      "endMs": 103910,
+      "timestampMs": 103100,
+      "confidence": 0.828443
+    },
+    {
+      "text": " AD",
+      "startMs": 103910,
+      "endMs": 104170,
+      "timestampMs": 104040,
+      "confidence": 0.992634
+    },
+    {
+      "text": ",",
+      "startMs": 104170,
+      "endMs": 104460,
+      "timestampMs": 104440,
+      "confidence": 0.981695
+    },
+    {
+      "text": " the",
+      "startMs": 104460,
+      "endMs": 104640,
+      "timestampMs": 104540,
+      "confidence": 0.963727
+    },
+    {
+      "text": " V",
+      "startMs": 104640,
+      "endMs": 104700,
+      "timestampMs": 104680,
+      "confidence": 0.951844
+    },
+    {
+      "text": "andals",
+      "startMs": 104700,
+      "endMs": 105100,
+      "timestampMs": 104860,
+      "confidence": 0.996297
+    },
+    {
+      "text": " launch",
+      "startMs": 105100,
+      "endMs": 105500,
+      "timestampMs": 105220,
+      "confidence": 0.979019
+    },
+    {
+      "text": " a",
+      "startMs": 105500,
+      "endMs": 105560,
+      "timestampMs": 105440,
+      "confidence": 0.988767
+    },
+    {
+      "text": " massive",
+      "startMs": 105560,
+      "endMs": 106180,
+      "timestampMs": 105920,
+      "confidence": 0.999007
+    },
+    {
+      "text": " fleet",
+      "startMs": 106180,
+      "endMs": 106300,
+      "timestampMs": 106280,
+      "confidence": 0.998296
+    },
+    {
+      "text": ".",
+      "startMs": 106300,
+      "endMs": 106420,
+      "timestampMs": 106280,
+      "confidence": 0.365758
+    }
+  ],
+  "scenes": [
+    {
+      "type": "fullscreen3d",
+      "startFrame": 90,
+      "endFrame": 165,
+      "mode": "globe",
+      "title": "FIRST TIME LEGIONS LOOK",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 291,
+      "endFrame": 366,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 469,
+      "endFrame": 544,
+      "mode": "globe",
+      "title": "POURING STRAIGHT FRANCE SPAIN",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "FRANCE",
+          "lon": 2.21,
+          "lat": 46.22
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 723,
+      "endFrame": 819,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1087,
+      "endFrame": 1162,
+      "layout": "lone",
+      "headline": "Fall Of Roman Empire - Chapter 3",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "storm"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 1319,
+      "endFrame": 1424,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1475,
+      "endFrame": 1550,
+      "layout": "march",
+      "headline": "Fall Of Roman Empire - Chapter 3",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "ember"
+    },
+    {
+      "type": "splitScreen",
+      "startFrame": 1604,
+      "endFrame": 1679,
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": ", and forums, stripping gold and silver while",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "FORUMS STRIPPING GOLD SILVER"
+    },
+    {
+      "type": "newspaper",
+      "startFrame": 1742,
+      "endFrame": 1817,
+      "masthead": "HISTORICAL CHRONICLE",
+      "dateLine": "ARCHIVE EDITION",
+      "headline": "Fall Of Roman Empire - Chapter 3",
+      "subhead": ". When news reaches Jerome in distant Bethlehem"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 1872,
+      "endFrame": 1947,
+      "mode": "globe",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "voxPaper",
+      "startFrame": 1996,
+      "endFrame": 2108,
+      "kicker": "KEY DATA & CONTEXT",
+      "headline": "Fall Of Roman Empire - Chapter 3",
+      "highlightWord": "45 | ARCHIVE RECORD",
+      "bars": [
+        {
+          "label": "SCALE / IMPACT",
+          "value": 86,
+          "max": 100
+        },
+        {
+          "label": "STABILITY INDEX",
+          "value": 28,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 2294,
+      "endFrame": 2369,
+      "mode": "globe",
+      "title": "SEIZE CARTHAGE 439 AD",
+      "focusLon": 10.32,
+      "focusLat": 36.85,
+      "cities": [
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "voxPaper",
+      "startFrame": 2486,
+      "endFrame": 2561,
+      "kicker": "KEY DATA & CONTEXT",
+      "headline": "and its tax lifeline",
+      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
+      "bars": [
+        {
+          "label": "SCALE / IMPACT",
+          "value": 86,
+          "max": 100
+        },
+        {
+          "label": "STABILITY INDEX",
+          "value": 28,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "type": "stickman",
+      "startFrame": 2612,
+      "endFrame": 2687,
+      "layout": "march",
+      "headline": "Fall Of Roman Empire - Chapter 3",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "ember"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 2811,
+      "endFrame": 2916,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 3004,
+      "endFrame": 3079,
+      "mode": "globe",
+      "title": "WARLORDS PRIVATE LOYALTIES",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "CARTHAGE",
+          "lon": 10.32,
+          "lat": 36.85
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    }
+  ]
+}

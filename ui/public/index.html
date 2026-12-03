@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentary Creator Studio</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Documentary Creator Studio</h1>
+    <p class="subtitle">Create evidence-board documentaries — zero API keys required</p>
+  </header>
+
+  <main>
+    <!-- Step 1: Episode Setup -->
+    <section class="card" id="setup-section">
+      <h2>📋 Episode Setup</h2>
+      <div class="form-group">
+        <label for="title-input">Episode Title</label>
+        <input type="text" id="title-input" placeholder="e.g., World War 2">
+        <small>Slug: <code id="slug-preview">-</code></small>
+      </div>
+    </section>
+
+    <!-- Step 2: Script -->
+    <section class="card" id="script-section">
+      <h2>📝 Script</h2>
+      <div class="upload-area" id="script-drop">
+        <p>Upload .txt or .md file, or paste below</p>
+        <input type="file" id="script-file" accept=".txt,.md">
+      </div>
+      <textarea id="script-text" rows="12" placeholder="Paste your documentary script here..."></textarea>
+      <small id="script-stats">0 words · ~0 min</small>
+    </section>
+
+    <!-- Step 3: Voiceover & Local Sync -->
+    <section class="card" id="voiceover-section">
+      <h2>🎙️ Voiceover Audio &amp; Captions</h2>
+      <div class="upload-area" id="vo-drop">
+        <p>Drop or select your voiceover recording (.mp3 / .wav / .m4a)</p>
+        <input type="file" id="vo-file" accept=".mp3,.wav,.m4a,.ogg">
+      </div>
+      <div id="vo-status" class="status"></div>
+
+      <div class="form-group" style="margin-top:16px">
+        <label for="srt-file">Optional: Upload .srt subtitles (uses exact timestamps via @remotion/captions)</label>
+        <input type="file" id="srt-file" accept=".srt">
+        <div id="srt-status" class="status"></div>
+      </div>
+
+      <div class="form-group" style="margin-top:16px; border-top:1px solid var(--border); padding-top:14px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+          <label style="display:flex; align-items:center; gap:8px; cursor:pointer; font-weight:500;">
+            <input type="checkbox" id="whisper-toggle" style="width:auto; margin:0;">
+            <span>Use local Whisper.cpp transcription when no .srt is uploaded (downloads ~142MB once if missing)</span>
+          </label>
+          <button id="whisper-setup-btn" type="button" class="btn btn-secondary" style="padding:8px 14px; font-size:13px;">Check / Install Whisper.cpp</button>
+        </div>
+        <div id="whisper-status" class="status">Checking local Whisper status...</div>
+        <div id="whisper-log" class="terminal" hidden></div>
+      </div>
+    </section>
+
+    <!-- Step 4: Audio Picker -->
+    <section class="card" id="audio-section">
+      <h2>🎵 Audio &amp; SFX Picker (<code>public/audio/</code>)</h2>
+      <div id="music-list"><p class="muted">Loading audio files...</p></div>
+    </section>
+
+    <!-- Generate Button -->
+    <section class="card action-card">
+      <button id="generate-btn" class="btn btn-primary" disabled>🔨 Generate Episode Blueprint</button>
+      <div id="generate-log" class="terminal" hidden></div>
+    </section>
+
+    <!-- Results -->
+    <section class="card" id="results-section" hidden>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:12px;">
+        <h2 style="margin:0;">📸 Image Requirements (<code>IMAGE_TODO.md</code>)</h2>
+        <button id="fetch-images-btn" type="button" class="btn btn-secondary">🖼️ Auto-Fetch Wikimedia Images</button>
+      </div>
+      <div id="fetch-images-log" class="terminal" hidden></div>
+      <div id="image-todo" class="markdown-content"></div>
+    </section>
+
+    <!-- Render Actions -->
+    <section class="card" id="render-section" hidden>
+      <h2>🎬 Preview &amp; Render</h2>
+      <div class="btn-group">
+        <button id="preview-btn" type="button" class="btn btn-secondary">🖥️ Open Remotion Preview</button>
+        <button id="render-btn" type="button" class="btn btn-primary">🎥 Render Episode (2-min Chapters + FFmpeg Stitch)</button>
+      </div>
+      <div id="render-log" class="terminal" hidden></div>
+    </section>
+
+    <!-- Episode List -->
+    <section class="card" id="episodes-section">
+      <h2>📂 Existing Episodes</h2>
+      <div id="episode-list"><p class="muted">No episodes found</p></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

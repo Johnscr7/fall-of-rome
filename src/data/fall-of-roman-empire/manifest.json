@@ -1,0 +1,12 @@
+{
+  "slug": "fall-of-roman-empire",
+  "title": "Fall Of Roman Empire",
+  "chapters": [
+    "src/data/fall-of-roman-empire/chapter-1.json",
+    "src/data/fall-of-roman-empire/chapter-2.json",
+    "src/data/fall-of-roman-empire/chapter-3.json",
+    "src/data/fall-of-roman-empire/chapter-4.json"
+  ],
+  "totalDurationSec": 430.01,
+  "createdAt": "2026-12-02T18:31:05.104Z"
+}

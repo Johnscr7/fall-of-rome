@@ -1,0 +1,14 @@
+{
+  "topic": "The Manhattan Project",
+  "title": "Manhattan Project",
+  "episodeSlug": "the-manhattan-project",
+  "createdAt": "2026-11-30T14:06:38.896Z",
+  "totalChapters": 4,
+  "totalDurationSeconds": 453,
+  "chapters": [
+    "src/data/the-manhattan-project/chapter-1.json",
+    "src/data/the-manhattan-project/chapter-2.json",
+    "src/data/the-manhattan-project/chapter-3.json",
+    "src/data/the-manhattan-project/chapter-4.json"
+  ]
+}

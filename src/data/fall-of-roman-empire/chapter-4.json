@@ -1,0 +1,4853 @@
+{
+  "id": "fall-of-roman-empire-ch4",
+  "title": "Fall Of Roman Empire - Chapter 4",
+  "chapterIndex": 4,
+  "totalChapters": 4,
+  "fps": 30,
+  "durationSeconds": 107.48,
+  "hasVoiceover": true,
+  "voiceoverPath": "audio/fall-of-roman-empire/chapter-4/voiceover.mp3",
+  "musicPath": "audio/fall-of-roman-empire/chapter-4/music-ducked.mp3",
+  "musicVolume": 0.92,
+  "scribbleSfx": "audio/scribble.mp3",
+  "letterbox": true,
+  "keyframes": [
+    {
+      "frame": 0,
+      "x": 696,
+      "y": 516,
+      "zoom": 1.06,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 16,
+      "x": 696,
+      "y": 516,
+      "zoom": 0.94
+    },
+    {
+      "frame": 83,
+      "x": 696,
+      "y": 516,
+      "zoom": 0.94
+    },
+    {
+      "frame": 98,
+      "x": 1631,
+      "y": 381,
+      "zoom": 0.84,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 122,
+      "x": 1631,
+      "y": 381,
+      "zoom": 0.84
+    },
+    {
+      "frame": 137,
+      "x": 2800,
+      "y": 368,
+      "zoom": 0.72,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 203,
+      "x": 2800,
+      "y": 368,
+      "zoom": 0.78
+    },
+    {
+      "frame": 268,
+      "x": 2800,
+      "y": 368,
+      "zoom": 0.72
+    },
+    {
+      "frame": 283,
+      "x": 4230,
+      "y": 476,
+      "zoom": 0.94,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 322,
+      "x": 4230,
+      "y": 476,
+      "zoom": 1
+    },
+    {
+      "frame": 361,
+      "x": 4230,
+      "y": 476,
+      "zoom": 0.94
+    },
+    {
+      "frame": 376,
+      "x": 4266,
+      "y": 1314,
+      "zoom": 0.94,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 442,
+      "x": 4266,
+      "y": 1314,
+      "zoom": 1
+    },
+    {
+      "frame": 507,
+      "x": 4266,
+      "y": 1314,
+      "zoom": 0.94
+    },
+    {
+      "frame": 522,
+      "x": 2841,
+      "y": 1253,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 578,
+      "x": 2841,
+      "y": 1253,
+      "zoom": 0.9
+    },
+    {
+      "frame": 633,
+      "x": 2841,
+      "y": 1253,
+      "zoom": 0.84
+    },
+    {
+      "frame": 648,
+      "x": 1652,
+      "y": 1216,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 697,
+      "x": 1652,
+      "y": 1216,
+      "zoom": 0.78
+    },
+    {
+      "frame": 745,
+      "x": 1652,
+      "y": 1216,
+      "zoom": 0.72
+    },
+    {
+      "frame": 760,
+      "x": 445,
+      "y": 1202,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 832,
+      "x": 445,
+      "y": 1202,
+      "zoom": 0.94
+    },
+    {
+      "frame": 903,
+      "x": 445,
+      "y": 1202,
+      "zoom": 0.88
+    },
+    {
+      "frame": 918,
+      "x": 436,
+      "y": 2003,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 946,
+      "x": 436,
+      "y": 2003,
+      "zoom": 0.76
+    },
+    {
+      "frame": 961,
+      "x": 1597,
+      "y": 1983,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1002,
+      "x": 1597,
+      "y": 1983,
+      "zoom": 0.84
+    },
+    {
+      "frame": 1017,
+      "x": 2825,
+      "y": 2052,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1057,
+      "x": 2825,
+      "y": 2052,
+      "zoom": 0.78
+    },
+    {
+      "frame": 1097,
+      "x": 2825,
+      "y": 2052,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1112,
+      "x": 4001,
+      "y": 2047,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1174,
+      "x": 4001,
+      "y": 2047,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1235,
+      "x": 4001,
+      "y": 2047,
+      "zoom": 0.88
+    },
+    {
+      "frame": 1250,
+      "x": 4018,
+      "y": 2824,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1281,
+      "x": 4018,
+      "y": 2824,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1296,
+      "x": 2850,
+      "y": 2821,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1356,
+      "x": 2850,
+      "y": 2821,
+      "zoom": 0.84
+    },
+    {
+      "frame": 1371,
+      "x": 1664,
+      "y": 2840,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1386,
+      "x": 1664,
+      "y": 2840,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1401,
+      "x": 653,
+      "y": 2968,
+      "zoom": 0.94,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1453,
+      "x": 653,
+      "y": 2968,
+      "zoom": 1
+    },
+    {
+      "frame": 1504,
+      "x": 653,
+      "y": 2968,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1519,
+      "x": 451,
+      "y": 3654,
+      "zoom": 0.76,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1566,
+      "x": 451,
+      "y": 3654,
+      "zoom": 0.82
+    },
+    {
+      "frame": 1612,
+      "x": 451,
+      "y": 3654,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1627,
+      "x": 1664,
+      "y": 3717,
+      "zoom": 0.84,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1634,
+      "x": 1664,
+      "y": 3717,
+      "zoom": 0.84
+    },
+    {
+      "frame": 1649,
+      "x": 2855,
+      "y": 3689,
+      "zoom": 0.72,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1712,
+      "x": 2855,
+      "y": 3689,
+      "zoom": 0.78
+    },
+    {
+      "frame": 1774,
+      "x": 2855,
+      "y": 3689,
+      "zoom": 0.72
+    },
+    {
+      "frame": 1789,
+      "x": 3986,
+      "y": 3698,
+      "zoom": 0.88,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1853,
+      "x": 3986,
+      "y": 3698,
+      "zoom": 0.88
+    },
+    {
+      "frame": 1868,
+      "x": 4010,
+      "y": 4550,
+      "zoom": 0.76,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1907,
+      "x": 4010,
+      "y": 4550,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1922,
+      "x": 3065,
+      "y": 4581,
+      "zoom": 0.94,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1965,
+      "x": 3065,
+      "y": 4581,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1980,
+      "x": 1654,
+      "y": 4511,
+      "zoom": 0.72,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2027,
+      "x": 1654,
+      "y": 4511,
+      "zoom": 0.78
+    },
+    {
+      "frame": 2074,
+      "x": 1654,
+      "y": 4511,
+      "zoom": 0.72
+    },
+    {
+      "frame": 2089,
+      "x": 496,
+      "y": 4511,
+      "zoom": 0.88,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2123,
+      "x": 496,
+      "y": 4511,
+      "zoom": 0.88
+    },
+    {
+      "frame": 2138,
+      "x": 444,
+      "y": 5302,
+      "zoom": 0.76,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2213,
+      "x": 444,
+      "y": 5302,
+      "zoom": 0.76
+    },
+    {
+      "frame": 2228,
+      "x": 1640,
+      "y": 5331,
+      "zoom": 0.84,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2293,
+      "x": 1640,
+      "y": 5331,
+      "zoom": 0.84
+    },
+    {
+      "frame": 2308,
+      "x": 3091,
+      "y": 5449,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2375,
+      "x": 3091,
+      "y": 5449,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2390,
+      "x": 4250,
+      "y": 5406,
+      "zoom": 0.94,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2453,
+      "x": 4250,
+      "y": 5406,
+      "zoom": 1
+    },
+    {
+      "frame": 2515,
+      "x": 4250,
+      "y": 5406,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2530,
+      "x": 3971,
+      "y": 6165,
+      "zoom": 0.76,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2589,
+      "x": 3971,
+      "y": 6165,
+      "zoom": 0.76
+    },
+    {
+      "frame": 2604,
+      "x": 2830,
+      "y": 6176,
+      "zoom": 0.84,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2635,
+      "x": 2830,
+      "y": 6176,
+      "zoom": 0.84
+    },
+    {
+      "frame": 2650,
+      "x": 1606,
+      "y": 6078,
+      "zoom": 0.72,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2702,
+      "x": 1606,
+      "y": 6078,
+      "zoom": 0.78
+    },
+    {
+      "frame": 2754,
+      "x": 1606,
+      "y": 6078,
+      "zoom": 0.72
+    },
+    {
+      "frame": 2769,
+      "x": 449,
+      "y": 6160,
+      "zoom": 0.88,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2812,
+      "x": 449,
+      "y": 6160,
+      "zoom": 0.88
+    },
+    {
+      "frame": 2827,
+      "x": 709,
+      "y": 7039,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2893,
+      "x": 709,
+      "y": 7039,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2908,
+      "x": 1848,
+      "y": 7055,
+      "zoom": 0.94,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2966,
+      "x": 1848,
+      "y": 7055,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2981,
+      "x": 2831,
+      "y": 6964,
+      "zoom": 0.72,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 3022,
+      "x": 2831,
+      "y": 6964,
+      "zoom": 0.78
+    },
+    {
+      "frame": 3062,
+      "x": 2831,
+      "y": 6964,
+      "zoom": 0.72
+    },
+    {
+      "frame": 3077,
+      "x": 4004,
+      "y": 6943,
+      "zoom": 0.88,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 3177,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.44,
+      "sfx": "audio/Riser 1.wav",
+      "sfxVolume": 0.45
+    },
+    {
+      "frame": 3225,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.48
+    }
+  ],
+  "items": [
+    {
+      "type": "terrain3d",
+      "startFrame": 0,
+      "x": 236,
+      "y": 236,
+      "width": 920,
+      "height": 560,
+      "caption": "SAIL STRAIGHT UP TIBER",
+      "palette": "ocean",
+      "sfx": "audio/whoosh.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 10,
+      "x": 236,
+      "y": 188,
+      "text": "SAIL STRAIGHT UP TIBER",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 98,
+      "x": 1381,
+      "y": 201,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.2,
+      "image": "images/fall-of-roman-empire/ch4-b2-time-mercy.jpg",
+      "placeholder": "TIME MERCY",
+      "caption": "TIME MERCY",
+      "sfx": "audio/camera shot flash 4.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 108,
+      "x": 1381,
+      "y": 153,
+      "text": "TIME MERCY",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 93,
+      "x1": 696,
+      "y1": 466,
+      "x2": 1631,
+      "y2": 331,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 137,
+      "x": 2575,
+      "y": 218,
+      "width": 450,
+      "height": 300,
+      "tilt": -0.3,
+      "title": "FOURTEEN DAYS STRIP",
+      "bullets": [
+        {
+          "text": "- FOR FOURTEEN DAYS",
+          "startFrame": 147
+        },
+        {
+          "text": "- THEY STRIP ROME BARE",
+          "startFrame": 165
+        },
+        {
+          "text": "- HAULING BRONZE ROOFS",
+          "startFrame": 183
+        }
+      ],
+      "sfx": "audio/pop_7e9Is8L.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 147,
+      "x": 2575,
+      "y": 170,
+      "text": "FOURTEEN DAYS STRIP ROME",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 132,
+      "x1": 1631,
+      "y1": 331,
+      "x2": 2800,
+      "y2": 318,
+      "sag": 75
+    },
+    {
+      "type": "terrain3d",
+      "startFrame": 283,
+      "x": 3770,
+      "y": 196,
+      "width": 920,
+      "height": 560,
+      "caption": "GOLDEN TREASURES THOUSANDS CAPTIVE",
+      "palette": "ocean",
+      "sfx": "audio/whoosh.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 293,
+      "x": 3770,
+      "y": 148,
+      "text": "GOLDEN TREASURES THOUSANDS CAPTIVE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 278,
+      "x1": 2800,
+      "y1": 318,
+      "x2": 4230,
+      "y2": 426,
+      "sag": 75
+    },
+    {
+      "type": "geomap",
+      "startFrame": 376,
+      "x": 3776,
+      "y": 1034,
+      "width": 980,
+      "height": 560,
+      "title": "ATTILA HUNS THUNDER ACROSS",
+      "center": [
+        12.56,
+        41.87
+      ],
+      "scale": 980,
+      "cities": [
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87,
+          "appearFrame": 376
+        }
+      ],
+      "routes": [],
+      "sfx": "audio/fast-whoosh-118248.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 386,
+      "x": 3776,
+      "y": 986,
+      "text": "ATTILA HUNS THUNDER ACROSS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 371,
+      "x1": 4230,
+      "y1": 426,
+      "x2": 4266,
+      "y2": 1264,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 522,
+      "x": 2571,
+      "y": 1048,
+      "width": 540,
+      "height": 410,
+      "caption": "SPARING ROME DESPERATE DIPLOMACY",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 532,
+      "x": 2571,
+      "y": 1000,
+      "text": "SPARING ROME DESPERATE DIPLOMACY",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 517,
+      "x1": 4266,
+      "y1": 1264,
+      "x2": 2841,
+      "y2": 1203,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 648,
+      "x": 1402,
+      "y": 1036,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.7,
+      "image": "images/fall-of-roman-empire/ch4-b7-460-ad-western.jpg",
+      "placeholder": "460 AD WESTERN EMPIRE",
+      "caption": "460 AD WESTERN EMPIRE",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 670
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 658,
+      "x": 1402,
+      "y": 988,
+      "text": "460 AD WESTERN EMPIRE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 643,
+      "x1": 2841,
+      "y1": 1203,
+      "x2": 1652,
+      "y2": 1166,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 760,
+      "x": 220,
+      "y": 1052,
+      "width": 450,
+      "height": 300,
+      "tilt": -4.9,
+      "title": "GAUL SPAIN BRITAIN",
+      "bullets": [
+        {
+          "text": "- GAUL",
+          "startFrame": 770
+        },
+        {
+          "text": "- SPAIN",
+          "startFrame": 788
+        },
+        {
+          "text": "- BRITAIN",
+          "startFrame": 806
+        }
+      ],
+      "sfx": "audio/mouse-click-sound.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 770,
+      "x": 220,
+      "y": 1004,
+      "text": "GAUL SPAIN BRITAIN NORTH",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 755,
+      "x1": 1652,
+      "y1": 1166,
+      "x2": 445,
+      "y2": 1152,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 918,
+      "x": 186,
+      "y": 1823,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.7,
+      "image": "images/fall-of-roman-empire/ch4-b9-italy-remains.jpg",
+      "placeholder": "ITALY REMAINS",
+      "caption": "ITALY REMAINS",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 940
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 928,
+      "x": 186,
+      "y": 1775,
+      "text": "ITALY REMAINS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 913,
+      "x1": 445,
+      "y1": 1152,
+      "x2": 436,
+      "y2": 1953,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 961,
+      "x": 1372,
+      "y": 1833,
+      "width": 450,
+      "height": 300,
+      "tilt": 0.9,
+      "title": "475 AD",
+      "bullets": [
+        {
+          "text": "- FINALLY",
+          "startFrame": 971
+        },
+        {
+          "text": "- IN 475 AD",
+          "startFrame": 989
+        }
+      ],
+      "sfx": "audio/click.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 971,
+      "x": 1372,
+      "y": 1785,
+      "text": "475 AD",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 956,
+      "x1": 436,
+      "y1": 1953,
+      "x2": 1597,
+      "y2": 1933,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1017,
+      "x": 2575,
+      "y": 1872,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.4,
+      "image": "images/fall-of-roman-empire/ch4-b11-roman-commander-name.jpg",
+      "placeholder": "ROMAN COMMANDER NAMED ORESTE",
+      "caption": "ROMAN COMMANDER NAMED ORESTE",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1039
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1027,
+      "x": 2575,
+      "y": 1824,
+      "text": "ROMAN COMMANDER NAMED ORESTES",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1012,
+      "x1": 1597,
+      "y1": 1933,
+      "x2": 2825,
+      "y2": 2002,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 1112,
+      "x": 3731,
+      "y": 1842,
+      "width": 540,
+      "height": 410,
+      "caption": "PLACES TEENAGE SON ROMULUS",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1122,
+      "x": 3731,
+      "y": 1794,
+      "text": "PLACES TEENAGE SON ROMULUS",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1107,
+      "x1": 2825,
+      "y1": 2002,
+      "x2": 4001,
+      "y2": 1997,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1250,
+      "x": 3768,
+      "y": 2644,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.4,
+      "image": "images/fall-of-roman-empire/ch4-b13-hollow-title.jpg",
+      "placeholder": "HOLLOW TITLE",
+      "caption": "HOLLOW TITLE",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1272
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1260,
+      "x": 3768,
+      "y": 2596,
+      "text": "HOLLOW TITLE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1245,
+      "x1": 4001,
+      "y1": 1997,
+      "x2": 4018,
+      "y2": 2774,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1296,
+      "x": 2600,
+      "y": 2641,
+      "width": 500,
+      "height": 360,
+      "tilt": 3.2,
+      "image": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg",
+      "placeholder": "REAL POWER BELONGS GERMANIC",
+      "caption": "REAL POWER BELONGS GERMANIC",
+      "sfx": "audio/camera shot flash 2.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1306,
+      "x": 2600,
+      "y": 2593,
+      "text": "REAL POWER BELONGS GERMANIC",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1291,
+      "x1": 4018,
+      "y1": 2774,
+      "x2": 2850,
+      "y2": 2771,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1371,
+      "x": 1414,
+      "y": 2660,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.4,
+      "image": "images/fall-of-roman-empire/ch4-b15-demand-one-third-ita.jpg",
+      "placeholder": "DEMAND ONE-THIRD ITALIAN LAN",
+      "caption": "DEMAND ONE-THIRD ITALIAN LAN",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1393
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1381,
+      "x": 1414,
+      "y": 2612,
+      "text": "DEMAND ONE-THIRD ITALIAN LAND",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1366,
+      "x1": 2850,
+      "y1": 2771,
+      "x2": 1664,
+      "y2": 2790,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 1401,
+      "x": 193,
+      "y": 2688,
+      "width": 920,
+      "height": 560,
+      "caption": "ORESTES REFUSES",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ]
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            12.2,
+            44.41
+          ]
+        }
+      ],
+      "sfx": "audio/fast-whoosh-118248.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1411,
+      "x": 193,
+      "y": 2640,
+      "text": "ORESTES REFUSES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1396,
+      "x1": 1664,
+      "y1": 2790,
+      "x2": 653,
+      "y2": 2918,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1519,
+      "x": 226,
+      "y": 3504,
+      "width": 450,
+      "height": 300,
+      "tilt": 2.7,
+      "title": "TROOPS REBEL CAPTURE",
+      "bullets": [
+        {
+          "text": "- HIS TROOPS REBEL",
+          "startFrame": 1529
+        },
+        {
+          "text": "- CAPTURE HIM",
+          "startFrame": 1547
+        },
+        {
+          "text": "- AND EXECUTE HIM.",
+          "startFrame": 1565
+        }
+      ],
+      "sfx": "audio/pop-up-something-160353.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1529,
+      "x": 226,
+      "y": 3456,
+      "text": "TROOPS REBEL CAPTURE EXECUTE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1514,
+      "x1": 653,
+      "y1": 2918,
+      "x2": 451,
+      "y2": 3604,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 1627,
+      "x": 1394,
+      "y": 3512,
+      "width": 540,
+      "height": 410,
+      "caption": "BRINGS BACK RAVENNA 476",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1637,
+      "x": 1394,
+      "y": 3464,
+      "text": "BRINGS BACK RAVENNA 476",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1622,
+      "x1": 451,
+      "y1": 3604,
+      "x2": 1664,
+      "y2": 3667,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1649,
+      "x": 2605,
+      "y": 3509,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.4,
+      "image": "images/fall-of-roman-empire/ch4-b19-odoacer-walks-throne.jpg",
+      "placeholder": "ODOACER WALKS THRONE ROOM",
+      "caption": "ODOACER WALKS THRONE ROOM",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1671
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1659,
+      "x": 2605,
+      "y": 3461,
+      "text": "ODOACER WALKS THRONE ROOM",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1644,
+      "x1": 1664,
+      "y1": 3667,
+      "x2": 2855,
+      "y2": 3639,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1789,
+      "x": 3736,
+      "y": 3518,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.2,
+      "image": "images/fall-of-roman-empire/ch4-b20-bother-crowning-hims.jpg",
+      "placeholder": "BOTHER CROWNING HIMSELF EMPE",
+      "caption": "BOTHER CROWNING HIMSELF EMPE",
+      "sfx": "audio/camera shot flash 2.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1799,
+      "x": 3736,
+      "y": 3470,
+      "text": "BOTHER CROWNING HIMSELF EMPEROR",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1784,
+      "x1": 2855,
+      "y1": 3639,
+      "x2": 3986,
+      "y2": 3648,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 1868,
+      "x": 3740,
+      "y": 4345,
+      "width": 540,
+      "height": 410,
+      "caption": "SIMPLY PACKS IMPERIAL CROWN",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 1878,
+      "x": 3740,
+      "y": 4297,
+      "text": "SIMPLY PACKS IMPERIAL CROWN",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1863,
+      "x1": 3986,
+      "y1": 3648,
+      "x2": 4010,
+      "y2": 4500,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 1922,
+      "x": 2605,
+      "y": 4301,
+      "width": 920,
+      "height": 560,
+      "caption": "PURPLE ROBES WOODEN CHEST",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ]
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            12.2,
+            44.41
+          ]
+        }
+      ],
+      "sfx": "audio/woosh-sound-effect.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1932,
+      "x": 2605,
+      "y": 4253,
+      "text": "PURPLE ROBES WOODEN CHEST",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1917,
+      "x1": 4010,
+      "y1": 4500,
+      "x2": 3065,
+      "y2": 4531,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1980,
+      "x": 1404,
+      "y": 4331,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.4,
+      "image": "images/fall-of-roman-empire/ch4-b23-ships-east-emperor.jpg",
+      "placeholder": "SHIPS EAST EMPEROR ZENO",
+      "caption": "SHIPS EAST EMPEROR ZENO",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2002
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 1990,
+      "x": 1404,
+      "y": 4283,
+      "text": "SHIPS EAST EMPEROR ZENO",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1975,
+      "x1": 3065,
+      "y1": 4531,
+      "x2": 1654,
+      "y2": 4461,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 2089,
+      "x": 226,
+      "y": 4306,
+      "width": 540,
+      "height": 410,
+      "caption": "MESSAGE BLUNT",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2099,
+      "x": 226,
+      "y": 4258,
+      "text": "MESSAGE BLUNT",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2084,
+      "x1": 1654,
+      "y1": 4461,
+      "x2": 496,
+      "y2": 4461,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2138,
+      "x": 194,
+      "y": 5122,
+      "width": 500,
+      "height": 360,
+      "tilt": 0.5,
+      "image": "images/fall-of-roman-empire/ch4-b25-west-longer-needs.jpg",
+      "placeholder": "WEST LONGER NEEDS EMPEROR",
+      "caption": "WEST LONGER NEEDS EMPEROR",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2160
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2148,
+      "x": 194,
+      "y": 5074,
+      "text": "WEST LONGER NEEDS EMPEROR",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2133,
+      "x1": 496,
+      "y1": 4461,
+      "x2": 444,
+      "y2": 5252,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2228,
+      "x": 1390,
+      "y": 5151,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.9,
+      "image": "images/fall-of-roman-empire/ch4-b26-wait-happened-other.jpg",
+      "placeholder": "WAIT HAPPENED OTHER HALF",
+      "caption": "WAIT HAPPENED OTHER HALF",
+      "sfx": "audio/camera shot flash 2.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2238,
+      "x": 1390,
+      "y": 5103,
+      "text": "WAIT HAPPENED OTHER HALF",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2223,
+      "x1": 444,
+      "y1": 5252,
+      "x2": 1640,
+      "y2": 5281,
+      "sag": 75
+    },
+    {
+      "type": "geomap",
+      "startFrame": 2308,
+      "x": 2601,
+      "y": 5169,
+      "width": 980,
+      "height": 560,
+      "title": "WESTERN EUROPE FRACTURED RIVAL",
+      "center": [
+        12.49,
+        41.9
+      ],
+      "scale": 980,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9,
+          "appearFrame": 2308
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87,
+          "appearFrame": 2322
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41,
+          "appearFrame": 2336
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ],
+          "startFrame": 2326
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            12.2,
+            44.41
+          ],
+          "startFrame": 2340
+        }
+      ],
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2318,
+      "x": 2601,
+      "y": 5121,
+      "text": "WESTERN EUROPE FRACTURED RIVAL",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2303,
+      "x1": 1640,
+      "y1": 5281,
+      "x2": 3091,
+      "y2": 5399,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 2390,
+      "x": 3790,
+      "y": 5126,
+      "width": 920,
+      "height": 560,
+      "caption": "EASTERN EMPIRE CONSTANTINOPLE ENDU",
+      "focusLon": 28.97,
+      "focusLat": 41.01,
+      "cities": [
+        {
+          "name": "CONSTANTINOPLE",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "arcs": [],
+      "sfx": "audio/woosh-sound-effect.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2400,
+      "x": 3790,
+      "y": 5078,
+      "text": "EASTERN EMPIRE CONSTANTINOPLE ENDU",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2385,
+      "x1": 3091,
+      "y1": 5399,
+      "x2": 4250,
+      "y2": 5356,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2530,
+      "x": 3721,
+      "y": 5985,
+      "width": 500,
+      "height": 360,
+      "tilt": -4.1,
+      "image": "images/fall-of-roman-empire/ch4-b29-rome-fall-single.jpg",
+      "placeholder": "ROME FALL SINGLE NIGHT",
+      "caption": "ROME FALL SINGLE NIGHT",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2552
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2540,
+      "x": 3721,
+      "y": 5937,
+      "text": "ROME FALL SINGLE NIGHT",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 2554,
+      "x": 3931,
+      "y": 6195,
+      "label": "COLLAPSED",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2525,
+      "x1": 4250,
+      "y1": 5356,
+      "x2": 3971,
+      "y2": 6115,
+      "sag": 75
+    },
+    {
+      "type": "artifact3d",
+      "startFrame": 2604,
+      "x": 2560,
+      "y": 5971,
+      "width": 540,
+      "height": 410,
+      "caption": "SCREAMING STEEL",
+      "variant": "crown",
+      "sfx": "audio/Gears 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2614,
+      "x": 2560,
+      "y": 5923,
+      "text": "SCREAMING STEEL",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2599,
+      "x1": 3971,
+      "y1": 6115,
+      "x2": 2830,
+      "y2": 6126,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 2650,
+      "x": 1381,
+      "y": 5928,
+      "width": 450,
+      "height": 300,
+      "tilt": -4.7,
+      "title": "DIED INFLATION ENDLESS",
+      "bullets": [
+        {
+          "text": "- IT DIED OF INFLATION",
+          "startFrame": 2660
+        },
+        {
+          "text": "- ENDLESS CIVIL WAR",
+          "startFrame": 2678
+        },
+        {
+          "text": "- DIVIDED LEADERSHIP",
+          "startFrame": 2696
+        }
+      ],
+      "sfx": "audio/Mouse Click.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2660,
+      "x": 1381,
+      "y": 5880,
+      "text": "DIED INFLATION ENDLESS CIVIL",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 2674,
+      "x": 1566,
+      "y": 6108,
+      "label": "WAR DECLARED",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2645,
+      "x1": 2830,
+      "y1": 6126,
+      "x2": 1606,
+      "y2": 6028,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2769,
+      "x": 199,
+      "y": 5980,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.4,
+      "image": "images/fall-of-roman-empire/ch4-b32-lost-sense-purpose.jpg",
+      "placeholder": "LOST SENSE PURPOSE",
+      "caption": "LOST SENSE PURPOSE",
+      "sfx": "audio/Cam shutter 1.wav"
+    },
+    {
+      "type": "label",
+      "startFrame": 2779,
+      "x": 199,
+      "y": 5932,
+      "text": "LOST SENSE PURPOSE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2764,
+      "x1": 1606,
+      "y1": 6028,
+      "x2": 449,
+      "y2": 6110,
+      "sag": 75
+    },
+    {
+      "type": "geomap",
+      "startFrame": 2827,
+      "x": 219,
+      "y": 6759,
+      "width": 980,
+      "height": 560,
+      "title": "BUILT WALLS ACROSS ENTIRE",
+      "center": [
+        12.49,
+        41.9
+      ],
+      "scale": 980,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9,
+          "appearFrame": 2827
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87,
+          "appearFrame": 2841
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41,
+          "appearFrame": 2855
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ],
+          "startFrame": 2845
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            12.2,
+            44.41
+          ],
+          "startFrame": 2859
+        }
+      ],
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2837,
+      "x": 219,
+      "y": 6711,
+      "text": "BUILT WALLS ACROSS ENTIRE",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2822,
+      "x1": 449,
+      "y1": 6110,
+      "x2": 709,
+      "y2": 6989,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 2908,
+      "x": 1388,
+      "y": 6775,
+      "width": 920,
+      "height": 560,
+      "caption": "FORGOT HOW HOLD CENTER",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            12.49,
+            41.9
+          ],
+          "to": [
+            12.56,
+            41.87
+          ]
+        },
+        {
+          "from": [
+            12.56,
+            41.87
+          ],
+          "to": [
+            12.2,
+            44.41
+          ]
+        }
+      ],
+      "sfx": "audio/woosh-sound-effect.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2918,
+      "x": 1388,
+      "y": 6727,
+      "text": "FORGOT HOW HOLD CENTER",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2903,
+      "x1": 709,
+      "y1": 6989,
+      "x2": 1848,
+      "y2": 7005,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2981,
+      "x": 2581,
+      "y": 6784,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.3,
+      "image": "images/fall-of-roman-empire/ch4-b35-quiet-september-morn.jpg",
+      "placeholder": "QUIET SEPTEMBER MORNING 476",
+      "caption": "QUIET SEPTEMBER MORNING 476",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 3003
+      }
+    },
+    {
+      "type": "label",
+      "startFrame": 2991,
+      "x": 2581,
+      "y": 6736,
+      "text": "QUIET SEPTEMBER MORNING 476",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2976,
+      "x1": 1848,
+      "y1": 7005,
+      "x2": 2831,
+      "y2": 6914,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 3077,
+      "x": 3779,
+      "y": 6793,
+      "width": 450,
+      "height": 300,
+      "tilt": 3.4,
+      "title": "ETERNAL CITY SIMPLY",
+      "bullets": [
+        {
+          "text": "- THE ETERNAL CITY SIMPLY RAN",
+          "startFrame": 3087
+        },
+        {
+          "text": "- OUT OF REASONS TO SURVIVE.",
+          "startFrame": 3105
+        }
+      ],
+      "sfx": "audio/pop_7e9Is8L (1).mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 3087,
+      "x": 3779,
+      "y": 6745,
+      "text": "ETERNAL CITY SIMPLY RAN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 3072,
+      "x1": 2831,
+      "y1": 6914,
+      "x2": 4004,
+      "y2": 6893,
+      "sag": 75
+    }
+  ],
+  "captions": [
+    {
+      "text": "from",
+      "startMs": 0,
+      "endMs": 10,
+      "timestampMs": 200,
+      "confidence": 0.977612
+    },
+    {
+      "text": " Carth",
+      "startMs": 10,
+      "endMs": 20,
+      "timestampMs": 400,
+      "confidence": 0.998588
+    },
+    {
+      "text": "age",
+      "startMs": 20,
+      "endMs": 20,
+      "timestampMs": 700,
+      "confidence": 0.999828
+    },
+    {
+      "text": " and",
+      "startMs": 20,
+      "endMs": 20,
+      "timestampMs": 960,
+      "confidence": 0.809828
+    },
+    {
+      "text": " sail",
+      "startMs": 20,
+      "endMs": 30,
+      "timestampMs": 1160,
+      "confidence": 0.885476
+    },
+    {
+      "text": " straight",
+      "startMs": 30,
+      "endMs": 40,
+      "timestampMs": 1560,
+      "confidence": 0.994493
+    },
+    {
+      "text": " up",
+      "startMs": 40,
+      "endMs": 40,
+      "timestampMs": 1840,
+      "confidence": 0.989195
+    },
+    {
+      "text": " the",
+      "startMs": 40,
+      "endMs": 140,
+      "timestampMs": 2000,
+      "confidence": 0.988972
+    },
+    {
+      "text": " T",
+      "startMs": 140,
+      "endMs": 370,
+      "timestampMs": 2140,
+      "confidence": 0.54204
+    },
+    {
+      "text": "iber",
+      "startMs": 370,
+      "endMs": 1300,
+      "timestampMs": 2300,
+      "confidence": 0.983704
+    },
+    {
+      "text": " River",
+      "startMs": 1300,
+      "endMs": 2530,
+      "timestampMs": 2600,
+      "confidence": 0.898623
+    },
+    {
+      "text": ".",
+      "startMs": 2530,
+      "endMs": 3280,
+      "timestampMs": 3080,
+      "confidence": 0.952576
+    },
+    {
+      "text": " This",
+      "startMs": 3280,
+      "endMs": 3620,
+      "timestampMs": 3260,
+      "confidence": 0.998317
+    },
+    {
+      "text": " time",
+      "startMs": 3620,
+      "endMs": 3960,
+      "timestampMs": 3520,
+      "confidence": 0.999053
+    },
+    {
+      "text": ",",
+      "startMs": 3960,
+      "endMs": 4130,
+      "timestampMs": 3840,
+      "confidence": 0.658765
+    },
+    {
+      "text": " there",
+      "startMs": 4130,
+      "endMs": 4560,
+      "timestampMs": 4040,
+      "confidence": 0.993231
+    },
+    {
+      "text": " is",
+      "startMs": 4560,
+      "endMs": 4730,
+      "timestampMs": 4240,
+      "confidence": 0.932456
+    },
+    {
+      "text": " no",
+      "startMs": 4730,
+      "endMs": 4890,
+      "timestampMs": 4600,
+      "confidence": 0.97794
+    },
+    {
+      "text": " mercy",
+      "startMs": 4890,
+      "endMs": 5590,
+      "timestampMs": 4980,
+      "confidence": 0.951826
+    },
+    {
+      "text": ".",
+      "startMs": 5590,
+      "endMs": 5640,
+      "timestampMs": 5540,
+      "confidence": 0.959128
+    },
+    {
+      "text": " For",
+      "startMs": 5640,
+      "endMs": 5870,
+      "timestampMs": 5640,
+      "confidence": 0.99686
+    },
+    {
+      "text": " 14",
+      "startMs": 5870,
+      "endMs": 6270,
+      "timestampMs": 6140,
+      "confidence": 0.819661
+    },
+    {
+      "text": " days",
+      "startMs": 6270,
+      "endMs": 6550,
+      "timestampMs": 6520,
+      "confidence": 0.998224
+    },
+    {
+      "text": ",",
+      "startMs": 6550,
+      "endMs": 6690,
+      "timestampMs": 6800,
+      "confidence": 0.606373
+    },
+    {
+      "text": " they",
+      "startMs": 6690,
+      "endMs": 6970,
+      "timestampMs": 6900,
+      "confidence": 0.998532
+    },
+    {
+      "text": " strip",
+      "startMs": 6970,
+      "endMs": 7440,
+      "timestampMs": 7220,
+      "confidence": 0.980924
+    },
+    {
+      "text": " Rome",
+      "startMs": 7440,
+      "endMs": 7600,
+      "timestampMs": 7580,
+      "confidence": 0.985732
+    },
+    {
+      "text": " bare",
+      "startMs": 7600,
+      "endMs": 7880,
+      "timestampMs": 8040,
+      "confidence": 0.976347
+    },
+    {
+      "text": ",",
+      "startMs": 7880,
+      "endMs": 8020,
+      "timestampMs": 8400,
+      "confidence": 0.917764
+    },
+    {
+      "text": " ha",
+      "startMs": 8020,
+      "endMs": 8480,
+      "timestampMs": 8560,
+      "confidence": 0.963017
+    },
+    {
+      "text": "uling",
+      "startMs": 8480,
+      "endMs": 8520,
+      "timestampMs": 8740,
+      "confidence": 0.995632
+    },
+    {
+      "text": " bronze",
+      "startMs": 8520,
+      "endMs": 8930,
+      "timestampMs": 8980,
+      "confidence": 0.946607
+    },
+    {
+      "text": " roofs",
+      "startMs": 8930,
+      "endMs": 9280,
+      "timestampMs": 9360,
+      "confidence": 0.99382
+    },
+    {
+      "text": ",",
+      "startMs": 9280,
+      "endMs": 9420,
+      "timestampMs": 9680,
+      "confidence": 0.994751
+    },
+    {
+      "text": " golden",
+      "startMs": 9420,
+      "endMs": 9840,
+      "timestampMs": 9860,
+      "confidence": 0.955193
+    },
+    {
+      "text": " treasures",
+      "startMs": 9840,
+      "endMs": 10470,
+      "timestampMs": 10300,
+      "confidence": 0.984254
+    },
+    {
+      "text": ",",
+      "startMs": 10470,
+      "endMs": 10780,
+      "timestampMs": 10800,
+      "confidence": 0.723371
+    },
+    {
+      "text": " and",
+      "startMs": 10780,
+      "endMs": 10820,
+      "timestampMs": 10840,
+      "confidence": 0.994681
+    },
+    {
+      "text": " thousands",
+      "startMs": 10820,
+      "endMs": 11500,
+      "timestampMs": 11200,
+      "confidence": 0.994562
+    },
+    {
+      "text": " of",
+      "startMs": 11500,
+      "endMs": 11660,
+      "timestampMs": 11580,
+      "confidence": 0.999786
+    },
+    {
+      "text": " captives",
+      "startMs": 11660,
+      "endMs": 12230,
+      "timestampMs": 11820,
+      "confidence": 0.991463
+    },
+    {
+      "text": " back",
+      "startMs": 12230,
+      "endMs": 12540,
+      "timestampMs": 12280,
+      "confidence": 0.993955
+    },
+    {
+      "text": " across",
+      "startMs": 12540,
+      "endMs": 12940,
+      "timestampMs": 12620,
+      "confidence": 0.992301
+    },
+    {
+      "text": " the",
+      "startMs": 12940,
+      "endMs": 13150,
+      "timestampMs": 12880,
+      "confidence": 0.997548
+    },
+    {
+      "text": " ocean",
+      "startMs": 13150,
+      "endMs": 13720,
+      "timestampMs": 13060,
+      "confidence": 0.984861
+    },
+    {
+      "text": ".",
+      "startMs": 13720,
+      "endMs": 13760,
+      "timestampMs": 13680,
+      "confidence": 0.990393
+    },
+    {
+      "text": " Meanwhile",
+      "startMs": 13760,
+      "endMs": 14370,
+      "timestampMs": 14020,
+      "confidence": 0.999296
+    },
+    {
+      "text": ",",
+      "startMs": 14370,
+      "endMs": 14500,
+      "timestampMs": 14380,
+      "confidence": 0.967715
+    },
+    {
+      "text": " Att",
+      "startMs": 14500,
+      "endMs": 14680,
+      "timestampMs": 14460,
+      "confidence": 0.938397
+    },
+    {
+      "text": "ila",
+      "startMs": 14680,
+      "endMs": 14870,
+      "timestampMs": 14660,
+      "confidence": 0.93764
+    },
+    {
+      "text": " and",
+      "startMs": 14870,
+      "endMs": 15070,
+      "timestampMs": 14900,
+      "confidence": 0.996839
+    },
+    {
+      "text": " his",
+      "startMs": 15070,
+      "endMs": 15270,
+      "timestampMs": 15020,
+      "confidence": 0.980539
+    },
+    {
+      "text": " Hun",
+      "startMs": 15270,
+      "endMs": 15470,
+      "timestampMs": 15280,
+      "confidence": 0.763979
+    },
+    {
+      "text": "s",
+      "startMs": 15470,
+      "endMs": 15700,
+      "timestampMs": 15460,
+      "confidence": 0.988067
+    },
+    {
+      "text": " thunder",
+      "startMs": 15700,
+      "endMs": 15990,
+      "timestampMs": 15780,
+      "confidence": 0.962907
+    },
+    {
+      "text": " across",
+      "startMs": 15990,
+      "endMs": 16390,
+      "timestampMs": 16200,
+      "confidence": 0.987466
+    },
+    {
+      "text": " northern",
+      "startMs": 16390,
+      "endMs": 16920,
+      "timestampMs": 16540,
+      "confidence": 0.831411
+    },
+    {
+      "text": " Italy",
+      "startMs": 16920,
+      "endMs": 17350,
+      "timestampMs": 17020,
+      "confidence": 0.99906
+    },
+    {
+      "text": ",",
+      "startMs": 17350,
+      "endMs": 17410,
+      "timestampMs": 17380,
+      "confidence": 0.922838
+    },
+    {
+      "text": " sparing",
+      "startMs": 17410,
+      "endMs": 17840,
+      "timestampMs": 17620,
+      "confidence": 0.965285
+    },
+    {
+      "text": " Rome",
+      "startMs": 17840,
+      "endMs": 18090,
+      "timestampMs": 17920,
+      "confidence": 0.999607
+    },
+    {
+      "text": " only",
+      "startMs": 18090,
+      "endMs": 18360,
+      "timestampMs": 18340,
+      "confidence": 0.985722
+    },
+    {
+      "text": " after",
+      "startMs": 18360,
+      "endMs": 18720,
+      "timestampMs": 18660,
+      "confidence": 0.998506
+    },
+    {
+      "text": " desperate",
+      "startMs": 18720,
+      "endMs": 19360,
+      "timestampMs": 19300,
+      "confidence": 0.990023
+    },
+    {
+      "text": " diplomacy",
+      "startMs": 19360,
+      "endMs": 20150,
+      "timestampMs": 19660,
+      "confidence": 0.997274
+    },
+    {
+      "text": " and",
+      "startMs": 20150,
+      "endMs": 20340,
+      "timestampMs": 20220,
+      "confidence": 0.996833
+    },
+    {
+      "text": " heavy",
+      "startMs": 20340,
+      "endMs": 20720,
+      "timestampMs": 20520,
+      "confidence": 0.996153
+    },
+    {
+      "text": " tribute",
+      "startMs": 20720,
+      "endMs": 21540,
+      "timestampMs": 20800,
+      "confidence": 0.990903
+    },
+    {
+      "text": ".",
+      "startMs": 21540,
+      "endMs": 21600,
+      "timestampMs": 21400,
+      "confidence": 0.997621
+    },
+    {
+      "text": " By",
+      "startMs": 21600,
+      "endMs": 21800,
+      "timestampMs": 21600,
+      "confidence": 0.984401
+    },
+    {
+      "text": " 460",
+      "startMs": 21800,
+      "endMs": 22510,
+      "timestampMs": 22120,
+      "confidence": 0.957216
+    },
+    {
+      "text": " AD",
+      "startMs": 22510,
+      "endMs": 22670,
+      "timestampMs": 22660,
+      "confidence": 0.782465
+    },
+    {
+      "text": ",",
+      "startMs": 22670,
+      "endMs": 22830,
+      "timestampMs": 23020,
+      "confidence": 0.964391
+    },
+    {
+      "text": " the",
+      "startMs": 22830,
+      "endMs": 23130,
+      "timestampMs": 23160,
+      "confidence": 0.993561
+    },
+    {
+      "text": " Western",
+      "startMs": 23130,
+      "endMs": 23660,
+      "timestampMs": 23400,
+      "confidence": 0.735296
+    },
+    {
+      "text": " Empire",
+      "startMs": 23660,
+      "endMs": 24220,
+      "timestampMs": 23840,
+      "confidence": 0.890298
+    },
+    {
+      "text": " exists",
+      "startMs": 24220,
+      "endMs": 24660,
+      "timestampMs": 24260,
+      "confidence": 0.995758
+    },
+    {
+      "text": " mostly",
+      "startMs": 24660,
+      "endMs": 25160,
+      "timestampMs": 24740,
+      "confidence": 0.998938
+    },
+    {
+      "text": " on",
+      "startMs": 25160,
+      "endMs": 25340,
+      "timestampMs": 25180,
+      "confidence": 0.997942
+    },
+    {
+      "text": " parchment",
+      "startMs": 25340,
+      "endMs": 26070,
+      "timestampMs": 25540,
+      "confidence": 0.913436
+    },
+    {
+      "text": " maps",
+      "startMs": 26070,
+      "endMs": 26630,
+      "timestampMs": 25920,
+      "confidence": 0.996785
+    },
+    {
+      "text": ".",
+      "startMs": 26630,
+      "endMs": 26720,
+      "timestampMs": 26580,
+      "confidence": 0.905231
+    },
+    {
+      "text": " All",
+      "startMs": 26720,
+      "endMs": 26980,
+      "timestampMs": 26920,
+      "confidence": 0.129811
+    },
+    {
+      "text": " Spain",
+      "startMs": 26980,
+      "endMs": 27440,
+      "timestampMs": 27360,
+      "confidence": 0.844206
+    },
+    {
+      "text": ",",
+      "startMs": 27440,
+      "endMs": 27620,
+      "timestampMs": 27820,
+      "confidence": 0.997428
+    },
+    {
+      "text": " Britain",
+      "startMs": 27620,
+      "endMs": 28250,
+      "timestampMs": 28060,
+      "confidence": 0.990188
+    },
+    {
+      "text": ",",
+      "startMs": 28250,
+      "endMs": 28430,
+      "timestampMs": 28380,
+      "confidence": 0.876264
+    },
+    {
+      "text": " and",
+      "startMs": 28430,
+      "endMs": 28750,
+      "timestampMs": 28440,
+      "confidence": 0.997044
+    },
+    {
+      "text": " North",
+      "startMs": 28750,
+      "endMs": 29150,
+      "timestampMs": 28620,
+      "confidence": 0.932014
+    },
+    {
+      "text": " Africa",
+      "startMs": 29150,
+      "endMs": 29690,
+      "timestampMs": 29000,
+      "confidence": 0.997746
+    },
+    {
+      "text": " are",
+      "startMs": 29690,
+      "endMs": 30320,
+      "timestampMs": 29420,
+      "confidence": 0.984703
+    },
+    {
+      "text": " gone",
+      "startMs": 30320,
+      "endMs": 30340,
+      "timestampMs": 29680,
+      "confidence": 0.994522
+    },
+    {
+      "text": ".",
+      "startMs": 30340,
+      "endMs": 30600,
+      "timestampMs": 30260,
+      "confidence": 0.846749
+    },
+    {
+      "text": " Only",
+      "startMs": 30600,
+      "endMs": 30890,
+      "timestampMs": 30540,
+      "confidence": 0.992447
+    },
+    {
+      "text": " Italy",
+      "startMs": 30890,
+      "endMs": 31270,
+      "timestampMs": 30760,
+      "confidence": 0.998978
+    },
+    {
+      "text": " remains",
+      "startMs": 31270,
+      "endMs": 32040,
+      "timestampMs": 31220,
+      "confidence": 0.998906
+    },
+    {
+      "text": ".",
+      "startMs": 32040,
+      "endMs": 32040,
+      "timestampMs": 31980,
+      "confidence": 0.98871
+    },
+    {
+      "text": " Finally",
+      "startMs": 32040,
+      "endMs": 32740,
+      "timestampMs": 32340,
+      "confidence": 0.996611
+    },
+    {
+      "text": ",",
+      "startMs": 32740,
+      "endMs": 32740,
+      "timestampMs": 32760,
+      "confidence": 0.983316
+    },
+    {
+      "text": " in",
+      "startMs": 32740,
+      "endMs": 33030,
+      "timestampMs": 32820,
+      "confidence": 0.986974
+    },
+    {
+      "text": " 475",
+      "startMs": 33030,
+      "endMs": 33630,
+      "timestampMs": 33380,
+      "confidence": 0.925286
+    },
+    {
+      "text": " AD",
+      "startMs": 33630,
+      "endMs": 33750,
+      "timestampMs": 34180,
+      "confidence": 0.968351
+    },
+    {
+      "text": ",",
+      "startMs": 33750,
+      "endMs": 33900,
+      "timestampMs": 34540,
+      "confidence": 0.972485
+    },
+    {
+      "text": " a",
+      "startMs": 33900,
+      "endMs": 33980,
+      "timestampMs": 34680,
+      "confidence": 0.995906
+    },
+    {
+      "text": " Roman",
+      "startMs": 33980,
+      "endMs": 34660,
+      "timestampMs": 34880,
+      "confidence": 0.996194
+    },
+    {
+      "text": " commander",
+      "startMs": 34660,
+      "endMs": 35080,
+      "timestampMs": 35220,
+      "confidence": 0.967862
+    },
+    {
+      "text": " named",
+      "startMs": 35080,
+      "endMs": 35470,
+      "timestampMs": 35720,
+      "confidence": 0.998028
+    },
+    {
+      "text": " O",
+      "startMs": 35470,
+      "endMs": 35550,
+      "timestampMs": 35880,
+      "confidence": 0.719827
+    },
+    {
+      "text": "rest",
+      "startMs": 35550,
+      "endMs": 35860,
+      "timestampMs": 36060,
+      "confidence": 0.939933
+    },
+    {
+      "text": "i",
+      "startMs": 35860,
+      "endMs": 35930,
+      "timestampMs": 36320,
+      "confidence": 0.313019
+    },
+    {
+      "text": "'s",
+      "startMs": 35930,
+      "endMs": 36080,
+      "timestampMs": 36440,
+      "confidence": 0.548317
+    },
+    {
+      "text": " se",
+      "startMs": 36080,
+      "endMs": 36260,
+      "timestampMs": 36640,
+      "confidence": 0.726856
+    },
+    {
+      "text": "izes",
+      "startMs": 36260,
+      "endMs": 36540,
+      "timestampMs": 36840,
+      "confidence": 0.988315
+    },
+    {
+      "text": " power",
+      "startMs": 36540,
+      "endMs": 37070,
+      "timestampMs": 37160,
+      "confidence": 0.983984
+    },
+    {
+      "text": " and",
+      "startMs": 37070,
+      "endMs": 37160,
+      "timestampMs": 37480,
+      "confidence": 0.97986
+    },
+    {
+      "text": " places",
+      "startMs": 37160,
+      "endMs": 37660,
+      "timestampMs": 37720,
+      "confidence": 0.99148
+    },
+    {
+      "text": " his",
+      "startMs": 37660,
+      "endMs": 37860,
+      "timestampMs": 38040,
+      "confidence": 0.998475
+    },
+    {
+      "text": " teenage",
+      "startMs": 37860,
+      "endMs": 38560,
+      "timestampMs": 38340,
+      "confidence": 0.985641
+    },
+    {
+      "text": " son",
+      "startMs": 38560,
+      "endMs": 38800,
+      "timestampMs": 38860,
+      "confidence": 0.998068
+    },
+    {
+      "text": ",",
+      "startMs": 38800,
+      "endMs": 38950,
+      "timestampMs": 39200,
+      "confidence": 0.547037
+    },
+    {
+      "text": " Rom",
+      "startMs": 38950,
+      "endMs": 39260,
+      "timestampMs": 39380,
+      "confidence": 0.984478
+    },
+    {
+      "text": "ulus",
+      "startMs": 39260,
+      "endMs": 39520,
+      "timestampMs": 39600,
+      "confidence": 0.989319
+    },
+    {
+      "text": " August",
+      "startMs": 39520,
+      "endMs": 40000,
+      "timestampMs": 39900,
+      "confidence": 0.369551
+    },
+    {
+      "text": "ulus",
+      "startMs": 40000,
+      "endMs": 40320,
+      "timestampMs": 40260,
+      "confidence": 0.475453
+    },
+    {
+      "text": ",",
+      "startMs": 40320,
+      "endMs": 40550,
+      "timestampMs": 40500,
+      "confidence": 0.88832
+    },
+    {
+      "text": " on",
+      "startMs": 40550,
+      "endMs": 40650,
+      "timestampMs": 40600,
+      "confidence": 0.998392
+    },
+    {
+      "text": " the",
+      "startMs": 40650,
+      "endMs": 40890,
+      "timestampMs": 40740,
+      "confidence": 0.993042
+    },
+    {
+      "text": " throne",
+      "startMs": 40890,
+      "endMs": 41560,
+      "timestampMs": 40940,
+      "confidence": 0.993384
+    },
+    {
+      "text": ".",
+      "startMs": 41560,
+      "endMs": 41680,
+      "timestampMs": 41540,
+      "confidence": 0.99249
+    },
+    {
+      "text": " It",
+      "startMs": 41680,
+      "endMs": 41840,
+      "timestampMs": 41660,
+      "confidence": 0.996626
+    },
+    {
+      "text": " is",
+      "startMs": 41840,
+      "endMs": 42000,
+      "timestampMs": 41760,
+      "confidence": 0.982635
+    },
+    {
+      "text": " a",
+      "startMs": 42000,
+      "endMs": 42080,
+      "timestampMs": 41860,
+      "confidence": 0.996172
+    },
+    {
+      "text": " hollow",
+      "startMs": 42080,
+      "endMs": 42540,
+      "timestampMs": 42100,
+      "confidence": 0.872701
+    },
+    {
+      "text": " title",
+      "startMs": 42540,
+      "endMs": 43140,
+      "timestampMs": 42500,
+      "confidence": 0.976144
+    },
+    {
+      "text": ".",
+      "startMs": 43140,
+      "endMs": 43200,
+      "timestampMs": 43100,
+      "confidence": 0.966199
+    },
+    {
+      "text": " The",
+      "startMs": 43200,
+      "endMs": 43390,
+      "timestampMs": 43180,
+      "confidence": 0.997872
+    },
+    {
+      "text": " real",
+      "startMs": 43390,
+      "endMs": 43660,
+      "timestampMs": 43380,
+      "confidence": 0.969934
+    },
+    {
+      "text": " power",
+      "startMs": 43660,
+      "endMs": 43950,
+      "timestampMs": 43720,
+      "confidence": 0.998527
+    },
+    {
+      "text": " belongs",
+      "startMs": 43950,
+      "endMs": 44390,
+      "timestampMs": 44180,
+      "confidence": 0.99552
+    },
+    {
+      "text": " to",
+      "startMs": 44390,
+      "endMs": 44510,
+      "timestampMs": 44400,
+      "confidence": 0.998978
+    },
+    {
+      "text": " German",
+      "startMs": 44510,
+      "endMs": 44980,
+      "timestampMs": 44620,
+      "confidence": 0.951836
+    },
+    {
+      "text": "ic",
+      "startMs": 44980,
+      "endMs": 45010,
+      "timestampMs": 44900,
+      "confidence": 0.999423
+    },
+    {
+      "text": " troops",
+      "startMs": 45010,
+      "endMs": 45390,
+      "timestampMs": 45120,
+      "confidence": 0.992968
+    },
+    {
+      "text": ",",
+      "startMs": 45390,
+      "endMs": 45600,
+      "timestampMs": 45460,
+      "confidence": 0.613832
+    },
+    {
+      "text": " who",
+      "startMs": 45600,
+      "endMs": 45700,
+      "timestampMs": 45620,
+      "confidence": 0.995782
+    },
+    {
+      "text": " demand",
+      "startMs": 45700,
+      "endMs": 46080,
+      "timestampMs": 45840,
+      "confidence": 0.995439
+    },
+    {
+      "text": " one",
+      "startMs": 46080,
+      "endMs": 46270,
+      "timestampMs": 46180,
+      "confidence": 0.92269
+    },
+    {
+      "text": " third",
+      "startMs": 46270,
+      "endMs": 46580,
+      "timestampMs": 46600,
+      "confidence": 0.496005
+    },
+    {
+      "text": " of",
+      "startMs": 46580,
+      "endMs": 46690,
+      "timestampMs": 46760,
+      "confidence": 0.994674
+    },
+    {
+      "text": " Italian",
+      "startMs": 46690,
+      "endMs": 47140,
+      "timestampMs": 47080,
+      "confidence": 0.980302
+    },
+    {
+      "text": " land",
+      "startMs": 47140,
+      "endMs": 47390,
+      "timestampMs": 47420,
+      "confidence": 0.988861
+    },
+    {
+      "text": " for",
+      "startMs": 47390,
+      "endMs": 47670,
+      "timestampMs": 47640,
+      "confidence": 0.996907
+    },
+    {
+      "text": " their",
+      "startMs": 47670,
+      "endMs": 48000,
+      "timestampMs": 47760,
+      "confidence": 0.798199
+    },
+    {
+      "text": " families",
+      "startMs": 48000,
+      "endMs": 48800,
+      "timestampMs": 48080,
+      "confidence": 0.97831
+    },
+    {
+      "text": ".",
+      "startMs": 48800,
+      "endMs": 49000,
+      "timestampMs": 48800,
+      "confidence": 0.992184
+    },
+    {
+      "text": " O",
+      "startMs": 49000,
+      "endMs": 49090,
+      "timestampMs": 48840,
+      "confidence": 0.972343
+    },
+    {
+      "text": "rest",
+      "startMs": 49090,
+      "endMs": 49450,
+      "timestampMs": 49020,
+      "confidence": 0.999042
+    },
+    {
+      "text": "i",
+      "startMs": 49450,
+      "endMs": 49660,
+      "timestampMs": 49240,
+      "confidence": 0.983193
+    },
+    {
+      "text": "'s",
+      "startMs": 49660,
+      "endMs": 49720,
+      "timestampMs": 49360,
+      "confidence": 0.996305
+    },
+    {
+      "text": " refuses",
+      "startMs": 49720,
+      "endMs": 50540,
+      "timestampMs": 49540,
+      "confidence": 0.947885
+    },
+    {
+      "text": ".",
+      "startMs": 50540,
+      "endMs": 50640,
+      "timestampMs": 50520,
+      "confidence": 0.89024
+    },
+    {
+      "text": " His",
+      "startMs": 50640,
+      "endMs": 50880,
+      "timestampMs": 50600,
+      "confidence": 0.974968
+    },
+    {
+      "text": " troops",
+      "startMs": 50880,
+      "endMs": 51350,
+      "timestampMs": 50840,
+      "confidence": 0.998868
+    },
+    {
+      "text": " rebel",
+      "startMs": 51350,
+      "endMs": 51770,
+      "timestampMs": 51180,
+      "confidence": 0.95161
+    },
+    {
+      "text": ",",
+      "startMs": 51770,
+      "endMs": 51900,
+      "timestampMs": 51620,
+      "confidence": 0.969816
+    },
+    {
+      "text": " capture",
+      "startMs": 51900,
+      "endMs": 52630,
+      "timestampMs": 52000,
+      "confidence": 0.997434
+    },
+    {
+      "text": " him",
+      "startMs": 52630,
+      "endMs": 52690,
+      "timestampMs": 52280,
+      "confidence": 0.994207
+    },
+    {
+      "text": ",",
+      "startMs": 52690,
+      "endMs": 52840,
+      "timestampMs": 52580,
+      "confidence": 0.933807
+    },
+    {
+      "text": " and",
+      "startMs": 52840,
+      "endMs": 53070,
+      "timestampMs": 52720,
+      "confidence": 0.997994
+    },
+    {
+      "text": " execute",
+      "startMs": 53070,
+      "endMs": 53870,
+      "timestampMs": 53100,
+      "confidence": 0.996533
+    },
+    {
+      "text": " him",
+      "startMs": 53870,
+      "endMs": 53990,
+      "timestampMs": 53400,
+      "confidence": 0.997194
+    },
+    {
+      "text": ".",
+      "startMs": 53990,
+      "endMs": 54160,
+      "timestampMs": 53900,
+      "confidence": 0.995835
+    },
+    {
+      "text": " That",
+      "startMs": 54230,
+      "endMs": 54490,
+      "timestampMs": 54160,
+      "confidence": 0.978678
+    },
+    {
+      "text": " brings",
+      "startMs": 54490,
+      "endMs": 54980,
+      "timestampMs": 54300,
+      "confidence": 0.998174
+    },
+    {
+      "text": " us",
+      "startMs": 54980,
+      "endMs": 55140,
+      "timestampMs": 54480,
+      "confidence": 0.996155
+    },
+    {
+      "text": " back",
+      "startMs": 55140,
+      "endMs": 55470,
+      "timestampMs": 54700,
+      "confidence": 0.991679
+    },
+    {
+      "text": " to",
+      "startMs": 55470,
+      "endMs": 55740,
+      "timestampMs": 54880,
+      "confidence": 0.996386
+    },
+    {
+      "text": " Raven",
+      "startMs": 55740,
+      "endMs": 56040,
+      "timestampMs": 55100,
+      "confidence": 0.866797
+    },
+    {
+      "text": "na",
+      "startMs": 56040,
+      "endMs": 56200,
+      "timestampMs": 55360,
+      "confidence": 0.96326
+    },
+    {
+      "text": " in",
+      "startMs": 56200,
+      "endMs": 56360,
+      "timestampMs": 55540,
+      "confidence": 0.715515
+    },
+    {
+      "text": " 4",
+      "startMs": 56360,
+      "endMs": 56600,
+      "timestampMs": 55800,
+      "confidence": 0.868447
+    },
+    {
+      "text": "76",
+      "startMs": 56600,
+      "endMs": 57050,
+      "timestampMs": 56180,
+      "confidence": 0.998889
+    },
+    {
+      "text": " AD",
+      "startMs": 57050,
+      "endMs": 57470,
+      "timestampMs": 56860,
+      "confidence": 0.99343
+    },
+    {
+      "text": ".",
+      "startMs": 57470,
+      "endMs": 57560,
+      "timestampMs": 57380,
+      "confidence": 0.989555
+    },
+    {
+      "text": " When",
+      "startMs": 57560,
+      "endMs": 57790,
+      "timestampMs": 57540,
+      "confidence": 0.999537
+    },
+    {
+      "text": " O",
+      "startMs": 57790,
+      "endMs": 57830,
+      "timestampMs": 57680,
+      "confidence": 0.527011
+    },
+    {
+      "text": "do",
+      "startMs": 57830,
+      "endMs": 57950,
+      "timestampMs": 57780,
+      "confidence": 0.759128
+    },
+    {
+      "text": "acer",
+      "startMs": 57950,
+      "endMs": 58180,
+      "timestampMs": 57940,
+      "confidence": 0.162062
+    },
+    {
+      "text": " walks",
+      "startMs": 58180,
+      "endMs": 58460,
+      "timestampMs": 58360,
+      "confidence": 0.998245
+    },
+    {
+      "text": " into",
+      "startMs": 58460,
+      "endMs": 58690,
+      "timestampMs": 58620,
+      "confidence": 0.980883
+    },
+    {
+      "text": " the",
+      "startMs": 58690,
+      "endMs": 58940,
+      "timestampMs": 58780,
+      "confidence": 0.989953
+    },
+    {
+      "text": " throne",
+      "startMs": 58940,
+      "endMs": 59190,
+      "timestampMs": 59000,
+      "confidence": 0.978607
+    },
+    {
+      "text": " room",
+      "startMs": 59190,
+      "endMs": 59540,
+      "timestampMs": 59260,
+      "confidence": 0.990739
+    },
+    {
+      "text": ",",
+      "startMs": 59540,
+      "endMs": 59620,
+      "timestampMs": 59620,
+      "confidence": 0.987517
+    },
+    {
+      "text": " he",
+      "startMs": 59620,
+      "endMs": 59650,
+      "timestampMs": 59640,
+      "confidence": 0.99736
+    },
+    {
+      "text": " does",
+      "startMs": 59650,
+      "endMs": 59880,
+      "timestampMs": 59740,
+      "confidence": 0.981792
+    },
+    {
+      "text": " not",
+      "startMs": 59880,
+      "endMs": 60080,
+      "timestampMs": 59960,
+      "confidence": 0.997508
+    },
+    {
+      "text": " even",
+      "startMs": 60080,
+      "endMs": 60330,
+      "timestampMs": 60100,
+      "confidence": 0.989695
+    },
+    {
+      "text": " bother",
+      "startMs": 60330,
+      "endMs": 60620,
+      "timestampMs": 60500,
+      "confidence": 0.997124
+    },
+    {
+      "text": " crown",
+      "startMs": 60620,
+      "endMs": 60900,
+      "timestampMs": 60860,
+      "confidence": 0.979899
+    },
+    {
+      "text": "ing",
+      "startMs": 60900,
+      "endMs": 61070,
+      "timestampMs": 61020,
+      "confidence": 0.99875
+    },
+    {
+      "text": " himself",
+      "startMs": 61070,
+      "endMs": 61560,
+      "timestampMs": 61200,
+      "confidence": 0.98444
+    },
+    {
+      "text": " emperor",
+      "startMs": 61560,
+      "endMs": 62260,
+      "timestampMs": 61660,
+      "confidence": 0.441994
+    },
+    {
+      "text": ".",
+      "startMs": 62260,
+      "endMs": 62280,
+      "timestampMs": 62180,
+      "confidence": 0.981515
+    },
+    {
+      "text": " He",
+      "startMs": 62280,
+      "endMs": 62400,
+      "timestampMs": 62280,
+      "confidence": 0.99915
+    },
+    {
+      "text": " simply",
+      "startMs": 62400,
+      "endMs": 62780,
+      "timestampMs": 62540,
+      "confidence": 0.978958
+    },
+    {
+      "text": " packs",
+      "startMs": 62780,
+      "endMs": 63120,
+      "timestampMs": 62900,
+      "confidence": 0.934192
+    },
+    {
+      "text": " the",
+      "startMs": 63120,
+      "endMs": 63260,
+      "timestampMs": 63160,
+      "confidence": 0.992169
+    },
+    {
+      "text": " imperial",
+      "startMs": 63260,
+      "endMs": 63780,
+      "timestampMs": 63460,
+      "confidence": 0.872232
+    },
+    {
+      "text": " crown",
+      "startMs": 63780,
+      "endMs": 64060,
+      "timestampMs": 63840,
+      "confidence": 0.99826
+    },
+    {
+      "text": " and",
+      "startMs": 64060,
+      "endMs": 64280,
+      "timestampMs": 64100,
+      "confidence": 0.981044
+    },
+    {
+      "text": " purple",
+      "startMs": 64280,
+      "endMs": 64610,
+      "timestampMs": 64300,
+      "confidence": 0.978385
+    },
+    {
+      "text": " robes",
+      "startMs": 64610,
+      "endMs": 64910,
+      "timestampMs": 64680,
+      "confidence": 0.985015
+    },
+    {
+      "text": " into",
+      "startMs": 64910,
+      "endMs": 65170,
+      "timestampMs": 65040,
+      "confidence": 0.983791
+    },
+    {
+      "text": " a",
+      "startMs": 65170,
+      "endMs": 65230,
+      "timestampMs": 65140,
+      "confidence": 0.995047
+    },
+    {
+      "text": " wooden",
+      "startMs": 65230,
+      "endMs": 65590,
+      "timestampMs": 65340,
+      "confidence": 0.999415
+    },
+    {
+      "text": " chest",
+      "startMs": 65590,
+      "endMs": 65990,
+      "timestampMs": 65660,
+      "confidence": 0.998504
+    },
+    {
+      "text": " and",
+      "startMs": 65990,
+      "endMs": 66100,
+      "timestampMs": 66140,
+      "confidence": 0.781652
+    },
+    {
+      "text": " ships",
+      "startMs": 66100,
+      "endMs": 66410,
+      "timestampMs": 66340,
+      "confidence": 0.984587
+    },
+    {
+      "text": " them",
+      "startMs": 66410,
+      "endMs": 66720,
+      "timestampMs": 66600,
+      "confidence": 0.986734
+    },
+    {
+      "text": " east",
+      "startMs": 66720,
+      "endMs": 67050,
+      "timestampMs": 66860,
+      "confidence": 0.969629
+    },
+    {
+      "text": " to",
+      "startMs": 67050,
+      "endMs": 67210,
+      "timestampMs": 67240,
+      "confidence": 0.972084
+    },
+    {
+      "text": " Emperor",
+      "startMs": 67210,
+      "endMs": 67760,
+      "timestampMs": 67460,
+      "confidence": 0.858409
+    },
+    {
+      "text": " Zen",
+      "startMs": 67760,
+      "endMs": 68000,
+      "timestampMs": 67820,
+      "confidence": 0.603598
+    },
+    {
+      "text": "o",
+      "startMs": 68000,
+      "endMs": 68080,
+      "timestampMs": 68040,
+      "confidence": 0.986036
+    },
+    {
+      "text": " in",
+      "startMs": 68080,
+      "endMs": 68240,
+      "timestampMs": 68200,
+      "confidence": 0.965554
+    },
+    {
+      "text": " Constantinople",
+      "startMs": 68240,
+      "endMs": 69570,
+      "timestampMs": 68540,
+      "confidence": 0.992015
+    },
+    {
+      "text": ".",
+      "startMs": 69570,
+      "endMs": 69640,
+      "timestampMs": 69560,
+      "confidence": 0.994425
+    },
+    {
+      "text": " His",
+      "startMs": 69640,
+      "endMs": 69880,
+      "timestampMs": 69620,
+      "confidence": 0.998811
+    },
+    {
+      "text": " message",
+      "startMs": 69880,
+      "endMs": 70500,
+      "timestampMs": 69880,
+      "confidence": 0.998416
+    },
+    {
+      "text": " is",
+      "startMs": 70500,
+      "endMs": 70610,
+      "timestampMs": 70340,
+      "confidence": 0.986113
+    },
+    {
+      "text": " blunt",
+      "startMs": 70610,
+      "endMs": 71260,
+      "timestampMs": 70620,
+      "confidence": 0.948101
+    },
+    {
+      "text": ".",
+      "startMs": 71260,
+      "endMs": 71280,
+      "timestampMs": 71280,
+      "confidence": 0.799839
+    },
+    {
+      "text": " The",
+      "startMs": 71280,
+      "endMs": 71500,
+      "timestampMs": 71300,
+      "confidence": 0.996172
+    },
+    {
+      "text": " west",
+      "startMs": 71500,
+      "endMs": 71840,
+      "timestampMs": 71540,
+      "confidence": 0.537766
+    },
+    {
+      "text": " no",
+      "startMs": 71840,
+      "endMs": 71950,
+      "timestampMs": 71960,
+      "confidence": 0.990123
+    },
+    {
+      "text": " longer",
+      "startMs": 71950,
+      "endMs": 72390,
+      "timestampMs": 72340,
+      "confidence": 0.99795
+    },
+    {
+      "text": " needs",
+      "startMs": 72390,
+      "endMs": 72750,
+      "timestampMs": 72600,
+      "confidence": 0.990586
+    },
+    {
+      "text": " an",
+      "startMs": 72750,
+      "endMs": 72920,
+      "timestampMs": 72840,
+      "confidence": 0.996546
+    },
+    {
+      "text": " emperor",
+      "startMs": 72920,
+      "endMs": 73430,
+      "timestampMs": 73120,
+      "confidence": 0.910686
+    },
+    {
+      "text": " of",
+      "startMs": 73430,
+      "endMs": 73580,
+      "timestampMs": 73420,
+      "confidence": 0.993115
+    },
+    {
+      "text": " its",
+      "startMs": 73580,
+      "endMs": 73800,
+      "timestampMs": 73540,
+      "confidence": 0.960552
+    },
+    {
+      "text": " own",
+      "startMs": 73800,
+      "endMs": 74280,
+      "timestampMs": 73740,
+      "confidence": 0.99919
+    },
+    {
+      "text": ".",
+      "startMs": 74280,
+      "endMs": 74280,
+      "timestampMs": 74340,
+      "confidence": 0.97946
+    },
+    {
+      "text": " Wait",
+      "startMs": 74280,
+      "endMs": 74580,
+      "timestampMs": 74560,
+      "confidence": 0.986332
+    },
+    {
+      "text": ",",
+      "startMs": 74580,
+      "endMs": 75030,
+      "timestampMs": 74980,
+      "confidence": 0.75704
+    },
+    {
+      "text": " what",
+      "startMs": 75030,
+      "endMs": 75160,
+      "timestampMs": 75260,
+      "confidence": 0.995837
+    },
+    {
+      "text": " happened",
+      "startMs": 75160,
+      "endMs": 75630,
+      "timestampMs": 75460,
+      "confidence": 0.996014
+    },
+    {
+      "text": " to",
+      "startMs": 75630,
+      "endMs": 75780,
+      "timestampMs": 75640,
+      "confidence": 0.995478
+    },
+    {
+      "text": " the",
+      "startMs": 75780,
+      "endMs": 75990,
+      "timestampMs": 75740,
+      "confidence": 0.994226
+    },
+    {
+      "text": " other",
+      "startMs": 75990,
+      "endMs": 76160,
+      "timestampMs": 75920,
+      "confidence": 0.999399
+    },
+    {
+      "text": " half",
+      "startMs": 76160,
+      "endMs": 76810,
+      "timestampMs": 76140,
+      "confidence": 0.996394
+    },
+    {
+      "text": "?",
+      "startMs": 76810,
+      "endMs": 76920,
+      "timestampMs": 76640,
+      "confidence": 0.982611
+    },
+    {
+      "text": " While",
+      "startMs": 76920,
+      "endMs": 77280,
+      "timestampMs": 76900,
+      "confidence": 0.991571
+    },
+    {
+      "text": " Western",
+      "startMs": 77280,
+      "endMs": 77640,
+      "timestampMs": 77240,
+      "confidence": 0.862278
+    },
+    {
+      "text": " Europe",
+      "startMs": 77640,
+      "endMs": 78060,
+      "timestampMs": 77580,
+      "confidence": 0.997326
+    },
+    {
+      "text": " fractured",
+      "startMs": 78060,
+      "endMs": 78540,
+      "timestampMs": 77940,
+      "confidence": 0.99354
+    },
+    {
+      "text": " into",
+      "startMs": 78540,
+      "endMs": 78780,
+      "timestampMs": 78380,
+      "confidence": 0.994708
+    },
+    {
+      "text": " rival",
+      "startMs": 78780,
+      "endMs": 79080,
+      "timestampMs": 78620,
+      "confidence": 0.968433
+    },
+    {
+      "text": " kingdoms",
+      "startMs": 79080,
+      "endMs": 79610,
+      "timestampMs": 79080,
+      "confidence": 0.982407
+    },
+    {
+      "text": ",",
+      "startMs": 79610,
+      "endMs": 79680,
+      "timestampMs": 79600,
+      "confidence": 0.982062
+    },
+    {
+      "text": " the",
+      "startMs": 79680,
+      "endMs": 79860,
+      "timestampMs": 79660,
+      "confidence": 0.990482
+    },
+    {
+      "text": " Eastern",
+      "startMs": 79860,
+      "endMs": 80350,
+      "timestampMs": 79980,
+      "confidence": 0.741284
+    },
+    {
+      "text": " Empire",
+      "startMs": 80350,
+      "endMs": 80680,
+      "timestampMs": 80360,
+      "confidence": 0.947955
+    },
+    {
+      "text": " in",
+      "startMs": 80680,
+      "endMs": 80760,
+      "timestampMs": 80600,
+      "confidence": 0.800588
+    },
+    {
+      "text": " Constantinople",
+      "startMs": 80760,
+      "endMs": 81640,
+      "timestampMs": 81160,
+      "confidence": 0.998626
+    },
+    {
+      "text": " endured",
+      "startMs": 81700,
+      "endMs": 82240,
+      "timestampMs": 81980,
+      "confidence": 0.998161
+    },
+    {
+      "text": " for",
+      "startMs": 82240,
+      "endMs": 82450,
+      "timestampMs": 82260,
+      "confidence": 0.988666
+    },
+    {
+      "text": " another",
+      "startMs": 82450,
+      "endMs": 83020,
+      "timestampMs": 82500,
+      "confidence": 0.991688
+    },
+    {
+      "text": " thousand",
+      "startMs": 83020,
+      "endMs": 83660,
+      "timestampMs": 83060,
+      "confidence": 0.876856
+    },
+    {
+      "text": " years",
+      "startMs": 83660,
+      "endMs": 84290,
+      "timestampMs": 83600,
+      "confidence": 0.999405
+    },
+    {
+      "text": ".",
+      "startMs": 84290,
+      "endMs": 84340,
+      "timestampMs": 84240,
+      "confidence": 0.959724
+    },
+    {
+      "text": " Rome",
+      "startMs": 84340,
+      "endMs": 84630,
+      "timestampMs": 84420,
+      "confidence": 0.62618
+    },
+    {
+      "text": " did",
+      "startMs": 84630,
+      "endMs": 84850,
+      "timestampMs": 84620,
+      "confidence": 0.982592
+    },
+    {
+      "text": " not",
+      "startMs": 84850,
+      "endMs": 85070,
+      "timestampMs": 84800,
+      "confidence": 0.999325
+    },
+    {
+      "text": " fall",
+      "startMs": 85070,
+      "endMs": 85360,
+      "timestampMs": 85160,
+      "confidence": 0.997173
+    },
+    {
+      "text": " in",
+      "startMs": 85360,
+      "endMs": 85500,
+      "timestampMs": 85380,
+      "confidence": 0.98064
+    },
+    {
+      "text": " a",
+      "startMs": 85500,
+      "endMs": 85570,
+      "timestampMs": 85460,
+      "confidence": 0.991251
+    },
+    {
+      "text": " single",
+      "startMs": 85570,
+      "endMs": 86010,
+      "timestampMs": 85680,
+      "confidence": 0.988617
+    },
+    {
+      "text": " night",
+      "startMs": 86010,
+      "endMs": 86450,
+      "timestampMs": 86100,
+      "confidence": 0.994698
+    },
+    {
+      "text": " of",
+      "startMs": 86450,
+      "endMs": 86510,
+      "timestampMs": 86220,
+      "confidence": 0.996172
+    },
+    {
+      "text": " fire",
+      "startMs": 86510,
+      "endMs": 86800,
+      "timestampMs": 86640,
+      "confidence": 0.996668
+    },
+    {
+      "text": " and",
+      "startMs": 86800,
+      "endMs": 87020,
+      "timestampMs": 86860,
+      "confidence": 0.964807
+    },
+    {
+      "text": " screaming",
+      "startMs": 87020,
+      "endMs": 87680,
+      "timestampMs": 87200,
+      "confidence": 0.98774
+    },
+    {
+      "text": " steel",
+      "startMs": 87680,
+      "endMs": 88280,
+      "timestampMs": 87640,
+      "confidence": 0.967919
+    },
+    {
+      "text": ".",
+      "startMs": 88280,
+      "endMs": 88320,
+      "timestampMs": 88300,
+      "confidence": 0.971228
+    },
+    {
+      "text": " It",
+      "startMs": 88320,
+      "endMs": 88460,
+      "timestampMs": 88340,
+      "confidence": 0.995
+    },
+    {
+      "text": " died",
+      "startMs": 88460,
+      "endMs": 88750,
+      "timestampMs": 88560,
+      "confidence": 0.99791
+    },
+    {
+      "text": " of",
+      "startMs": 88750,
+      "endMs": 88980,
+      "timestampMs": 88720,
+      "confidence": 0.997558
+    },
+    {
+      "text": " inflation",
+      "startMs": 88980,
+      "endMs": 89690,
+      "timestampMs": 89040,
+      "confidence": 0.994873
+    },
+    {
+      "text": ",",
+      "startMs": 89690,
+      "endMs": 89730,
+      "timestampMs": 89660,
+      "confidence": 0.987381
+    },
+    {
+      "text": " endless",
+      "startMs": 89730,
+      "endMs": 90200,
+      "timestampMs": 89960,
+      "confidence": 0.998458
+    },
+    {
+      "text": " civil",
+      "startMs": 90200,
+      "endMs": 90570,
+      "timestampMs": 90280,
+      "confidence": 0.960217
+    },
+    {
+      "text": " war",
+      "startMs": 90570,
+      "endMs": 90780,
+      "timestampMs": 90680,
+      "confidence": 0.995765
+    },
+    {
+      "text": ",",
+      "startMs": 90780,
+      "endMs": 91050,
+      "timestampMs": 91020,
+      "confidence": 0.994681
+    },
+    {
+      "text": " divided",
+      "startMs": 91050,
+      "endMs": 91440,
+      "timestampMs": 91320,
+      "confidence": 0.98822
+    },
+    {
+      "text": " leadership",
+      "startMs": 91440,
+      "endMs": 92260,
+      "timestampMs": 91700,
+      "confidence": 0.998744
+    },
+    {
+      "text": ",",
+      "startMs": 92260,
+      "endMs": 92310,
+      "timestampMs": 92300,
+      "confidence": 0.899395
+    },
+    {
+      "text": " and",
+      "startMs": 92310,
+      "endMs": 92530,
+      "timestampMs": 92340,
+      "confidence": 0.995803
+    },
+    {
+      "text": " a",
+      "startMs": 92530,
+      "endMs": 92600,
+      "timestampMs": 92400,
+      "confidence": 0.94772
+    },
+    {
+      "text": " lost",
+      "startMs": 92600,
+      "endMs": 92890,
+      "timestampMs": 92680,
+      "confidence": 0.995053
+    },
+    {
+      "text": " sense",
+      "startMs": 92890,
+      "endMs": 93330,
+      "timestampMs": 93040,
+      "confidence": 0.997798
+    },
+    {
+      "text": " of",
+      "startMs": 93330,
+      "endMs": 93400,
+      "timestampMs": 93220,
+      "confidence": 0.997425
+    },
+    {
+      "text": " purpose",
+      "startMs": 93400,
+      "endMs": 94220,
+      "timestampMs": 93580,
+      "confidence": 0.994729
+    },
+    {
+      "text": ".",
+      "startMs": 94220,
+      "endMs": 94240,
+      "timestampMs": 94160,
+      "confidence": 0.997069
+    },
+    {
+      "text": " They",
+      "startMs": 94240,
+      "endMs": 94510,
+      "timestampMs": 94280,
+      "confidence": 0.998704
+    },
+    {
+      "text": " built",
+      "startMs": 94510,
+      "endMs": 94840,
+      "timestampMs": 94480,
+      "confidence": 0.965615
+    },
+    {
+      "text": " walls",
+      "startMs": 94840,
+      "endMs": 95160,
+      "timestampMs": 94800,
+      "confidence": 0.99771
+    },
+    {
+      "text": " across",
+      "startMs": 95160,
+      "endMs": 95570,
+      "timestampMs": 95180,
+      "confidence": 0.991495
+    },
+    {
+      "text": " an",
+      "startMs": 95570,
+      "endMs": 95700,
+      "timestampMs": 95440,
+      "confidence": 0.990815
+    },
+    {
+      "text": " entire",
+      "startMs": 95700,
+      "endMs": 96100,
+      "timestampMs": 95760,
+      "confidence": 0.996071
+    },
+    {
+      "text": " continent",
+      "startMs": 96100,
+      "endMs": 96830,
+      "timestampMs": 96380,
+      "confidence": 0.999571
+    },
+    {
+      "text": ",",
+      "startMs": 96830,
+      "endMs": 96920,
+      "timestampMs": 96860,
+      "confidence": 0.796975
+    },
+    {
+      "text": " yet",
+      "startMs": 96920,
+      "endMs": 97120,
+      "timestampMs": 96980,
+      "confidence": 0.997948
+    },
+    {
+      "text": " forgot",
+      "startMs": 97120,
+      "endMs": 97430,
+      "timestampMs": 97240,
+      "confidence": 0.981162
+    },
+    {
+      "text": " how",
+      "startMs": 97430,
+      "endMs": 97630,
+      "timestampMs": 97600,
+      "confidence": 0.988791
+    },
+    {
+      "text": " to",
+      "startMs": 97630,
+      "endMs": 97840,
+      "timestampMs": 97700,
+      "confidence": 0.996375
+    },
+    {
+      "text": " hold",
+      "startMs": 97840,
+      "endMs": 98030,
+      "timestampMs": 97900,
+      "confidence": 0.999072
+    },
+    {
+      "text": " the",
+      "startMs": 98030,
+      "endMs": 98230,
+      "timestampMs": 98060,
+      "confidence": 0.984483
+    },
+    {
+      "text": " center",
+      "startMs": 98230,
+      "endMs": 98630,
+      "timestampMs": 98280,
+      "confidence": 0.865492
+    },
+    {
+      "text": " together",
+      "startMs": 98630,
+      "endMs": 99320,
+      "timestampMs": 98800,
+      "confidence": 0.992572
+    },
+    {
+      "text": ".",
+      "startMs": 99320,
+      "endMs": 99360,
+      "timestampMs": 99280,
+      "confidence": 0.874865
+    },
+    {
+      "text": " And",
+      "startMs": 99360,
+      "endMs": 99640,
+      "timestampMs": 99360,
+      "confidence": 0.972893
+    },
+    {
+      "text": " on",
+      "startMs": 99640,
+      "endMs": 99760,
+      "timestampMs": 99480,
+      "confidence": 0.993686
+    },
+    {
+      "text": " a",
+      "startMs": 99760,
+      "endMs": 99810,
+      "timestampMs": 99560,
+      "confidence": 0.996145
+    },
+    {
+      "text": " quiet",
+      "startMs": 99810,
+      "endMs": 100260,
+      "timestampMs": 99900,
+      "confidence": 0.992384
+    },
+    {
+      "text": " September",
+      "startMs": 100260,
+      "endMs": 100880,
+      "timestampMs": 100160,
+      "confidence": 0.9156
+    },
+    {
+      "text": " morning",
+      "startMs": 100880,
+      "endMs": 101410,
+      "timestampMs": 100800,
+      "confidence": 0.986948
+    },
+    {
+      "text": " in",
+      "startMs": 101410,
+      "endMs": 101560,
+      "timestampMs": 101080,
+      "confidence": 0.563613
+    },
+    {
+      "text": " 4",
+      "startMs": 101560,
+      "endMs": 101790,
+      "timestampMs": 101320,
+      "confidence": 0.991814
+    },
+    {
+      "text": "76",
+      "startMs": 101790,
+      "endMs": 102250,
+      "timestampMs": 101720,
+      "confidence": 0.999794
+    },
+    {
+      "text": " AD",
+      "startMs": 102250,
+      "endMs": 102400,
+      "timestampMs": 102340,
+      "confidence": 0.99534
+    },
+    {
+      "text": ",",
+      "startMs": 102400,
+      "endMs": 102550,
+      "timestampMs": 102900,
+      "confidence": 0.964143
+    },
+    {
+      "text": " the",
+      "startMs": 102550,
+      "endMs": 103000,
+      "timestampMs": 103040,
+      "confidence": 0.992106
+    },
+    {
+      "text": " eternal",
+      "startMs": 103000,
+      "endMs": 103310,
+      "timestampMs": 103320,
+      "confidence": 0.590344
+    },
+    {
+      "text": " city",
+      "startMs": 103310,
+      "endMs": 103610,
+      "timestampMs": 103680,
+      "confidence": 0.998294
+    },
+    {
+      "text": " simply",
+      "startMs": 103610,
+      "endMs": 104070,
+      "timestampMs": 104280,
+      "confidence": 0.987843
+    },
+    {
+      "text": " ran",
+      "startMs": 104070,
+      "endMs": 104310,
+      "timestampMs": 104600,
+      "confidence": 0.998201
+    },
+    {
+      "text": " out",
+      "startMs": 104310,
+      "endMs": 104530,
+      "timestampMs": 104820,
+      "confidence": 0.999274
+    },
+    {
+      "text": " of",
+      "startMs": 104530,
+      "endMs": 104680,
+      "timestampMs": 104920,
+      "confidence": 0.996677
+    },
+    {
+      "text": " reasons",
+      "startMs": 104680,
+      "endMs": 105280,
+      "timestampMs": 105180,
+      "confidence": 0.919596
+    }
+  ],
+  "scenes": [
+    {
+      "type": "fullscreen3d",
+      "startFrame": 98,
+      "endFrame": 173,
+      "mode": "globe",
+      "title": "TIME MERCY",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 293,
+      "endFrame": 376,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 522,
+      "endFrame": 597,
+      "mode": "globe",
+      "title": "SPARING ROME DESPERATE DIPLOMACY",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 648,
+      "endFrame": 723,
+      "mode": "globe",
+      "title": "460 AD WESTERN EMPIRE",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 770,
+      "endFrame": 918,
+      "mode": "terrain",
+      "title": "BRITAIN",
+      "focusLon": -1.5,
+      "focusLat": 52.5,
+      "cities": [
+        {
+          "name": "BRITAIN",
+          "lon": -1.5,
+          "lat": 52.5
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 1112,
+      "endFrame": 1187,
+      "mode": "globe",
+      "title": "PLACES TEENAGE SON ROMULUS",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1296,
+      "endFrame": 1371,
+      "layout": "march",
+      "headline": "Fall Of Roman Empire - Chapter 4",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "ember",
+      "bgImage": "images/fall-of-roman-empire/ch4-b14-real-power-belongs.jpg"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1519,
+      "endFrame": 1594,
+      "layout": "march",
+      "headline": "Fall Of Roman Empire - Chapter 4",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "ember"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 1649,
+      "endFrame": 1724,
+      "mode": "globe",
+      "title": "ODOACER WALKS THRONE ROOM",
+      "focusLon": 12.2,
+      "focusLat": 44.41,
+      "cities": [
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1789,
+      "endFrame": 1864,
+      "layout": "lone",
+      "headline": ", he does not even bother crowning himself emperor",
+      "leftLabel": "ROME",
+      "rightLabel": "RIVAL",
+      "prop": "crown",
+      "mood": "storm",
+      "bgImage": "images/fall-of-roman-empire/ch4-b20-bother-crowning-hims.jpg"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 1922,
+      "endFrame": 1997,
+      "mode": "globe",
+      "title": "PURPLE ROBES WOODEN CHEST",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "splitScreen",
+      "startFrame": 2089,
+      "endFrame": 2164,
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": "Fall Of Roman Empire - Chapter 4",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "MESSAGE BLUNT"
+    },
+    {
+      "type": "splitScreen",
+      "startFrame": 2238,
+      "endFrame": 2313,
+      "leftTitle": "THE OLD ORDER",
+      "leftSub": "Fall Of Roman Empire - Chapter 4",
+      "rightTitle": "THE NEW FORCE",
+      "rightSub": "TURNING POINT"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 2390,
+      "endFrame": 2465,
+      "mode": "globe",
+      "title": "EASTERN EMPIRE CONSTANTINOPLE ENDU",
+      "focusLon": 28.97,
+      "focusLat": 41.01,
+      "cities": [
+        {
+          "name": "CONSTANTINOPLE",
+          "lon": 28.97,
+          "lat": 41.01
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 2530,
+      "endFrame": 2605,
+      "mode": "globe",
+      "title": "ROME FALL SINGLE NIGHT",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    },
+    {
+      "type": "voxPaper",
+      "startFrame": 2650,
+      "endFrame": 2725,
+      "kicker": "KEY DATA & CONTEXT",
+      "headline": "Fall Of Roman Empire - Chapter 4",
+      "highlightWord": "TURNING POINT | ARCHIVE RECORD",
+      "bars": [
+        {
+          "label": "SCALE / IMPACT",
+          "value": 86,
+          "max": 100
+        },
+        {
+          "label": "STABILITY INDEX",
+          "value": 28,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "type": "fullscreen3d",
+      "startFrame": 2918,
+      "endFrame": 2993,
+      "mode": "terrain",
+      "title": "ROME",
+      "focusLon": 12.49,
+      "focusLat": 41.9,
+      "cities": [
+        {
+          "name": "ROME",
+          "lon": 12.49,
+          "lat": 41.9
+        },
+        {
+          "name": "ITALY",
+          "lon": 12.56,
+          "lat": 41.87
+        },
+        {
+          "name": "RAVENNA",
+          "lon": 12.2,
+          "lat": 44.41
+        }
+      ],
+      "palette": "ocean",
+      "variant": "crown"
+    }
+  ]
+}
