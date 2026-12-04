@@ -1,0 +1,1745 @@
+[
+  {
+    "text": " a",
+    "startMs": 29,
+    "endMs": 114,
+    "timestampMs": 29,
+    "confidence": 1
+  },
+  {
+    "text": " pistol",
+    "startMs": 114,
+    "endMs": 625,
+    "timestampMs": 114,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 625,
+    "endMs": 881,
+    "timestampMs": 625,
+    "confidence": 1
+  },
+  {
+    "text": " poison,",
+    "startMs": 881,
+    "endMs": 1477,
+    "timestampMs": 881,
+    "confidence": 1
+  },
+  {
+    "text": " together.",
+    "startMs": 1477,
+    "endMs": 2243,
+    "timestampMs": 1477,
+    "confidence": 1
+  },
+  {
+    "text": " That",
+    "startMs": 2243,
+    "endMs": 2584,
+    "timestampMs": 2243,
+    "confidence": 1
+  },
+  {
+    "text": " same",
+    "startMs": 2584,
+    "endMs": 2925,
+    "timestampMs": 2584,
+    "confidence": 1
+  },
+  {
+    "text": " day,",
+    "startMs": 2925,
+    "endMs": 3265,
+    "timestampMs": 2925,
+    "confidence": 1
+  },
+  {
+    "text": " Hermann",
+    "startMs": 3265,
+    "endMs": 3862,
+    "timestampMs": 3265,
+    "confidence": 1
+  },
+  {
+    "text": " Göring,",
+    "startMs": 3862,
+    "endMs": 4458,
+    "timestampMs": 3862,
+    "confidence": 1
+  },
+  {
+    "text": " his",
+    "startMs": 4458,
+    "endMs": 4713,
+    "timestampMs": 4458,
+    "confidence": 1
+  },
+  {
+    "text": " deputy,",
+    "startMs": 4713,
+    "endMs": 5309,
+    "timestampMs": 4713,
+    "confidence": 1
+  },
+  {
+    "text": " sends",
+    "startMs": 5309,
+    "endMs": 5735,
+    "timestampMs": 5309,
+    "confidence": 1
+  },
+  {
+    "text": " a",
+    "startMs": 5735,
+    "endMs": 5820,
+    "timestampMs": 5735,
+    "confidence": 1
+  },
+  {
+    "text": " telegram",
+    "startMs": 5820,
+    "endMs": 6502,
+    "timestampMs": 5820,
+    "confidence": 1
+  },
+  {
+    "text": " asking",
+    "startMs": 6502,
+    "endMs": 7013,
+    "timestampMs": 6502,
+    "confidence": 1
+  },
+  {
+    "text": " to",
+    "startMs": 7013,
+    "endMs": 7183,
+    "timestampMs": 7013,
+    "confidence": 1
+  },
+  {
+    "text": " take",
+    "startMs": 7183,
+    "endMs": 7524,
+    "timestampMs": 7183,
+    "confidence": 1
+  },
+  {
+    "text": " over",
+    "startMs": 7524,
+    "endMs": 7864,
+    "timestampMs": 7524,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 7864,
+    "endMs": 8120,
+    "timestampMs": 7864,
+    "confidence": 1
+  },
+  {
+    "text": " Reich.",
+    "startMs": 8120,
+    "endMs": 8631,
+    "timestampMs": 8120,
+    "confidence": 1
+  },
+  {
+    "text": " Hitler",
+    "startMs": 8781,
+    "endMs": 9283,
+    "timestampMs": 8781,
+    "confidence": 1
+  },
+  {
+    "text": " sacks",
+    "startMs": 9283,
+    "endMs": 9700,
+    "timestampMs": 9283,
+    "confidence": 1
+  },
+  {
+    "text": " him",
+    "startMs": 9700,
+    "endMs": 9951,
+    "timestampMs": 9700,
+    "confidence": 1
+  },
+  {
+    "text": " from",
+    "startMs": 9951,
+    "endMs": 10286,
+    "timestampMs": 9951,
+    "confidence": 1
+  },
+  {
+    "text": " every",
+    "startMs": 10286,
+    "endMs": 10703,
+    "timestampMs": 10286,
+    "confidence": 1
+  },
+  {
+    "text": " office",
+    "startMs": 10703,
+    "endMs": 11205,
+    "timestampMs": 10703,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 11205,
+    "endMs": 11456,
+    "timestampMs": 11205,
+    "confidence": 1
+  },
+  {
+    "text": " orders",
+    "startMs": 11456,
+    "endMs": 11957,
+    "timestampMs": 11456,
+    "confidence": 1
+  },
+  {
+    "text": " his",
+    "startMs": 11957,
+    "endMs": 12208,
+    "timestampMs": 11957,
+    "confidence": 1
+  },
+  {
+    "text": " arrest.",
+    "startMs": 12208,
+    "endMs": 12793,
+    "timestampMs": 12208,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 12793,
+    "endMs": 13044,
+    "timestampMs": 12793,
+    "confidence": 1
+  },
+  {
+    "text": " next",
+    "startMs": 13044,
+    "endMs": 13378,
+    "timestampMs": 13044,
+    "confidence": 1
+  },
+  {
+    "text": " day,",
+    "startMs": 13378,
+    "endMs": 13713,
+    "timestampMs": 13378,
+    "confidence": 1
+  },
+  {
+    "text": " General",
+    "startMs": 13713,
+    "endMs": 14298,
+    "timestampMs": 13713,
+    "confidence": 1
+  },
+  {
+    "text": " Helmuth",
+    "startMs": 14298,
+    "endMs": 14883,
+    "timestampMs": 14298,
+    "confidence": 1
+  },
+  {
+    "text": " Weidling",
+    "startMs": 14883,
+    "endMs": 15551,
+    "timestampMs": 14883,
+    "confidence": 1
+  },
+  {
+    "text": " takes",
+    "startMs": 15551,
+    "endMs": 15969,
+    "timestampMs": 15551,
+    "confidence": 1
+  },
+  {
+    "text": " command",
+    "startMs": 15969,
+    "endMs": 16555,
+    "timestampMs": 15969,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 16555,
+    "endMs": 16722,
+    "timestampMs": 16555,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 16722,
+    "endMs": 16972,
+    "timestampMs": 16722,
+    "confidence": 1
+  },
+  {
+    "text": " Berlin",
+    "startMs": 16972,
+    "endMs": 17474,
+    "timestampMs": 16972,
+    "confidence": 1
+  },
+  {
+    "text": " Defence",
+    "startMs": 17474,
+    "endMs": 18059,
+    "timestampMs": 17474,
+    "confidence": 1
+  },
+  {
+    "text": " Area.",
+    "startMs": 18059,
+    "endMs": 18477,
+    "timestampMs": 18059,
+    "confidence": 1
+  },
+  {
+    "text": " His",
+    "startMs": 18477,
+    "endMs": 18728,
+    "timestampMs": 18477,
+    "confidence": 1
+  },
+  {
+    "text": " garrison",
+    "startMs": 18728,
+    "endMs": 19396,
+    "timestampMs": 18728,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 19396,
+    "endMs": 19564,
+    "timestampMs": 19396,
+    "confidence": 1
+  },
+  {
+    "text": " about",
+    "startMs": 19564,
+    "endMs": 19982,
+    "timestampMs": 19564,
+    "confidence": 1
+  },
+  {
+    "text": " forty-five",
+    "startMs": 19982,
+    "endMs": 20817,
+    "timestampMs": 19982,
+    "confidence": 1
+  },
+  {
+    "text": " thousand",
+    "startMs": 20817,
+    "endMs": 21486,
+    "timestampMs": 20817,
+    "confidence": 1
+  },
+  {
+    "text": " exhausted",
+    "startMs": 21486,
+    "endMs": 22238,
+    "timestampMs": 21486,
+    "confidence": 1
+  },
+  {
+    "text": " soldiers,",
+    "startMs": 22238,
+    "endMs": 22991,
+    "timestampMs": 22238,
+    "confidence": 1
+  },
+  {
+    "text": " plus",
+    "startMs": 22991,
+    "endMs": 23325,
+    "timestampMs": 22991,
+    "confidence": 1
+  },
+  {
+    "text": " forty",
+    "startMs": 23325,
+    "endMs": 23743,
+    "timestampMs": 23325,
+    "confidence": 1
+  },
+  {
+    "text": " thousand",
+    "startMs": 23743,
+    "endMs": 24412,
+    "timestampMs": 23743,
+    "confidence": 1
+  },
+  {
+    "text": " old",
+    "startMs": 24412,
+    "endMs": 24662,
+    "timestampMs": 24412,
+    "confidence": 1
+  },
+  {
+    "text": " men",
+    "startMs": 24662,
+    "endMs": 24913,
+    "timestampMs": 24662,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 24913,
+    "endMs": 25080,
+    "timestampMs": 24913,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 25080,
+    "endMs": 25331,
+    "timestampMs": 25080,
+    "confidence": 1
+  },
+  {
+    "text": " Volkssturm",
+    "startMs": 25331,
+    "endMs": 26167,
+    "timestampMs": 25331,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 26167,
+    "endMs": 26418,
+    "timestampMs": 26167,
+    "confidence": 1
+  },
+  {
+    "text": " boys",
+    "startMs": 26418,
+    "endMs": 26752,
+    "timestampMs": 26418,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 26752,
+    "endMs": 26919,
+    "timestampMs": 26752,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 26919,
+    "endMs": 27170,
+    "timestampMs": 26919,
+    "confidence": 1
+  },
+  {
+    "text": " Hitler",
+    "startMs": 27170,
+    "endMs": 27671,
+    "timestampMs": 27170,
+    "confidence": 1
+  },
+  {
+    "text": " Youth.",
+    "startMs": 27671,
+    "endMs": 28173,
+    "timestampMs": 27671,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 28323,
+    "endMs": 28573,
+    "timestampMs": 28323,
+    "confidence": 1
+  },
+  {
+    "text": " centre",
+    "startMs": 28573,
+    "endMs": 29072,
+    "timestampMs": 28573,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 29072,
+    "endMs": 29239,
+    "timestampMs": 29072,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 29239,
+    "endMs": 29489,
+    "timestampMs": 29239,
+    "confidence": 1
+  },
+  {
+    "text": " city",
+    "startMs": 29489,
+    "endMs": 29822,
+    "timestampMs": 29489,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 29822,
+    "endMs": 29988,
+    "timestampMs": 29822,
+    "confidence": 1
+  },
+  {
+    "text": " guarded",
+    "startMs": 29988,
+    "endMs": 30571,
+    "timestampMs": 29988,
+    "confidence": 1
+  },
+  {
+    "text": " by",
+    "startMs": 30571,
+    "endMs": 30738,
+    "timestampMs": 30571,
+    "confidence": 1
+  },
+  {
+    "text": " two",
+    "startMs": 30738,
+    "endMs": 30988,
+    "timestampMs": 30738,
+    "confidence": 1
+  },
+  {
+    "text": " thousand",
+    "startMs": 30988,
+    "endMs": 31654,
+    "timestampMs": 30988,
+    "confidence": 1
+  },
+  {
+    "text": " SS",
+    "startMs": 31654,
+    "endMs": 31821,
+    "timestampMs": 31654,
+    "confidence": 1
+  },
+  {
+    "text": " men",
+    "startMs": 31821,
+    "endMs": 32070,
+    "timestampMs": 31821,
+    "confidence": 1
+  },
+  {
+    "text": " under",
+    "startMs": 32070,
+    "endMs": 32487,
+    "timestampMs": 32070,
+    "confidence": 1
+  },
+  {
+    "text": " Wilhelm",
+    "startMs": 32487,
+    "endMs": 33070,
+    "timestampMs": 32487,
+    "confidence": 1
+  },
+  {
+    "text": " Mohnke.",
+    "startMs": 33070,
+    "endMs": 33653,
+    "timestampMs": 33070,
+    "confidence": 1
+  },
+  {
+    "text": " On",
+    "startMs": 33653,
+    "endMs": 33819,
+    "timestampMs": 33653,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 33819,
+    "endMs": 34069,
+    "timestampMs": 33819,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-fourth",
+    "startMs": 34069,
+    "endMs": 35151,
+    "timestampMs": 34069,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 35151,
+    "endMs": 35318,
+    "timestampMs": 35151,
+    "confidence": 1
+  },
+  {
+    "text": " April,",
+    "startMs": 35318,
+    "endMs": 35818,
+    "timestampMs": 35318,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 35818,
+    "endMs": 36067,
+    "timestampMs": 35818,
+    "confidence": 1
+  },
+  {
+    "text": " Soviet",
+    "startMs": 36067,
+    "endMs": 36567,
+    "timestampMs": 36067,
+    "confidence": 1
+  },
+  {
+    "text": " pincers",
+    "startMs": 36567,
+    "endMs": 37150,
+    "timestampMs": 36567,
+    "confidence": 1
+  },
+  {
+    "text": " close",
+    "startMs": 37150,
+    "endMs": 37566,
+    "timestampMs": 37150,
+    "confidence": 1
+  },
+  {
+    "text": " around",
+    "startMs": 37566,
+    "endMs": 38066,
+    "timestampMs": 37566,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 38066,
+    "endMs": 38316,
+    "timestampMs": 38066,
+    "confidence": 1
+  },
+  {
+    "text": " city.",
+    "startMs": 38316,
+    "endMs": 38732,
+    "timestampMs": 38316,
+    "confidence": 1
+  },
+  {
+    "text": " On",
+    "startMs": 38732,
+    "endMs": 38899,
+    "timestampMs": 38732,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 38899,
+    "endMs": 39149,
+    "timestampMs": 38899,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-fifth,",
+    "startMs": 39149,
+    "endMs": 40231,
+    "timestampMs": 39149,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 40231,
+    "endMs": 40481,
+    "timestampMs": 40231,
+    "confidence": 1
+  },
+  {
+    "text": " ring",
+    "startMs": 40481,
+    "endMs": 40814,
+    "timestampMs": 40481,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 40814,
+    "endMs": 40981,
+    "timestampMs": 40814,
+    "confidence": 1
+  },
+  {
+    "text": " sealed.",
+    "startMs": 40981,
+    "endMs": 41564,
+    "timestampMs": 40981,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 41564,
+    "endMs": 41813,
+    "timestampMs": 41564,
+    "confidence": 1
+  },
+  {
+    "text": " same",
+    "startMs": 41813,
+    "endMs": 42147,
+    "timestampMs": 41813,
+    "confidence": 1
+  },
+  {
+    "text": " day,",
+    "startMs": 42147,
+    "endMs": 42480,
+    "timestampMs": 42147,
+    "confidence": 1
+  },
+  {
+    "text": " far",
+    "startMs": 42480,
+    "endMs": 42729,
+    "timestampMs": 42480,
+    "confidence": 1
+  },
+  {
+    "text": " to",
+    "startMs": 42729,
+    "endMs": 42896,
+    "timestampMs": 42729,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 42896,
+    "endMs": 43146,
+    "timestampMs": 42896,
+    "confidence": 1
+  },
+  {
+    "text": " west,",
+    "startMs": 43146,
+    "endMs": 43562,
+    "timestampMs": 43146,
+    "confidence": 1
+  },
+  {
+    "text": " Soviet",
+    "startMs": 43562,
+    "endMs": 44062,
+    "timestampMs": 43562,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 44062,
+    "endMs": 44312,
+    "timestampMs": 44062,
+    "confidence": 1
+  },
+  {
+    "text": " American",
+    "startMs": 44312,
+    "endMs": 44978,
+    "timestampMs": 44312,
+    "confidence": 1
+  },
+  {
+    "text": " soldiers",
+    "startMs": 44978,
+    "endMs": 45644,
+    "timestampMs": 44978,
+    "confidence": 1
+  },
+  {
+    "text": " shake",
+    "startMs": 45644,
+    "endMs": 46060,
+    "timestampMs": 45644,
+    "confidence": 1
+  },
+  {
+    "text": " hands",
+    "startMs": 46060,
+    "endMs": 46477,
+    "timestampMs": 46060,
+    "confidence": 1
+  },
+  {
+    "text": " at",
+    "startMs": 46477,
+    "endMs": 46643,
+    "timestampMs": 46477,
+    "confidence": 1
+  },
+  {
+    "text": " Torgau",
+    "startMs": 46643,
+    "endMs": 47143,
+    "timestampMs": 46643,
+    "confidence": 1
+  },
+  {
+    "text": " on",
+    "startMs": 47143,
+    "endMs": 47310,
+    "timestampMs": 47143,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 47310,
+    "endMs": 47559,
+    "timestampMs": 47310,
+    "confidence": 1
+  },
+  {
+    "text": " River",
+    "startMs": 47559,
+    "endMs": 47976,
+    "timestampMs": 47559,
+    "confidence": 1
+  },
+  {
+    "text": " Elbe.",
+    "startMs": 47976,
+    "endMs": 48392,
+    "timestampMs": 47976,
+    "confidence": 1
+  },
+  {
+    "text": " Germany",
+    "startMs": 48392,
+    "endMs": 48975,
+    "timestampMs": 48392,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 48975,
+    "endMs": 49142,
+    "timestampMs": 48975,
+    "confidence": 1
+  },
+  {
+    "text": " cut",
+    "startMs": 49142,
+    "endMs": 49391,
+    "timestampMs": 49142,
+    "confidence": 1
+  },
+  {
+    "text": " in",
+    "startMs": 49391,
+    "endMs": 49558,
+    "timestampMs": 49391,
+    "confidence": 1
+  },
+  {
+    "text": " two.",
+    "startMs": 49558,
+    "endMs": 49891,
+    "timestampMs": 49558,
+    "confidence": 1
+  },
+  {
+    "text": " Inside",
+    "startMs": 50041,
+    "endMs": 50543,
+    "timestampMs": 50041,
+    "confidence": 1
+  },
+  {
+    "text": " Berlin,",
+    "startMs": 50543,
+    "endMs": 51130,
+    "timestampMs": 50543,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 51130,
+    "endMs": 51381,
+    "timestampMs": 51130,
+    "confidence": 1
+  },
+  {
+    "text": " last",
+    "startMs": 51381,
+    "endMs": 51716,
+    "timestampMs": 51381,
+    "confidence": 1
+  },
+  {
+    "text": " hope",
+    "startMs": 51716,
+    "endMs": 52051,
+    "timestampMs": 51716,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 52051,
+    "endMs": 52218,
+    "timestampMs": 52051,
+    "confidence": 1
+  },
+  {
+    "text": " General",
+    "startMs": 52218,
+    "endMs": 52805,
+    "timestampMs": 52218,
+    "confidence": 1
+  },
+  {
+    "text": " Walther",
+    "startMs": 52805,
+    "endMs": 53391,
+    "timestampMs": 52805,
+    "confidence": 1
+  },
+  {
+    "text": " Wenck",
+    "startMs": 53391,
+    "endMs": 53810,
+    "timestampMs": 53391,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 53810,
+    "endMs": 54061,
+    "timestampMs": 53810,
+    "confidence": 1
+  },
+  {
+    "text": " his",
+    "startMs": 54061,
+    "endMs": 54312,
+    "timestampMs": 54061,
+    "confidence": 1
+  },
+  {
+    "text": " Twelfth",
+    "startMs": 54312,
+    "endMs": 54898,
+    "timestampMs": 54312,
+    "confidence": 1
+  },
+  {
+    "text": " Army,",
+    "startMs": 54898,
+    "endMs": 55317,
+    "timestampMs": 54898,
+    "confidence": 1
+  },
+  {
+    "text": " marching",
+    "startMs": 55317,
+    "endMs": 55987,
+    "timestampMs": 55317,
+    "confidence": 1
+  },
+  {
+    "text": " from",
+    "startMs": 55987,
+    "endMs": 56322,
+    "timestampMs": 55987,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 56322,
+    "endMs": 56573,
+    "timestampMs": 56322,
+    "confidence": 1
+  },
+  {
+    "text": " southwest.",
+    "startMs": 56573,
+    "endMs": 57411,
+    "timestampMs": 56573,
+    "confidence": 1
+  },
+  {
+    "text": " To",
+    "startMs": 57411,
+    "endMs": 57578,
+    "timestampMs": 57411,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 57578,
+    "endMs": 57829,
+    "timestampMs": 57578,
+    "confidence": 1
+  },
+  {
+    "text": " southeast,",
+    "startMs": 57829,
+    "endMs": 58667,
+    "timestampMs": 57829,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 58667,
+    "endMs": 58918,
+    "timestampMs": 58667,
+    "confidence": 1
+  },
+  {
+    "text": " German",
+    "startMs": 58918,
+    "endMs": 59421,
+    "timestampMs": 58918,
+    "confidence": 1
+  },
+  {
+    "text": " Ninth",
+    "startMs": 59421,
+    "endMs": 59839,
+    "timestampMs": 59421,
+    "confidence": 1
+  },
+  {
+    "text": " Army",
+    "startMs": 59839,
+    "endMs": 60174,
+    "timestampMs": 59839,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 60174,
+    "endMs": 60342,
+    "timestampMs": 60174,
+    "confidence": 1
+  },
+  {
+    "text": " trapped",
+    "startMs": 60342,
+    "endMs": 60928,
+    "timestampMs": 60342,
+    "confidence": 1
+  },
+  {
+    "text": " in",
+    "startMs": 60928,
+    "endMs": 61095,
+    "timestampMs": 60928,
+    "confidence": 1
+  },
+  {
+    "text": " a",
+    "startMs": 61095,
+    "endMs": 61179,
+    "timestampMs": 61095,
+    "confidence": 1
+  },
+  {
+    "text": " pocket",
+    "startMs": 61179,
+    "endMs": 61682,
+    "timestampMs": 61179,
+    "confidence": 1
+  },
+  {
+    "text": " at",
+    "startMs": 61682,
+    "endMs": 61849,
+    "timestampMs": 61682,
+    "confidence": 1
+  },
+  {
+    "text": " Halbe.",
+    "startMs": 61849,
+    "endMs": 62352,
+    "timestampMs": 61849,
+    "confidence": 1
+  },
+  {
+    "text": " About",
+    "startMs": 62352,
+    "endMs": 62770,
+    "timestampMs": 62352,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-five",
+    "startMs": 62770,
+    "endMs": 63692,
+    "timestampMs": 62770,
+    "confidence": 1
+  },
+  {
+    "text": " thousand",
+    "startMs": 63692,
+    "endMs": 64361,
+    "timestampMs": 63692,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 64361,
+    "endMs": 64529,
+    "timestampMs": 64361,
+    "confidence": 1
+  },
+  {
+    "text": " its",
+    "startMs": 64529,
+    "endMs": 64780,
+    "timestampMs": 64529,
+    "confidence": 1
+  },
+  {
+    "text": " men",
+    "startMs": 64780,
+    "endMs": 65031,
+    "timestampMs": 64780,
+    "confidence": 1
+  },
+  {
+    "text": " break",
+    "startMs": 65031,
+    "endMs": 65450,
+    "timestampMs": 65031,
+    "confidence": 1
+  },
+  {
+    "text": " out",
+    "startMs": 65450,
+    "endMs": 65701,
+    "timestampMs": 65450,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 65701,
+    "endMs": 65953,
+    "timestampMs": 65701,
+    "confidence": 1
+  },
+  {
+    "text": " reach",
+    "startMs": 65953,
+    "endMs": 66371,
+    "timestampMs": 65953,
+    "confidence": 1
+  },
+  {
+    "text": " Wenck's",
+    "startMs": 66371,
+    "endMs": 66958,
+    "timestampMs": 66371,
+    "confidence": 1
+  },
+  {
+    "text": " lines.",
+    "startMs": 66958,
+    "endMs": 67460,
+    "timestampMs": 66958,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 67460,
+    "endMs": 67711,
+    "timestampMs": 67460,
+    "confidence": 1
+  },
+  {
+    "text": " rest",
+    "startMs": 67711,
+    "endMs": 68046,
+    "timestampMs": 67711,
+    "confidence": 1
+  },
+  {
+    "text": " are",
+    "startMs": 68046,
+    "endMs": 68298,
+    "timestampMs": 68046,
+    "confidence": 1
+  },
+  {
+    "text": " destroyed.",
+    "startMs": 68298,
+    "endMs": 69135,
+    "timestampMs": 68298,
+    "confidence": 1
+  },
+  {
+    "text": " On",
+    "startMs": 69285,
+    "endMs": 69451,
+    "timestampMs": 69285,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 69451,
+    "endMs": 69700,
+    "timestampMs": 69451,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-eighth,",
+    "startMs": 69700,
+    "endMs": 70861,
+    "timestampMs": 69700,
+    "confidence": 1
+  },
+  {
+    "text": " Wenck",
+    "startMs": 70861,
+    "endMs": 71276,
+    "timestampMs": 70861,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 71276,
+    "endMs": 71442,
+    "timestampMs": 71276,
+    "confidence": 1
+  },
+  {
+    "text": " halted",
+    "startMs": 71442,
+    "endMs": 71939,
+    "timestampMs": 71442,
+    "confidence": 1
+  },
+  {
+    "text": " at",
+    "startMs": 71939,
+    "endMs": 72105,
+    "timestampMs": 71939,
+    "confidence": 1
+  },
+  {
+    "text": " Lake",
+    "startMs": 72105,
+    "endMs": 72437,
+    "timestampMs": 72105,
+    "confidence": 1
+  },
+  {
+    "text": " Schwielow,",
+    "startMs": 72437,
+    "endMs": 73266,
+    "timestampMs": 72437,
+    "confidence": 1
+  },
+  {
+    "text": " thirty-two",
+    "startMs": 73266,
+    "endMs": 74096,
+    "timestampMs": 73266,
+    "confidence": 1
+  },
+  {
+    "text": " kilometres",
+    "startMs": 74096,
+    "endMs": 74925,
+    "timestampMs": 74096,
+    "confidence": 1
+  },
+  {
+    "text": " from",
+    "startMs": 74925,
+    "endMs": 75257,
+    "timestampMs": 74925,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 75257,
+    "endMs": 75506,
+    "timestampMs": 75257,
+    "confidence": 1
+  },
+  {
+    "text": " capital.",
+    "startMs": 75506,
+    "endMs": 76169,
+    "timestampMs": 75506,
+    "confidence": 1
+  },
+  {
+    "text": " No",
+    "startMs": 76169,
+    "endMs": 76335,
+    "timestampMs": 76169,
+    "confidence": 1
+  },
+  {
+    "text": " attack",
+    "startMs": 76335,
+    "endMs": 76833,
+    "timestampMs": 76335,
+    "confidence": 1
+  },
+  {
+    "text": " on",
+    "startMs": 76833,
+    "endMs": 76999,
+    "timestampMs": 76833,
+    "confidence": 1
+  },
+  {
+    "text": " Berlin",
+    "startMs": 76999,
+    "endMs": 77496,
+    "timestampMs": 76999,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 77496,
+    "endMs": 77662,
+    "timestampMs": 77496,
+    "confidence": 1
+  },
+  {
+    "text": " possible.",
+    "startMs": 77662,
+    "endMs": 78409,
+    "timestampMs": 77662,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 78409,
+    "endMs": 78658,
+    "timestampMs": 78409,
+    "confidence": 1
+  },
+  {
+    "text": " city",
+    "startMs": 78658,
+    "endMs": 78989,
+    "timestampMs": 78658,
+    "confidence": 1
+  },
+  {
+    "text": " is",
+    "startMs": 78989,
+    "endMs": 79155,
+    "timestampMs": 78989,
+    "confidence": 1
+  },
+  {
+    "text": " alone.",
+    "startMs": 79155,
+    "endMs": 79653,
+    "timestampMs": 79155,
+    "confidence": 1
+  },
+  {
+    "text": " By",
+    "startMs": 79653,
+    "endMs": 79819,
+    "timestampMs": 79653,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 79819,
+    "endMs": 80068,
+    "timestampMs": 79819,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-seventh",
+    "startMs": 80068,
+    "endMs": 81229,
+    "timestampMs": 80068,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 81229,
+    "endMs": 81395,
+    "timestampMs": 81229,
+    "confidence": 1
+  },
+  {
+    "text": " April,",
+    "startMs": 81395,
+    "endMs": 81892,
+    "timestampMs": 81395,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 81892,
+    "endMs": 82141,
+    "timestampMs": 81892,
+    "confidence": 1
+  },
+  {
+    "text": " bunker",
+    "startMs": 82141,
+    "endMs": 82639,
+    "timestampMs": 82141,
+    "confidence": 1
+  },
+  {
+    "text": " has",
+    "startMs": 82639,
+    "endMs": 82888,
+    "timestampMs": 82639,
+    "confidence": 1
+  },
+  {
+    "text": " almost",
+    "startMs": 82888,
+    "endMs": 83385,
+    "timestampMs": 82888,
+    "confidence": 1
+  },
+  {
+    "text": " no",
+    "startMs": 83385,
+    "endMs": 83551,
+    "timestampMs": 83385,
+    "confidence": 1
+  },
+  {
+    "text": " contact",
+    "startMs": 83551,
+    "endMs": 84132,
+    "timestampMs": 83551,
+    "confidence": 1
+  },
+  {
+    "text": " with",
+    "startMs": 84132,
+    "endMs": 84464,
+    "timestampMs": 84132,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 84464,
+    "endMs": 84713,
+    "timestampMs": 84464,
+    "confidence": 1
+  },
+  {
+    "text": " outside",
+    "startMs": 84713,
+    "endMs": 85293,
+    "timestampMs": 84713,
+    "confidence": 1
+  },
+  {
+    "text": " world.",
+    "startMs": 85293,
+    "endMs": 85791,
+    "timestampMs": 85293,
+    "confidence": 1
+  },
+  {
+    "text": " Radio",
+    "startMs": 85791,
+    "endMs": 86206,
+    "timestampMs": 85791,
+    "confidence": 1
+  },
+  {
+    "text": " links",
+    "startMs": 86206,
+    "endMs": 86620,
+    "timestampMs": 86206,
+    "confidence": 1
+  },
+  {
+    "text": " are",
+    "startMs": 86620,
+    "endMs": 86869,
+    "timestampMs": 86620,
+    "confidence": 1
+  },
+  {
+    "text": " dead.",
+    "startMs": 86869,
+    "endMs": 87284,
+    "timestampMs": 86869,
+    "confidence": 1
+  },
+  {
+    "text": " The",
+    "startMs": 87284,
+    "endMs": 87533,
+    "timestampMs": 87284,
+    "confidence": 1
+  },
+  {
+    "text": " staff",
+    "startMs": 87533,
+    "endMs": 87947,
+    "timestampMs": 87533,
+    "confidence": 1
+  },
+  {
+    "text": " depends",
+    "startMs": 87947,
+    "endMs": 88528,
+    "timestampMs": 87947,
+    "confidence": 1
+  },
+  {
+    "text": " on",
+    "startMs": 88528,
+    "endMs": 88694,
+    "timestampMs": 88528,
+    "confidence": 1
+  },
+  {
+    "text": " telephone",
+    "startMs": 88694,
+    "endMs": 89440,
+    "timestampMs": 88694,
+    "confidence": 1
+  },
+  {
+    "text": " lines",
+    "startMs": 89440,
+    "endMs": 89855,
+    "timestampMs": 89440,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 89855,
+    "endMs": 90104,
+    "timestampMs": 89855,
+    "confidence": 1
+  },
+  {
+    "text": " public",
+    "startMs": 90104,
+    "endMs": 90602,
+    "timestampMs": 90104,
+    "confidence": 1
+  },
+  {
+    "text": " broadcasts.",
+    "startMs": 90602,
+    "endMs": 91514,
+    "timestampMs": 90602,
+    "confidence": 1
+  },
+  {
+    "text": " On",
+    "startMs": 91664,
+    "endMs": 91830,
+    "timestampMs": 91664,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 91830,
+    "endMs": 92080,
+    "timestampMs": 91830,
+    "confidence": 1
+  },
+  {
+    "text": " twenty-eighth,",
+    "startMs": 92080,
+    "endMs": 93243,
+    "timestampMs": 92080,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 93243,
+    "endMs": 93493,
+    "timestampMs": 93243,
+    "confidence": 1
+  },
+  {
+    "text": " BBC",
+    "startMs": 93493,
+    "endMs": 93742,
+    "timestampMs": 93493,
+    "confidence": 1
+  },
+  {
+    "text": " reports",
+    "startMs": 93742,
+    "endMs": 94324,
+    "timestampMs": 93742,
+    "confidence": 1
+  },
+  {
+    "text": " that",
+    "startMs": 94324,
+    "endMs": 94657,
+    "timestampMs": 94324,
+    "confidence": 1
+  },
+  {
+    "text": " Heinrich",
+    "startMs": 94657,
+    "endMs": 95322,
+    "timestampMs": 94657,
+    "confidence": 1
+  },
+  {
+    "text": " Himmler,",
+    "startMs": 95322,
+    "endMs": 95987,
+    "timestampMs": 95322,
+    "confidence": 1
+  },
+  {
+    "text": " head",
+    "startMs": 95987,
+    "endMs": 96319,
+    "timestampMs": 95987,
+    "confidence": 1
+  },
+  {
+    "text": " of",
+    "startMs": 96319,
+    "endMs": 96486,
+    "timestampMs": 96319,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 96486,
+    "endMs": 96735,
+    "timestampMs": 96486,
+    "confidence": 1
+  },
+  {
+    "text": " SS,",
+    "startMs": 96735,
+    "endMs": 96984,
+    "timestampMs": 96735,
+    "confidence": 1
+  },
+  {
+    "text": " has",
+    "startMs": 96984,
+    "endMs": 97234,
+    "timestampMs": 96984,
+    "confidence": 1
+  },
+  {
+    "text": " offered",
+    "startMs": 97234,
+    "endMs": 97816,
+    "timestampMs": 97234,
+    "confidence": 1
+  },
+  {
+    "text": " to",
+    "startMs": 97816,
+    "endMs": 97982,
+    "timestampMs": 97816,
+    "confidence": 1
+  },
+  {
+    "text": " surrender",
+    "startMs": 97982,
+    "endMs": 98730,
+    "timestampMs": 97982,
+    "confidence": 1
+  },
+  {
+    "text": " to",
+    "startMs": 98730,
+    "endMs": 98896,
+    "timestampMs": 98730,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 98896,
+    "endMs": 99146,
+    "timestampMs": 98896,
+    "confidence": 1
+  },
+  {
+    "text": " Western",
+    "startMs": 99146,
+    "endMs": 99728,
+    "timestampMs": 99146,
+    "confidence": 1
+  },
+  {
+    "text": " Allies.",
+    "startMs": 99728,
+    "endMs": 100310,
+    "timestampMs": 99728,
+    "confidence": 1
+  },
+  {
+    "text": " Himmler",
+    "startMs": 100310,
+    "endMs": 100892,
+    "timestampMs": 100310,
+    "confidence": 1
+  },
+  {
+    "text": " has",
+    "startMs": 100892,
+    "endMs": 101141,
+    "timestampMs": 100892,
+    "confidence": 1
+  },
+  {
+    "text": " been",
+    "startMs": 101141,
+    "endMs": 101473,
+    "timestampMs": 101141,
+    "confidence": 1
+  },
+  {
+    "text": " negotiating",
+    "startMs": 101473,
+    "endMs": 102388,
+    "timestampMs": 101473,
+    "confidence": 1
+  },
+  {
+    "text": " through",
+    "startMs": 102388,
+    "endMs": 102834,
+    "timestampMs": 102388,
+    "confidence": 1
+  }
+]
