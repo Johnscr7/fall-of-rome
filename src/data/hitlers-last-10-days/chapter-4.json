@@ -973,28 +973,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 872,
       "x": 1401,
       "y": 1834,
       "width": 920,
       "height": 560,
       "caption": "BENITO MUSSOLINI EXECUTED",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 872
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 882
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1003,7 +1008,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 884,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -1229,28 +1237,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1413,
       "x": 236,
       "y": 2707,
       "width": 920,
       "height": 560,
       "caption": "MARRIES EVA BRAUN",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1413
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1423
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1259,7 +1272,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1425,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/whoosh.mp3"
@@ -1475,28 +1491,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1874,
       "x": 2577,
       "y": 4287,
       "width": 920,
       "height": 560,
       "caption": "GOES BED",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1874
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1884
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1505,7 +1526,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1886,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/transition-base-121422.mp3"
@@ -1721,28 +1745,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2315,
       "x": 3776,
       "y": 5150,
       "width": 920,
       "height": 560,
       "caption": "DOG DIES MINUTES",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2315
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2325
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1751,7 +1780,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2327,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/fast-whoosh-118248.mp3"
@@ -1967,28 +1999,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2947,
       "x": 1362,
       "y": 6748,
       "width": 920,
       "height": 560,
       "caption": "TEN THOUSAND GERMAN SOLDIERS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2947
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2957
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1997,7 +2034,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2959,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"

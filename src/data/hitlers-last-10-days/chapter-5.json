@@ -694,28 +694,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 413,
       "x": 3785,
       "y": 186,
       "width": 920,
       "height": 560,
       "caption": "EVA BRAUN KILL THEMSELVES",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 413
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 423
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -724,7 +729,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 425,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -960,28 +968,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 792,
       "x": 1387,
       "y": 1823,
       "width": 920,
       "height": 560,
       "caption": "GENERAL HANS KREBS WALKS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 792
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 802
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -990,7 +1003,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 804,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/whoosh.mp3"
@@ -1225,28 +1241,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1308,
       "x": 198,
       "y": 2663,
       "width": 920,
       "height": 560,
       "caption": "LAST DEFENDERS TRY BREAK",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1308
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1318
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1255,7 +1276,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1320,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/transition-base-121422.mp3"
@@ -1491,28 +1515,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1924,
       "x": 2592,
       "y": 4301,
       "width": 920,
       "height": 560,
       "caption": "BATTLE",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1924
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1934
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1521,7 +1550,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1936,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/fast-whoosh-118248.mp3"
@@ -1706,28 +1738,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2678,
       "x": 3761,
       "y": 5144,
       "width": 920,
       "height": 560,
       "caption": "WAR EUROPE ENDS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2678
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2688
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1736,7 +1773,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2690,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"

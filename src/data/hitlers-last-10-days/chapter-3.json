@@ -689,28 +689,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 121,
       "x": 3740,
       "y": 186,
       "width": 920,
       "height": 560,
       "caption": "NEXT DAY GENERAL HELMUTH",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 121
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 131
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -719,7 +724,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 133,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -935,28 +943,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 922,
       "x": 1372,
       "y": 1890,
       "width": 920,
       "height": 560,
       "caption": "TWO THOUSAND SS MEN",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 922
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 932
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -965,7 +978,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 934,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/whoosh.mp3"
@@ -1180,23 +1196,27 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1452,
       "x": 202,
       "y": 2663,
       "width": 920,
       "height": 560,
       "caption": "GERMANY CUT TWO",
-      "focusLon": 10.45,
-      "focusLat": 51.16,
+      "center": [
+        10.45,
+        51.16
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1452
         }
       ],
-      "arcs": [],
+      "routes": [],
       "sfx": "audio/whoosh.mp3"
     },
     {
@@ -1409,28 +1429,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1971,
       "x": 2596,
       "y": 4292,
       "width": 920,
       "height": 560,
       "caption": "REACH WENCK'S LINES",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1971
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1981
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1439,7 +1464,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1983,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/transition-base-121422.mp3"
@@ -1681,28 +1709,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2390,
       "x": 3750,
       "y": 5168,
       "width": 920,
       "height": 560,
       "caption": "TWENTY-SEVENTH APRIL",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2390
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2400
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1711,7 +1744,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2402,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/fast-whoosh-118248.mp3"
@@ -1933,28 +1969,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2835,
       "x": 1401,
       "y": 6787,
       "width": 920,
       "height": 560,
       "caption": "OFFERED SURRENDER WESTERN ALLIES",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2835
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2845
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1963,7 +2004,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2847,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"

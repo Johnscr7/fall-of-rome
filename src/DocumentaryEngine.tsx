@@ -28,11 +28,11 @@ import {
   ArtifactPedestal3D,
   ArtifactVariant,
   GlobeArc,
-  GlobeArcs3D,
   GlobeCity,
   LowPolyTerrain3D,
   TerrainPalette,
 } from './components/ThreeDScenes';
+import { FlatMapCard } from './components/FlatMapCard';
 import { GeoCity as RealGeoCity, GeoRoute as RealGeoRoute, RealGeoMap } from './components/RealGeoMap';
 import { DocCinemaOverlay } from './components/DocCinemaOverlay';
 import { FullscreenScene, MultiStyleSceneLayer } from './components/MultiStyleScenes';
@@ -320,7 +320,7 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                   )}
                 </Polaroid>
               );
-            case 'globe3d':
+            case 'flatmap':
               return (
                 <ThreeDCardFrame
                   key={idx}
@@ -328,21 +328,35 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                   y={item.y ?? 0}
                   width={item.width || 1040}
                   height={item.height || 620}
-                  caption={item.caption || 'GLOBAL THEATRE | 3D ARCHIVE'}
+                  caption={item.caption || 'FLAT MAP | ARCHIVE'}
                   startFrame={sf}
                   tilt={item.tilt ?? 0}
                 >
-                  {effZoom >= 0.58 ? <GlobeArcs3D
+                  <FlatMapCard
                     width={(item.width || 1040) - 32}
                     height={(item.height || 620) - 62}
-                    focusLon={item.focusLon}
-                    focusLat={item.focusLat}
-                    cities={(item.cities || []).filter(
-                      (c): c is GlobeCity => typeof c.lon === 'number' && typeof c.lat === 'number'
-                    )}
-                    arcs={item.arcs}
+                    center={item.center ?? [13.4, 52.52]}
+                    scale={item.scale ?? 420}
+                    cities={(item.cities || [])
+                      .filter((c): c is GlobeCity => typeof c.lon === 'number' && typeof c.lat === 'number')
+                      .map((c) => ({
+                        name: c.name,
+                        lon: c.lon as number,
+                        lat: c.lat as number,
+                        appearFrame: (c as { appearFrame?: number }).appearFrame,
+                      }))}
+                    routes={(item.routes || [])
+                      .filter((r) => Array.isArray(r.from) && Array.isArray(r.to))
+                      .map((r) => ({
+                        from: r.from as [number, number],
+                        to: r.to as [number, number],
+                        color: r.color,
+                        startFrame: r.startFrame,
+                        durationFrames: r.durationFrames,
+                      }))}
+                    highlights={[{ match: 'Germany', color: '#c62828' }]}
                     startFrame={sf}
-                  /> : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: COLORS.paperDark, fontFamily: 'monospace', fontSize: 18 }}>[3D GLOBE ARCHIVE]</div>}
+                  />
                 </ThreeDCardFrame>
               );
             case 'terrain3d':

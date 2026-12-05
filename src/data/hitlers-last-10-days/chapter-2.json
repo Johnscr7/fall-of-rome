@@ -1138,28 +1138,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1459,
       "x": 207,
       "y": 2668,
       "width": 920,
       "height": 560,
       "caption": "NINETEENTH APRIL LINE BREAKS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1459
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1469
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1168,7 +1173,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1471,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/fast-whoosh-118248.mp3"
@@ -1384,28 +1392,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1916,
       "x": 2550,
       "y": 4349,
       "width": 920,
       "height": 560,
       "caption": "SOVIET TANKS REACH EDGE",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1916
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1926
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1414,7 +1427,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1928,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -1640,28 +1656,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2506,
       "x": 3725,
       "y": 5109,
       "width": 920,
       "height": 560,
       "caption": "ERUPTS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2506
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2516
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1670,7 +1691,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2518,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/whoosh.mp3"
@@ -1899,28 +1923,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2836,
       "x": 1367,
       "y": 6758,
       "width": 920,
       "height": 560,
       "caption": "ASKS DOCTOR HOW MAN",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2836
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2846
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1929,7 +1958,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2848,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/transition-base-121422.mp3"

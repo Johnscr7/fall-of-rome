@@ -712,28 +712,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 263,
       "x": 3746,
       "y": 223,
       "width": 920,
       "height": 560,
       "caption": "LISTENING CAPITAL DIE",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 263
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 273
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -742,7 +747,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 275,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/transition-base-121422.mp3"
@@ -970,28 +978,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 739,
       "x": 1385,
       "y": 1864,
       "width": 920,
       "height": 560,
       "caption": "EVA BRAUN",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 739
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 749
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1000,7 +1013,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 751,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/fast-whoosh-118248.mp3"
@@ -1216,28 +1232,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1095,
       "x": 233,
       "y": 2675,
       "width": 920,
       "height": 560,
       "caption": "PINS IRON CROSSES CHESTS",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1095
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1105
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1246,7 +1267,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1107,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -1492,28 +1516,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 1616,
       "x": 2551,
       "y": 4337,
       "width": 920,
       "height": 560,
       "caption": "END",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 1616
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 1626
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1522,7 +1551,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 1628,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -1767,28 +1799,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2050,
       "x": 3763,
       "y": 5106,
       "width": 920,
       "height": 560,
       "caption": "LARGEST ARMY EVER ASSEMBLED",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2050
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2060
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -1797,7 +1834,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2062,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
@@ -2011,28 +2051,33 @@
       "sag": 75
     },
     {
-      "type": "globe3d",
+      "type": "flatmap",
       "startFrame": 2723,
       "x": 1407,
       "y": 6773,
       "width": 920,
       "height": 560,
       "caption": "SEVEN THOUSAND FIVE HUNDRED",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 420,
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
-          "lat": 52.52
+          "lat": 52.52,
+          "appearFrame": 2723
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
-          "lat": 51.16
+          "lat": 51.16,
+          "appearFrame": 2733
         }
       ],
-      "arcs": [
+      "routes": [
         {
           "from": [
             13.4,
@@ -2041,7 +2086,10 @@
           "to": [
             10.45,
             51.16
-          ]
+          ],
+          "color": "#c62828",
+          "startFrame": 2735,
+          "durationFrames": 35
         }
       ],
       "sfx": "audio/woosh-sound-effect.mp3"
