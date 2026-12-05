@@ -1,0 +1,3858 @@
+{
+  "id": "hitlers-last-10-days-ch5",
+  "title": "Hitlers Last 10 Days - Chapter 5",
+  "chapterIndex": 5,
+  "totalChapters": 5,
+  "fps": 30,
+  "durationSeconds": 103.92,
+  "hasVoiceover": true,
+  "voiceoverPath": "audio/hitlers-last-10-days/chapter-5/voiceover.mp3",
+  "musicPath": "audio/hitlers-last-10-days/chapter-5/music-ducked.mp3",
+  "musicVolume": 0.92,
+  "scribbleSfx": "audio/scribble.mp3",
+  "letterbox": true,
+  "keyframes": [
+    {
+      "frame": 0,
+      "x": 432,
+      "y": 401,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 16,
+      "x": 432,
+      "y": 401,
+      "zoom": 3
+    },
+    {
+      "frame": 129,
+      "x": 432,
+      "y": 401,
+      "zoom": 3
+    },
+    {
+      "frame": 242,
+      "x": 432,
+      "y": 401,
+      "zoom": 3
+    },
+    {
+      "frame": 257,
+      "x": 1651,
+      "y": 351,
+      "zoom": 0.84,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 316,
+      "x": 1651,
+      "y": 351,
+      "zoom": 0.84
+    },
+    {
+      "frame": 331,
+      "x": 2806,
+      "y": 411,
+      "zoom": 3,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 398,
+      "x": 2806,
+      "y": 411,
+      "zoom": 3
+    },
+    {
+      "frame": 413,
+      "x": 4245,
+      "y": 466,
+      "zoom": 0.94,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 449,
+      "x": 4245,
+      "y": 466,
+      "zoom": 0.94
+    },
+    {
+      "frame": 464,
+      "x": 3998,
+      "y": 1221,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 472,
+      "x": 3998,
+      "y": 1221,
+      "zoom": 3
+    },
+    {
+      "frame": 487,
+      "x": 2831,
+      "y": 1234,
+      "zoom": 3,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 502,
+      "x": 2831,
+      "y": 1234,
+      "zoom": 3
+    },
+    {
+      "frame": 517,
+      "x": 1667,
+      "y": 1206,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 567,
+      "x": 1667,
+      "y": 1206,
+      "zoom": 3
+    },
+    {
+      "frame": 616,
+      "x": 1667,
+      "y": 1206,
+      "zoom": 3
+    },
+    {
+      "frame": 631,
+      "x": 497,
+      "y": 1209,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 678,
+      "x": 497,
+      "y": 1209,
+      "zoom": 3
+    },
+    {
+      "frame": 693,
+      "x": 441,
+      "y": 2042,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 735,
+      "x": 441,
+      "y": 2042,
+      "zoom": 3
+    },
+    {
+      "frame": 777,
+      "x": 441,
+      "y": 2042,
+      "zoom": 3
+    },
+    {
+      "frame": 792,
+      "x": 1847,
+      "y": 2103,
+      "zoom": 0.94,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 848,
+      "x": 1847,
+      "y": 2103,
+      "zoom": 1
+    },
+    {
+      "frame": 904,
+      "x": 1847,
+      "y": 2103,
+      "zoom": 0.94
+    },
+    {
+      "frame": 919,
+      "x": 2793,
+      "y": 2029,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 960,
+      "x": 2793,
+      "y": 2029,
+      "zoom": 3
+    },
+    {
+      "frame": 1001,
+      "x": 2793,
+      "y": 2029,
+      "zoom": 3
+    },
+    {
+      "frame": 1016,
+      "x": 4019,
+      "y": 2068,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1040,
+      "x": 4019,
+      "y": 2068,
+      "zoom": 3
+    },
+    {
+      "frame": 1055,
+      "x": 3972,
+      "y": 2809,
+      "zoom": 0.76,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1114,
+      "x": 3972,
+      "y": 2809,
+      "zoom": 0.82
+    },
+    {
+      "frame": 1172,
+      "x": 3972,
+      "y": 2809,
+      "zoom": 0.76
+    },
+    {
+      "frame": 1187,
+      "x": 2838,
+      "y": 2865,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1213,
+      "x": 2838,
+      "y": 2865,
+      "zoom": 3
+    },
+    {
+      "frame": 1228,
+      "x": 1675,
+      "y": 2888,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1293,
+      "x": 1675,
+      "y": 2888,
+      "zoom": 3
+    },
+    {
+      "frame": 1308,
+      "x": 658,
+      "y": 2943,
+      "zoom": 0.94,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1363,
+      "x": 658,
+      "y": 2943,
+      "zoom": 1
+    },
+    {
+      "frame": 1417,
+      "x": 658,
+      "y": 2943,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1432,
+      "x": 465,
+      "y": 3677,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1476,
+      "x": 465,
+      "y": 3677,
+      "zoom": 3
+    },
+    {
+      "frame": 1491,
+      "x": 1614,
+      "y": 3669,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1547,
+      "x": 1614,
+      "y": 3669,
+      "zoom": 3
+    },
+    {
+      "frame": 1603,
+      "x": 1614,
+      "y": 3669,
+      "zoom": 3
+    },
+    {
+      "frame": 1618,
+      "x": 2818,
+      "y": 3693,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1669,
+      "x": 2818,
+      "y": 3693,
+      "zoom": 3
+    },
+    {
+      "frame": 1719,
+      "x": 2818,
+      "y": 3693,
+      "zoom": 3
+    },
+    {
+      "frame": 1734,
+      "x": 4010,
+      "y": 3675,
+      "zoom": 3,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1781,
+      "x": 4010,
+      "y": 3675,
+      "zoom": 3
+    },
+    {
+      "frame": 1828,
+      "x": 4010,
+      "y": 3675,
+      "zoom": 3
+    },
+    {
+      "frame": 1843,
+      "x": 4032,
+      "y": 4529,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1909,
+      "x": 4032,
+      "y": 4529,
+      "zoom": 3
+    },
+    {
+      "frame": 1924,
+      "x": 3052,
+      "y": 4581,
+      "zoom": 0.94,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 1946,
+      "x": 3052,
+      "y": 4581,
+      "zoom": 0.94
+    },
+    {
+      "frame": 1961,
+      "x": 1679,
+      "y": 4533,
+      "zoom": 3,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2018,
+      "x": 1679,
+      "y": 4533,
+      "zoom": 3
+    },
+    {
+      "frame": 2075,
+      "x": 1679,
+      "y": 4533,
+      "zoom": 3
+    },
+    {
+      "frame": 2090,
+      "x": 493,
+      "y": 4531,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2145,
+      "x": 493,
+      "y": 4531,
+      "zoom": 3
+    },
+    {
+      "frame": 2200,
+      "x": 493,
+      "y": 4531,
+      "zoom": 3
+    },
+    {
+      "frame": 2215,
+      "x": 431,
+      "y": 5323,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2289,
+      "x": 431,
+      "y": 5323,
+      "zoom": 3
+    },
+    {
+      "frame": 2363,
+      "x": 431,
+      "y": 5323,
+      "zoom": 3
+    },
+    {
+      "frame": 2378,
+      "x": 1634,
+      "y": 5305,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2460,
+      "x": 1634,
+      "y": 5305,
+      "zoom": 3
+    },
+    {
+      "frame": 2541,
+      "x": 1634,
+      "y": 5305,
+      "zoom": 3
+    },
+    {
+      "frame": 2556,
+      "x": 2808,
+      "y": 5268,
+      "zoom": 0.72,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2610,
+      "x": 2808,
+      "y": 5268,
+      "zoom": 0.78
+    },
+    {
+      "frame": 2663,
+      "x": 2808,
+      "y": 5268,
+      "zoom": 0.72
+    },
+    {
+      "frame": 2678,
+      "x": 4221,
+      "y": 5424,
+      "zoom": 0.94,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2718,
+      "x": 4221,
+      "y": 5424,
+      "zoom": 0.94
+    },
+    {
+      "frame": 2733,
+      "x": 3995,
+      "y": 6157,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2797,
+      "x": 3995,
+      "y": 6157,
+      "zoom": 3
+    },
+    {
+      "frame": 2812,
+      "x": 2813,
+      "y": 6131,
+      "zoom": 3,
+      "sfx": "audio/whoosh.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2870,
+      "x": 2813,
+      "y": 6131,
+      "zoom": 3
+    },
+    {
+      "frame": 2885,
+      "x": 1620,
+      "y": 6161,
+      "zoom": 3,
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2908,
+      "x": 1620,
+      "y": 6161,
+      "zoom": 3
+    },
+    {
+      "frame": 2923,
+      "x": 431,
+      "y": 6145,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2957,
+      "x": 431,
+      "y": 6145,
+      "zoom": 3
+    },
+    {
+      "frame": 2972,
+      "x": 491,
+      "y": 6951,
+      "zoom": 3,
+      "sfx": "audio/transition-base-121422.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 3070,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.44,
+      "sfx": "audio/Riser 1.wav",
+      "sfxVolume": 0.45
+    },
+    {
+      "frame": 3118,
+      "x": 2350,
+      "y": 1550,
+      "zoom": 0.48
+    }
+  ],
+  "items": [
+    {
+      "type": "polaroid",
+      "startFrame": 0,
+      "x": 182,
+      "y": 207,
+      "width": 500,
+      "height": 360,
+      "tilt": -5,
+      "image": "images/hitlers-last-10-days/ch5-b1-evening-soviet-soldi.jpg",
+      "placeholder": "EVENING SOVIET SOLDIERS FIGH",
+      "caption": "EVENING SOVIET SOLDIERS FIGH",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 22
+      },
+      "_cx": 432,
+      "_cy": 401
+    },
+    {
+      "type": "label",
+      "startFrame": 10,
+      "x": 182,
+      "y": 159,
+      "text": "EVENING SOVIET SOLDIERS FIGHTING",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 257,
+      "x": 1426,
+      "y": 201,
+      "width": 450,
+      "height": 300,
+      "tilt": 0.9,
+      "title": "ROOM INSIDE RUINED",
+      "bullets": [
+        {
+          "text": "- ROOM INSIDE THE RUINED PARLIAMENT",
+          "startFrame": 267
+        },
+        {
+          "text": "- BUILDING.",
+          "startFrame": 285
+        }
+      ],
+      "sfx": "audio/pop_7e9Is8L.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 267,
+      "x": 1426,
+      "y": 153,
+      "text": "ROOM INSIDE RUINED PARLIAMENT",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 252,
+      "x1": 432,
+      "y1": 337,
+      "x2": 1651,
+      "y2": 301,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 331,
+      "x": 2556,
+      "y": 217,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.8,
+      "image": "images/hitlers-last-10-days/ch5-b3-afternoon-bunker-ado.jpg",
+      "placeholder": "AFTERNOON BUNKER ADOLF HITLE",
+      "caption": "AFTERNOON BUNKER ADOLF HITLE",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 353
+      },
+      "_cx": 2806,
+      "_cy": 411
+    },
+    {
+      "type": "label",
+      "startFrame": 341,
+      "x": 2556,
+      "y": 169,
+      "text": "AFTERNOON BUNKER ADOLF HITLER",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 326,
+      "x1": 1651,
+      "y1": 301,
+      "x2": 2806,
+      "y2": 347,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 413,
+      "x": 3785,
+      "y": 186,
+      "width": 920,
+      "height": 560,
+      "caption": "EVA BRAUN KILL THEMSELVES",
+      "focusLon": 13.4,
+      "focusLat": 52.52,
+      "cities": [
+        {
+          "name": "BERLIN",
+          "lon": 13.4,
+          "lat": 52.52
+        },
+        {
+          "name": "GERMANY",
+          "lon": 10.45,
+          "lat": 51.16
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            13.4,
+            52.52
+          ],
+          "to": [
+            10.45,
+            51.16
+          ]
+        }
+      ],
+      "sfx": "audio/woosh-sound-effect.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 423,
+      "x": 3785,
+      "y": 138,
+      "text": "EVA BRAUN KILL THEMSELVES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 437,
+      "x": 4205,
+      "y": 496,
+      "label": "FATAL BLOW",
+      "tiltDeg": 7,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 408,
+      "x1": 2806,
+      "y1": 347,
+      "x2": 4245,
+      "y2": 416,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 464,
+      "x": 3748,
+      "y": 1027,
+      "width": 500,
+      "height": 360,
+      "tilt": 4,
+      "image": "images/hitlers-last-10-days/ch5-b5-gunshot.jpg",
+      "placeholder": "GUNSHOT",
+      "caption": "GUNSHOT",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 486
+      },
+      "_cx": 3998,
+      "_cy": 1221
+    },
+    {
+      "type": "label",
+      "startFrame": 474,
+      "x": 3748,
+      "y": 979,
+      "text": "GUNSHOT",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 459,
+      "x1": 4245,
+      "y1": 416,
+      "x2": 3998,
+      "y2": 1157,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 487,
+      "x": 2581,
+      "y": 1040,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.9,
+      "image": "images/hitlers-last-10-days/ch5-b6-cyanide.jpg",
+      "placeholder": "CYANIDE",
+      "caption": "CYANIDE",
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2831,
+      "_cy": 1234
+    },
+    {
+      "type": "label",
+      "startFrame": 497,
+      "x": 2581,
+      "y": 992,
+      "text": "CYANIDE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 482,
+      "x1": 3998,
+      "y1": 1157,
+      "x2": 2831,
+      "y2": 1170,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 517,
+      "x": 1417,
+      "y": 1012,
+      "width": 500,
+      "height": 360,
+      "tilt": -4.6,
+      "image": "images/hitlers-last-10-days/ch5-b7-bodies-carried-up.jpg",
+      "placeholder": "BODIES CARRIED UP CHANCELLER",
+      "caption": "BODIES CARRIED UP CHANCELLER",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 539
+      },
+      "_cx": 1667,
+      "_cy": 1206
+    },
+    {
+      "type": "label",
+      "startFrame": 527,
+      "x": 1417,
+      "y": 964,
+      "text": "BODIES CARRIED UP CHANCELLERY",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 512,
+      "x1": 2831,
+      "y1": 1170,
+      "x2": 1667,
+      "y2": 1142,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 631,
+      "x": 247,
+      "y": 1015,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.9,
+      "image": "images/hitlers-last-10-days/ch5-b8-doused-petrol-burned.jpg",
+      "placeholder": "DOUSED PETROL BURNED",
+      "caption": "DOUSED PETROL BURNED",
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 497,
+      "_cy": 1209
+    },
+    {
+      "type": "label",
+      "startFrame": 641,
+      "x": 247,
+      "y": 967,
+      "text": "DOUSED PETROL BURNED",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 626,
+      "x1": 1667,
+      "y1": 1142,
+      "x2": 497,
+      "y2": 1145,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 693,
+      "x": 191,
+      "y": 1848,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.2,
+      "image": "images/hitlers-last-10-days/ch5-b9-next-day-german.jpg",
+      "placeholder": "NEXT DAY GERMAN RADIO",
+      "caption": "NEXT DAY GERMAN RADIO",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 715
+      },
+      "_cx": 441,
+      "_cy": 2042
+    },
+    {
+      "type": "label",
+      "startFrame": 703,
+      "x": 191,
+      "y": 1800,
+      "text": "NEXT DAY GERMAN RADIO",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 717,
+      "x": 401,
+      "y": 2058,
+      "label": "FATAL BLOW",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 688,
+      "x1": 497,
+      "y1": 1145,
+      "x2": 441,
+      "y2": 1978,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 792,
+      "x": 1387,
+      "y": 1823,
+      "width": 920,
+      "height": 560,
+      "caption": "GENERAL HANS KREBS WALKS",
+      "focusLon": 13.4,
+      "focusLat": 52.52,
+      "cities": [
+        {
+          "name": "BERLIN",
+          "lon": 13.4,
+          "lat": 52.52
+        },
+        {
+          "name": "GERMANY",
+          "lon": 10.45,
+          "lat": 51.16
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            13.4,
+            52.52
+          ],
+          "to": [
+            10.45,
+            51.16
+          ]
+        }
+      ],
+      "sfx": "audio/whoosh.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 802,
+      "x": 1387,
+      "y": 1775,
+      "text": "GENERAL HANS KREBS WALKS",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 787,
+      "x1": 441,
+      "y1": 1978,
+      "x2": 1847,
+      "y2": 2053,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 919,
+      "x": 2543,
+      "y": 1835,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.1,
+      "image": "images/hitlers-last-10-days/ch5-b11-soviets-demand-uncon.jpg",
+      "placeholder": "SOVIETS DEMAND UNCONDITIONAL",
+      "caption": "SOVIETS DEMAND UNCONDITIONAL",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 941
+      },
+      "_cx": 2793,
+      "_cy": 2029
+    },
+    {
+      "type": "label",
+      "startFrame": 929,
+      "x": 2543,
+      "y": 1787,
+      "text": "SOVIETS DEMAND UNCONDITIONAL",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 943,
+      "x": 2753,
+      "y": 2045,
+      "label": "DEFEATED",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 914,
+      "x1": 1847,
+      "y1": 2053,
+      "x2": 2793,
+      "y2": 1965,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1016,
+      "x": 3769,
+      "y": 1874,
+      "width": 500,
+      "height": 360,
+      "tilt": -1.9,
+      "image": "images/hitlers-last-10-days/ch5-b12-goebbels-refuses.jpg",
+      "placeholder": "GOEBBELS REFUSES",
+      "caption": "GOEBBELS REFUSES",
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 4019,
+      "_cy": 2068
+    },
+    {
+      "type": "label",
+      "startFrame": 1026,
+      "x": 3769,
+      "y": 1826,
+      "text": "GOEBBELS REFUSES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1011,
+      "x1": 2793,
+      "y1": 1965,
+      "x2": 4019,
+      "y2": 2004,
+      "sag": 75
+    },
+    {
+      "type": "indexCard",
+      "startFrame": 1055,
+      "x": 3747,
+      "y": 2659,
+      "width": 450,
+      "height": 300,
+      "tilt": 2.5,
+      "title": "AFTERNOON GOEBBELS WIFE",
+      "bullets": [
+        {
+          "text": "- THAT AFTERNOON",
+          "startFrame": 1065
+        },
+        {
+          "text": "- GOEBBELS AND HIS WIFE KILL THEIR",
+          "startFrame": 1083
+        }
+      ],
+      "sfx": "audio/mouse-click-sound.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1065,
+      "x": 3747,
+      "y": 2611,
+      "text": "AFTERNOON GOEBBELS WIFE KILL",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 1079,
+      "x": 3932,
+      "y": 2839,
+      "label": "FATAL BLOW",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1050,
+      "x1": 4019,
+      "y1": 2004,
+      "x2": 3972,
+      "y2": 2759,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1187,
+      "x": 2588,
+      "y": 2671,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.5,
+      "image": "images/hitlers-last-10-days/ch5-b14-themselves.jpg",
+      "placeholder": "THEMSELVES",
+      "caption": "THEMSELVES",
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2838,
+      "_cy": 2865
+    },
+    {
+      "type": "label",
+      "startFrame": 1197,
+      "x": 2588,
+      "y": 2623,
+      "text": "THEMSELVES",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1182,
+      "x1": 3972,
+      "y1": 2759,
+      "x2": 2838,
+      "y2": 2801,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1228,
+      "x": 1425,
+      "y": 2694,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.1,
+      "image": "images/hitlers-last-10-days/ch5-b15-early-hours-second.jpg",
+      "placeholder": "EARLY HOURS SECOND",
+      "caption": "EARLY HOURS SECOND",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1250
+      },
+      "_cx": 1675,
+      "_cy": 2888
+    },
+    {
+      "type": "label",
+      "startFrame": 1238,
+      "x": 1425,
+      "y": 2646,
+      "text": "EARLY HOURS SECOND",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1223,
+      "x1": 2838,
+      "y1": 2801,
+      "x2": 1675,
+      "y2": 2824,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 1308,
+      "x": 198,
+      "y": 2663,
+      "width": 920,
+      "height": 560,
+      "caption": "LAST DEFENDERS TRY BREAK",
+      "focusLon": 13.4,
+      "focusLat": 52.52,
+      "cities": [
+        {
+          "name": "BERLIN",
+          "lon": 13.4,
+          "lat": 52.52
+        },
+        {
+          "name": "GERMANY",
+          "lon": 10.45,
+          "lat": 51.16
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            13.4,
+            52.52
+          ],
+          "to": [
+            10.45,
+            51.16
+          ]
+        }
+      ],
+      "sfx": "audio/transition-base-121422.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1318,
+      "x": 198,
+      "y": 2615,
+      "text": "LAST DEFENDERS TRY BREAK",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1303,
+      "x1": 1675,
+      "y1": 2824,
+      "x2": 658,
+      "y2": 2893,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1432,
+      "x": 215,
+      "y": 3483,
+      "width": 500,
+      "height": 360,
+      "tilt": 1.1,
+      "image": "images/hitlers-last-10-days/ch5-b17-killed-captured.jpg",
+      "placeholder": "KILLED CAPTURED",
+      "caption": "KILLED CAPTURED",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1454
+      },
+      "_cx": 465,
+      "_cy": 3677
+    },
+    {
+      "type": "label",
+      "startFrame": 1442,
+      "x": 215,
+      "y": 3435,
+      "text": "KILLED CAPTURED",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 1456,
+      "x": 425,
+      "y": 3693,
+      "label": "FATAL BLOW",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1427,
+      "x1": 658,
+      "y1": 2893,
+      "x2": 465,
+      "y2": 3613,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1491,
+      "x": 1364,
+      "y": 3475,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.7,
+      "image": "images/hitlers-last-10-days/ch5-b18-six-morning-general.jpg",
+      "placeholder": "SIX MORNING GENERAL WEIDLING",
+      "caption": "SIX MORNING GENERAL WEIDLING",
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 1614,
+      "_cy": 3669
+    },
+    {
+      "type": "label",
+      "startFrame": 1501,
+      "x": 1364,
+      "y": 3427,
+      "text": "SIX MORNING GENERAL WEIDLING",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1486,
+      "x1": 465,
+      "y1": 3613,
+      "x2": 1614,
+      "y2": 3605,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1618,
+      "x": 2568,
+      "y": 3499,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.9,
+      "image": "images/hitlers-last-10-days/ch5-b19-soviet-soldiers-rais.jpg",
+      "placeholder": "SOVIET SOLDIERS RAISE FLAG",
+      "caption": "SOVIET SOLDIERS RAISE FLAG",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1640
+      },
+      "_cx": 2818,
+      "_cy": 3693
+    },
+    {
+      "type": "label",
+      "startFrame": 1628,
+      "x": 2568,
+      "y": 3451,
+      "text": "SOVIET SOLDIERS RAISE FLAG",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1613,
+      "x1": 1614,
+      "y1": 3605,
+      "x2": 2818,
+      "y2": 3629,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1734,
+      "x": 3760,
+      "y": 3481,
+      "width": 500,
+      "height": 360,
+      "tilt": -0.2,
+      "image": "images/hitlers-last-10-days/ch5-b20-famous-photograph-fl.jpg",
+      "placeholder": "FAMOUS PHOTOGRAPH FLAG TAKEN",
+      "caption": "FAMOUS PHOTOGRAPH FLAG TAKEN",
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 4010,
+      "_cy": 3675
+    },
+    {
+      "type": "label",
+      "startFrame": 1744,
+      "x": 3760,
+      "y": 3433,
+      "text": "FAMOUS PHOTOGRAPH FLAG TAKEN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1729,
+      "x1": 2818,
+      "y1": 3629,
+      "x2": 4010,
+      "y2": 3611,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1843,
+      "x": 3782,
+      "y": 4335,
+      "width": 500,
+      "height": 360,
+      "tilt": -1.7,
+      "image": "images/hitlers-last-10-days/ch5-b21-re-enactment-victory.jpg",
+      "placeholder": "RE-ENACTMENT VICTORY REAL",
+      "caption": "RE-ENACTMENT VICTORY REAL",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1865
+      },
+      "_cx": 4032,
+      "_cy": 4529
+    },
+    {
+      "type": "label",
+      "startFrame": 1853,
+      "x": 3782,
+      "y": 4287,
+      "text": "RE-ENACTMENT VICTORY REAL",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 1867,
+      "x": 3992,
+      "y": 4545,
+      "label": "TURNING POINT",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1838,
+      "x1": 4010,
+      "y1": 3611,
+      "x2": 4032,
+      "y2": 4465,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 1924,
+      "x": 2592,
+      "y": 4301,
+      "width": 920,
+      "height": 560,
+      "caption": "BATTLE",
+      "focusLon": 13.4,
+      "focusLat": 52.52,
+      "cities": [
+        {
+          "name": "BERLIN",
+          "lon": 13.4,
+          "lat": 52.52
+        },
+        {
+          "name": "GERMANY",
+          "lon": 10.45,
+          "lat": 51.16
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            13.4,
+            52.52
+          ],
+          "to": [
+            10.45,
+            51.16
+          ]
+        }
+      ],
+      "sfx": "audio/fast-whoosh-118248.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 1934,
+      "x": 2592,
+      "y": 4253,
+      "text": "BATTLE",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1919,
+      "x1": 4032,
+      "y1": 4465,
+      "x2": 3052,
+      "y2": 4531,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 1961,
+      "x": 1429,
+      "y": 4339,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.2,
+      "image": "images/hitlers-last-10-days/ch5-b23-operation-cost-sovie.jpg",
+      "placeholder": "OPERATION COST SOVIETS EIGHT",
+      "caption": "OPERATION COST SOVIETS EIGHT",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 1983
+      },
+      "_cx": 1679,
+      "_cy": 4533
+    },
+    {
+      "type": "label",
+      "startFrame": 1971,
+      "x": 1429,
+      "y": 4291,
+      "text": "OPERATION COST SOVIETS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 1956,
+      "x1": 3052,
+      "y1": 4531,
+      "x2": 1679,
+      "y2": 4469,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2090,
+      "x": 243,
+      "y": 4337,
+      "width": 500,
+      "height": 360,
+      "tilt": 3.1,
+      "image": "images/hitlers-last-10-days/ch5-b24-sixteen-dead-two.jpg",
+      "placeholder": "SIXTEEN DEAD TWO HUNDRED",
+      "caption": "SIXTEEN DEAD TWO HUNDRED",
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 493,
+      "_cy": 4531
+    },
+    {
+      "type": "label",
+      "startFrame": 2100,
+      "x": 243,
+      "y": 4289,
+      "text": "SIXTEEN DEAD TWO HUNDRED",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2085,
+      "x1": 1679,
+      "y1": 4469,
+      "x2": 493,
+      "y2": 4467,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2215,
+      "x": 181,
+      "y": 5129,
+      "width": 500,
+      "height": 360,
+      "tilt": -1.8,
+      "image": "images/hitlers-last-10-days/ch5-b25-german-dead-counted.jpg",
+      "placeholder": "GERMAN DEAD COUNTED NINETY-T",
+      "caption": "GERMAN DEAD COUNTED NINETY-T",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2237
+      },
+      "_cx": 431,
+      "_cy": 5323
+    },
+    {
+      "type": "label",
+      "startFrame": 2225,
+      "x": 181,
+      "y": 5081,
+      "text": "GERMAN DEAD COUNTED NINETY-TWO",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2210,
+      "x1": 493,
+      "y1": 4467,
+      "x2": 431,
+      "y2": 5259,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2378,
+      "x": 1384,
+      "y": 5111,
+      "width": 500,
+      "height": 360,
+      "tilt": 4.9,
+      "image": "images/hitlers-last-10-days/ch5-b26-one-hundred-twenty-f.jpg",
+      "placeholder": "ONE HUNDRED TWENTY-FIVE THOU",
+      "caption": "ONE HUNDRED TWENTY-FIVE THOU",
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 1634,
+      "_cy": 5305
+    },
+    {
+      "type": "label",
+      "startFrame": 2388,
+      "x": 1384,
+      "y": 5063,
+      "text": "ONE HUNDRED TWENTY-FIVE THOUSAND",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 2402,
+      "x": 1594,
+      "y": 5321,
+      "label": "FATAL BLOW",
+      "tiltDeg": 7,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2373,
+      "x1": 431,
+      "y1": 5259,
+      "x2": 1634,
+      "y2": 5241,
+      "sag": 75
+    },
+    {
+      "type": "globe3d",
+      "startFrame": 2678,
+      "x": 3761,
+      "y": 5144,
+      "width": 920,
+      "height": 560,
+      "caption": "WAR EUROPE ENDS",
+      "focusLon": 13.4,
+      "focusLat": 52.52,
+      "cities": [
+        {
+          "name": "BERLIN",
+          "lon": 13.4,
+          "lat": 52.52
+        },
+        {
+          "name": "GERMANY",
+          "lon": 10.45,
+          "lat": 51.16
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            13.4,
+            52.52
+          ],
+          "to": [
+            10.45,
+            51.16
+          ]
+        }
+      ],
+      "sfx": "audio/woosh-sound-effect.mp3"
+    },
+    {
+      "type": "label",
+      "startFrame": 2688,
+      "x": 3761,
+      "y": 5096,
+      "text": "WAR EUROPE ENDS",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 2702,
+      "x": 4181,
+      "y": 5454,
+      "label": "WAR DECLARED",
+      "tiltDeg": 7,
+      "fontSize": 32,
+      "sfx": "audio/vine-boom.mp3"
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2733,
+      "x": 3745,
+      "y": 5963,
+      "width": 500,
+      "height": 360,
+      "tilt": -4.3,
+      "image": "images/hitlers-last-10-days/ch5-b29-ten-days-earlier.jpg",
+      "placeholder": "TEN DAYS EARLIER MAN",
+      "caption": "TEN DAYS EARLIER MAN",
+      "sfx": "audio/Cam shutter 1.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2755
+      },
+      "_cx": 3995,
+      "_cy": 6157
+    },
+    {
+      "type": "label",
+      "startFrame": 2743,
+      "x": 3745,
+      "y": 5915,
+      "text": "TEN DAYS EARLIER MAN",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2728,
+      "x1": 4221,
+      "y1": 5374,
+      "x2": 3995,
+      "y2": 6093,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2812,
+      "x": 2563,
+      "y": 5937,
+      "width": 500,
+      "height": 360,
+      "tilt": -3.6,
+      "image": "images/hitlers-last-10-days/ch5-b30-bunker-pin-medals.jpg",
+      "placeholder": "BUNKER PIN MEDALS CHILDREN",
+      "caption": "BUNKER PIN MEDALS CHILDREN",
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2813,
+      "_cy": 6131
+    },
+    {
+      "type": "label",
+      "startFrame": 2822,
+      "x": 2563,
+      "y": 5889,
+      "text": "BUNKER PIN MEDALS CHILDREN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2807,
+      "x1": 3995,
+      "y1": 6093,
+      "x2": 2813,
+      "y2": 6067,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2885,
+      "x": 1370,
+      "y": 5967,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.7,
+      "image": "images/hitlers-last-10-days/ch5-b31-went-back-down.jpg",
+      "placeholder": "WENT BACK DOWN",
+      "caption": "WENT BACK DOWN",
+      "sfx": "audio/camera shot flash 4.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2907
+      },
+      "_cx": 1620,
+      "_cy": 6161
+    },
+    {
+      "type": "label",
+      "startFrame": 2895,
+      "x": 1370,
+      "y": 5919,
+      "text": "WENT BACK DOWN",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2880,
+      "x1": 2813,
+      "y1": 6067,
+      "x2": 1620,
+      "y2": 6097,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2923,
+      "x": 181,
+      "y": 5951,
+      "width": 500,
+      "height": 360,
+      "tilt": -2.9,
+      "image": "images/hitlers-last-10-days/ch5-b32-never-came-up.jpg",
+      "placeholder": "NEVER CAME UP AGAIN",
+      "caption": "NEVER CAME UP AGAIN",
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 431,
+      "_cy": 6145
+    },
+    {
+      "type": "label",
+      "startFrame": 2933,
+      "x": 181,
+      "y": 5903,
+      "text": "NEVER CAME UP AGAIN",
+      "variant": "redPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-5997.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2918,
+      "x1": 1620,
+      "y1": 6097,
+      "x2": 431,
+      "y2": 6081,
+      "sag": 75
+    },
+    {
+      "type": "polaroid",
+      "startFrame": 2972,
+      "x": 241,
+      "y": 6757,
+      "width": 500,
+      "height": 360,
+      "tilt": 2.2,
+      "image": "images/hitlers-last-10-days/ch5-b33-empire-built-twelve.jpg",
+      "placeholder": "EMPIRE BUILT TWELVE YEARS",
+      "caption": "EMPIRE BUILT TWELVE YEARS",
+      "sfx": "audio/camera shot flash 2.wav",
+      "circle": {
+        "x": 130,
+        "y": 90,
+        "w": 190,
+        "h": 120,
+        "startFrame": 2994
+      },
+      "_cx": 491,
+      "_cy": 6951
+    },
+    {
+      "type": "label",
+      "startFrame": 2982,
+      "x": 241,
+      "y": 6709,
+      "text": "EMPIRE BUILT TWELVE YEARS",
+      "variant": "blackPill",
+      "fontSize": 19,
+      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
+    },
+    {
+      "type": "stamp",
+      "startFrame": 2996,
+      "x": 451,
+      "y": 6967,
+      "label": "COLLAPSED",
+      "tiltDeg": -8,
+      "fontSize": 32,
+      "sfx": "audio/stamp.mp3"
+    },
+    {
+      "type": "yarn",
+      "startFrame": 2967,
+      "x1": 431,
+      "y1": 6081,
+      "x2": 491,
+      "y2": 6887,
+      "sag": 75
+    }
+  ],
+  "captions": [
+    {
+      "text": " guns",
+      "startMs": 279,
+      "endMs": 623,
+      "timestampMs": 279,
+      "confidence": 1
+    },
+    {
+      "text": " open",
+      "startMs": 623,
+      "endMs": 968,
+      "timestampMs": 623,
+      "confidence": 1
+    },
+    {
+      "text": " on",
+      "startMs": 968,
+      "endMs": 1141,
+      "timestampMs": 968,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 1141,
+      "endMs": 1399,
+      "timestampMs": 1141,
+      "confidence": 1
+    },
+    {
+      "text": " Reichstag.",
+      "startMs": 1399,
+      "endMs": 2262,
+      "timestampMs": 1399,
+      "confidence": 1
+    },
+    {
+      "text": " By",
+      "startMs": 2262,
+      "endMs": 2434,
+      "timestampMs": 2262,
+      "confidence": 1
+    },
+    {
+      "text": " evening,",
+      "startMs": 2434,
+      "endMs": 3124,
+      "timestampMs": 2434,
+      "confidence": 1
+    },
+    {
+      "text": " Soviet",
+      "startMs": 3124,
+      "endMs": 3641,
+      "timestampMs": 3124,
+      "confidence": 1
+    },
+    {
+      "text": " soldiers",
+      "startMs": 3641,
+      "endMs": 4331,
+      "timestampMs": 3641,
+      "confidence": 1
+    },
+    {
+      "text": " are",
+      "startMs": 4331,
+      "endMs": 4590,
+      "timestampMs": 4331,
+      "confidence": 1
+    },
+    {
+      "text": " fighting",
+      "startMs": 4590,
+      "endMs": 5280,
+      "timestampMs": 4590,
+      "confidence": 1
+    },
+    {
+      "text": " room",
+      "startMs": 5280,
+      "endMs": 5625,
+      "timestampMs": 5280,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 5625,
+      "endMs": 5797,
+      "timestampMs": 5625,
+      "confidence": 1
+    },
+    {
+      "text": " room",
+      "startMs": 5797,
+      "endMs": 6142,
+      "timestampMs": 5797,
+      "confidence": 1
+    },
+    {
+      "text": " inside",
+      "startMs": 6142,
+      "endMs": 6659,
+      "timestampMs": 6142,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 6659,
+      "endMs": 6918,
+      "timestampMs": 6659,
+      "confidence": 1
+    },
+    {
+      "text": " ruined",
+      "startMs": 6918,
+      "endMs": 7435,
+      "timestampMs": 6918,
+      "confidence": 1
+    },
+    {
+      "text": " parliament",
+      "startMs": 7435,
+      "endMs": 8298,
+      "timestampMs": 7435,
+      "confidence": 1
+    },
+    {
+      "text": " building.",
+      "startMs": 8298,
+      "endMs": 9074,
+      "timestampMs": 8298,
+      "confidence": 1
+    },
+    {
+      "text": " That",
+      "startMs": 9074,
+      "endMs": 9419,
+      "timestampMs": 9074,
+      "confidence": 1
+    },
+    {
+      "text": " afternoon,",
+      "startMs": 9419,
+      "endMs": 10281,
+      "timestampMs": 9419,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 10281,
+      "endMs": 10453,
+      "timestampMs": 10281,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 10453,
+      "endMs": 10712,
+      "timestampMs": 10453,
+      "confidence": 1
+    },
+    {
+      "text": " bunker",
+      "startMs": 10712,
+      "endMs": 11229,
+      "timestampMs": 10712,
+      "confidence": 1
+    },
+    {
+      "text": " below,",
+      "startMs": 11229,
+      "endMs": 11747,
+      "timestampMs": 11229,
+      "confidence": 1
+    },
+    {
+      "text": " Adolf",
+      "startMs": 11747,
+      "endMs": 12178,
+      "timestampMs": 11747,
+      "confidence": 1
+    },
+    {
+      "text": " Hitler",
+      "startMs": 12178,
+      "endMs": 12695,
+      "timestampMs": 12178,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 12695,
+      "endMs": 12954,
+      "timestampMs": 12695,
+      "confidence": 1
+    },
+    {
+      "text": " Eva",
+      "startMs": 12954,
+      "endMs": 13213,
+      "timestampMs": 12954,
+      "confidence": 1
+    },
+    {
+      "text": " Braun",
+      "startMs": 13213,
+      "endMs": 13644,
+      "timestampMs": 13213,
+      "confidence": 1
+    },
+    {
+      "text": " kill",
+      "startMs": 13644,
+      "endMs": 13989,
+      "timestampMs": 13644,
+      "confidence": 1
+    },
+    {
+      "text": " themselves.",
+      "startMs": 13989,
+      "endMs": 14937,
+      "timestampMs": 13989,
+      "confidence": 1
+    },
+    {
+      "text": " He",
+      "startMs": 14937,
+      "endMs": 15110,
+      "timestampMs": 14937,
+      "confidence": 1
+    },
+    {
+      "text": " by",
+      "startMs": 15110,
+      "endMs": 15282,
+      "timestampMs": 15110,
+      "confidence": 1
+    },
+    {
+      "text": " gunshot.",
+      "startMs": 15282,
+      "endMs": 15972,
+      "timestampMs": 15282,
+      "confidence": 1
+    },
+    {
+      "text": " She",
+      "startMs": 15972,
+      "endMs": 16231,
+      "timestampMs": 15972,
+      "confidence": 1
+    },
+    {
+      "text": " by",
+      "startMs": 16231,
+      "endMs": 16403,
+      "timestampMs": 16231,
+      "confidence": 1
+    },
+    {
+      "text": " cyanide.",
+      "startMs": 16403,
+      "endMs": 17093,
+      "timestampMs": 16403,
+      "confidence": 1
+    },
+    {
+      "text": " Their",
+      "startMs": 17243,
+      "endMs": 17656,
+      "timestampMs": 17243,
+      "confidence": 1
+    },
+    {
+      "text": " bodies",
+      "startMs": 17656,
+      "endMs": 18152,
+      "timestampMs": 17656,
+      "confidence": 1
+    },
+    {
+      "text": " are",
+      "startMs": 18152,
+      "endMs": 18400,
+      "timestampMs": 18152,
+      "confidence": 1
+    },
+    {
+      "text": " carried",
+      "startMs": 18400,
+      "endMs": 18978,
+      "timestampMs": 18400,
+      "confidence": 1
+    },
+    {
+      "text": " up",
+      "startMs": 18978,
+      "endMs": 19144,
+      "timestampMs": 18978,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 19144,
+      "endMs": 19309,
+      "timestampMs": 19144,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 19309,
+      "endMs": 19557,
+      "timestampMs": 19309,
+      "confidence": 1
+    },
+    {
+      "text": " Chancellery",
+      "startMs": 19557,
+      "endMs": 20466,
+      "timestampMs": 19557,
+      "confidence": 1
+    },
+    {
+      "text": " garden,",
+      "startMs": 20466,
+      "endMs": 21044,
+      "timestampMs": 20466,
+      "confidence": 1
+    },
+    {
+      "text": " doused",
+      "startMs": 21044,
+      "endMs": 21540,
+      "timestampMs": 21044,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 21540,
+      "endMs": 21705,
+      "timestampMs": 21540,
+      "confidence": 1
+    },
+    {
+      "text": " petrol,",
+      "startMs": 21705,
+      "endMs": 22284,
+      "timestampMs": 21705,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 22284,
+      "endMs": 22532,
+      "timestampMs": 22284,
+      "confidence": 1
+    },
+    {
+      "text": " burned.",
+      "startMs": 22532,
+      "endMs": 23110,
+      "timestampMs": 22532,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 23110,
+      "endMs": 23358,
+      "timestampMs": 23110,
+      "confidence": 1
+    },
+    {
+      "text": " next",
+      "startMs": 23358,
+      "endMs": 23689,
+      "timestampMs": 23358,
+      "confidence": 1
+    },
+    {
+      "text": " day,",
+      "startMs": 23689,
+      "endMs": 24019,
+      "timestampMs": 23689,
+      "confidence": 1
+    },
+    {
+      "text": " German",
+      "startMs": 24019,
+      "endMs": 24515,
+      "timestampMs": 24019,
+      "confidence": 1
+    },
+    {
+      "text": " radio",
+      "startMs": 24515,
+      "endMs": 24928,
+      "timestampMs": 24515,
+      "confidence": 1
+    },
+    {
+      "text": " announces",
+      "startMs": 24928,
+      "endMs": 25672,
+      "timestampMs": 24928,
+      "confidence": 1
+    },
+    {
+      "text": " his",
+      "startMs": 25672,
+      "endMs": 25920,
+      "timestampMs": 25672,
+      "confidence": 1
+    },
+    {
+      "text": " death.",
+      "startMs": 25920,
+      "endMs": 26416,
+      "timestampMs": 25920,
+      "confidence": 1
+    },
+    {
+      "text": " General",
+      "startMs": 26416,
+      "endMs": 26994,
+      "timestampMs": 26416,
+      "confidence": 1
+    },
+    {
+      "text": " Hans",
+      "startMs": 26994,
+      "endMs": 27325,
+      "timestampMs": 26994,
+      "confidence": 1
+    },
+    {
+      "text": " Krebs",
+      "startMs": 27325,
+      "endMs": 27738,
+      "timestampMs": 27325,
+      "confidence": 1
+    },
+    {
+      "text": " walks",
+      "startMs": 27738,
+      "endMs": 28151,
+      "timestampMs": 27738,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 28151,
+      "endMs": 28317,
+      "timestampMs": 28151,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 28317,
+      "endMs": 28564,
+      "timestampMs": 28317,
+      "confidence": 1
+    },
+    {
+      "text": " Soviet",
+      "startMs": 28564,
+      "endMs": 29060,
+      "timestampMs": 28564,
+      "confidence": 1
+    },
+    {
+      "text": " lines",
+      "startMs": 29060,
+      "endMs": 29474,
+      "timestampMs": 29060,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 29474,
+      "endMs": 29639,
+      "timestampMs": 29474,
+      "confidence": 1
+    },
+    {
+      "text": " ask",
+      "startMs": 29639,
+      "endMs": 29887,
+      "timestampMs": 29639,
+      "confidence": 1
+    },
+    {
+      "text": " for",
+      "startMs": 29887,
+      "endMs": 30135,
+      "timestampMs": 29887,
+      "confidence": 1
+    },
+    {
+      "text": " terms.",
+      "startMs": 30135,
+      "endMs": 30630,
+      "timestampMs": 30135,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 30630,
+      "endMs": 30878,
+      "timestampMs": 30630,
+      "confidence": 1
+    },
+    {
+      "text": " Soviets",
+      "startMs": 30878,
+      "endMs": 31457,
+      "timestampMs": 30878,
+      "confidence": 1
+    },
+    {
+      "text": " demand",
+      "startMs": 31457,
+      "endMs": 31953,
+      "timestampMs": 31457,
+      "confidence": 1
+    },
+    {
+      "text": " unconditional",
+      "startMs": 31953,
+      "endMs": 33027,
+      "timestampMs": 31953,
+      "confidence": 1
+    },
+    {
+      "text": " surrender.",
+      "startMs": 33027,
+      "endMs": 33853,
+      "timestampMs": 33027,
+      "confidence": 1
+    },
+    {
+      "text": " Goebbels",
+      "startMs": 33853,
+      "endMs": 34514,
+      "timestampMs": 33853,
+      "confidence": 1
+    },
+    {
+      "text": " refuses.",
+      "startMs": 34514,
+      "endMs": 35176,
+      "timestampMs": 34514,
+      "confidence": 1
+    },
+    {
+      "text": " That",
+      "startMs": 35176,
+      "endMs": 35506,
+      "timestampMs": 35176,
+      "confidence": 1
+    },
+    {
+      "text": " afternoon,",
+      "startMs": 35506,
+      "endMs": 36333,
+      "timestampMs": 35506,
+      "confidence": 1
+    },
+    {
+      "text": " Goebbels",
+      "startMs": 36333,
+      "endMs": 36994,
+      "timestampMs": 36333,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 36994,
+      "endMs": 37242,
+      "timestampMs": 36994,
+      "confidence": 1
+    },
+    {
+      "text": " his",
+      "startMs": 37242,
+      "endMs": 37489,
+      "timestampMs": 37242,
+      "confidence": 1
+    },
+    {
+      "text": " wife",
+      "startMs": 37489,
+      "endMs": 37820,
+      "timestampMs": 37489,
+      "confidence": 1
+    },
+    {
+      "text": " kill",
+      "startMs": 37820,
+      "endMs": 38151,
+      "timestampMs": 37820,
+      "confidence": 1
+    },
+    {
+      "text": " their",
+      "startMs": 38151,
+      "endMs": 38564,
+      "timestampMs": 38151,
+      "confidence": 1
+    },
+    {
+      "text": " six",
+      "startMs": 38564,
+      "endMs": 38812,
+      "timestampMs": 38564,
+      "confidence": 1
+    },
+    {
+      "text": " children,",
+      "startMs": 38812,
+      "endMs": 39555,
+      "timestampMs": 38812,
+      "confidence": 1
+    },
+    {
+      "text": " then",
+      "startMs": 39555,
+      "endMs": 39886,
+      "timestampMs": 39555,
+      "confidence": 1
+    },
+    {
+      "text": " themselves.",
+      "startMs": 39886,
+      "endMs": 40795,
+      "timestampMs": 39886,
+      "confidence": 1
+    },
+    {
+      "text": " In",
+      "startMs": 40945,
+      "endMs": 41110,
+      "timestampMs": 40945,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 41110,
+      "endMs": 41358,
+      "timestampMs": 41110,
+      "confidence": 1
+    },
+    {
+      "text": " early",
+      "startMs": 41358,
+      "endMs": 41772,
+      "timestampMs": 41358,
+      "confidence": 1
+    },
+    {
+      "text": " hours",
+      "startMs": 41772,
+      "endMs": 42185,
+      "timestampMs": 41772,
+      "confidence": 1
+    },
+    {
+      "text": " of",
+      "startMs": 42185,
+      "endMs": 42351,
+      "timestampMs": 42185,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 42351,
+      "endMs": 42599,
+      "timestampMs": 42351,
+      "confidence": 1
+    },
+    {
+      "text": " second",
+      "startMs": 42599,
+      "endMs": 43095,
+      "timestampMs": 42599,
+      "confidence": 1
+    },
+    {
+      "text": " of",
+      "startMs": 43095,
+      "endMs": 43260,
+      "timestampMs": 43095,
+      "confidence": 1
+    },
+    {
+      "text": " May,",
+      "startMs": 43260,
+      "endMs": 43591,
+      "timestampMs": 43260,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 43591,
+      "endMs": 43839,
+      "timestampMs": 43591,
+      "confidence": 1
+    },
+    {
+      "text": " last",
+      "startMs": 43839,
+      "endMs": 44170,
+      "timestampMs": 43839,
+      "confidence": 1
+    },
+    {
+      "text": " defenders",
+      "startMs": 44170,
+      "endMs": 44914,
+      "timestampMs": 44170,
+      "confidence": 1
+    },
+    {
+      "text": " try",
+      "startMs": 44914,
+      "endMs": 45162,
+      "timestampMs": 44914,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 45162,
+      "endMs": 45328,
+      "timestampMs": 45162,
+      "confidence": 1
+    },
+    {
+      "text": " break",
+      "startMs": 45328,
+      "endMs": 45741,
+      "timestampMs": 45328,
+      "confidence": 1
+    },
+    {
+      "text": " out",
+      "startMs": 45741,
+      "endMs": 45989,
+      "timestampMs": 45741,
+      "confidence": 1
+    },
+    {
+      "text": " through",
+      "startMs": 45989,
+      "endMs": 46568,
+      "timestampMs": 45989,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 46568,
+      "endMs": 46816,
+      "timestampMs": 46568,
+      "confidence": 1
+    },
+    {
+      "text": " Tiergarten.",
+      "startMs": 46816,
+      "endMs": 47726,
+      "timestampMs": 46816,
+      "confidence": 1
+    },
+    {
+      "text": " Most",
+      "startMs": 47726,
+      "endMs": 48057,
+      "timestampMs": 47726,
+      "confidence": 1
+    },
+    {
+      "text": " are",
+      "startMs": 48057,
+      "endMs": 48305,
+      "timestampMs": 48057,
+      "confidence": 1
+    },
+    {
+      "text": " killed",
+      "startMs": 48305,
+      "endMs": 48801,
+      "timestampMs": 48305,
+      "confidence": 1
+    },
+    {
+      "text": " or",
+      "startMs": 48801,
+      "endMs": 48966,
+      "timestampMs": 48801,
+      "confidence": 1
+    },
+    {
+      "text": " captured.",
+      "startMs": 48966,
+      "endMs": 49710,
+      "timestampMs": 48966,
+      "confidence": 1
+    },
+    {
+      "text": " At",
+      "startMs": 49710,
+      "endMs": 49876,
+      "timestampMs": 49710,
+      "confidence": 1
+    },
+    {
+      "text": " six",
+      "startMs": 49876,
+      "endMs": 50124,
+      "timestampMs": 49876,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 50124,
+      "endMs": 50289,
+      "timestampMs": 50124,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 50289,
+      "endMs": 50537,
+      "timestampMs": 50289,
+      "confidence": 1
+    },
+    {
+      "text": " morning,",
+      "startMs": 50537,
+      "endMs": 51199,
+      "timestampMs": 50537,
+      "confidence": 1
+    },
+    {
+      "text": " General",
+      "startMs": 51199,
+      "endMs": 51778,
+      "timestampMs": 51199,
+      "confidence": 1
+    },
+    {
+      "text": " Weidling",
+      "startMs": 51778,
+      "endMs": 52439,
+      "timestampMs": 51778,
+      "confidence": 1
+    },
+    {
+      "text": " surrenders",
+      "startMs": 52439,
+      "endMs": 53266,
+      "timestampMs": 52439,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 53266,
+      "endMs": 53514,
+      "timestampMs": 53266,
+      "confidence": 1
+    },
+    {
+      "text": " city.",
+      "startMs": 53514,
+      "endMs": 53928,
+      "timestampMs": 53514,
+      "confidence": 1
+    },
+    {
+      "text": " Soviet",
+      "startMs": 53928,
+      "endMs": 54424,
+      "timestampMs": 53928,
+      "confidence": 1
+    },
+    {
+      "text": " soldiers",
+      "startMs": 54424,
+      "endMs": 55086,
+      "timestampMs": 54424,
+      "confidence": 1
+    },
+    {
+      "text": " raise",
+      "startMs": 55086,
+      "endMs": 55499,
+      "timestampMs": 55086,
+      "confidence": 1
+    },
+    {
+      "text": " their",
+      "startMs": 55499,
+      "endMs": 55912,
+      "timestampMs": 55499,
+      "confidence": 1
+    },
+    {
+      "text": " flag",
+      "startMs": 55912,
+      "endMs": 56243,
+      "timestampMs": 55912,
+      "confidence": 1
+    },
+    {
+      "text": " over",
+      "startMs": 56243,
+      "endMs": 56574,
+      "timestampMs": 56243,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 56574,
+      "endMs": 56822,
+      "timestampMs": 56574,
+      "confidence": 1
+    },
+    {
+      "text": " Reichstag.",
+      "startMs": 56822,
+      "endMs": 57649,
+      "timestampMs": 56822,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 57799,
+      "endMs": 58036,
+      "timestampMs": 57799,
+      "confidence": 1
+    },
+    {
+      "text": " famous",
+      "startMs": 58036,
+      "endMs": 58510,
+      "timestampMs": 58036,
+      "confidence": 1
+    },
+    {
+      "text": " photograph",
+      "startMs": 58510,
+      "endMs": 59300,
+      "timestampMs": 58510,
+      "confidence": 1
+    },
+    {
+      "text": " of",
+      "startMs": 59300,
+      "endMs": 59458,
+      "timestampMs": 59300,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 59458,
+      "endMs": 59695,
+      "timestampMs": 59458,
+      "confidence": 1
+    },
+    {
+      "text": " flag",
+      "startMs": 59695,
+      "endMs": 60011,
+      "timestampMs": 59695,
+      "confidence": 1
+    },
+    {
+      "text": " is",
+      "startMs": 60011,
+      "endMs": 60169,
+      "timestampMs": 60011,
+      "confidence": 1
+    },
+    {
+      "text": " taken",
+      "startMs": 60169,
+      "endMs": 60564,
+      "timestampMs": 60169,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 60564,
+      "endMs": 60801,
+      "timestampMs": 60564,
+      "confidence": 1
+    },
+    {
+      "text": " next",
+      "startMs": 60801,
+      "endMs": 61117,
+      "timestampMs": 60801,
+      "confidence": 1
+    },
+    {
+      "text": " day,",
+      "startMs": 61117,
+      "endMs": 61434,
+      "timestampMs": 61117,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 61434,
+      "endMs": 61513,
+      "timestampMs": 61434,
+      "confidence": 1
+    },
+    {
+      "text": " re-enactment,",
+      "startMs": 61513,
+      "endMs": 62540,
+      "timestampMs": 61513,
+      "confidence": 1
+    },
+    {
+      "text": " but",
+      "startMs": 62540,
+      "endMs": 62777,
+      "timestampMs": 62540,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 62777,
+      "endMs": 63014,
+      "timestampMs": 62777,
+      "confidence": 1
+    },
+    {
+      "text": " victory",
+      "startMs": 63014,
+      "endMs": 63567,
+      "timestampMs": 63014,
+      "confidence": 1
+    },
+    {
+      "text": " is",
+      "startMs": 63567,
+      "endMs": 63725,
+      "timestampMs": 63567,
+      "confidence": 1
+    },
+    {
+      "text": " real.",
+      "startMs": 63725,
+      "endMs": 64120,
+      "timestampMs": 63725,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 64120,
+      "endMs": 64357,
+      "timestampMs": 64120,
+      "confidence": 1
+    },
+    {
+      "text": " battle",
+      "startMs": 64357,
+      "endMs": 64831,
+      "timestampMs": 64357,
+      "confidence": 1
+    },
+    {
+      "text": " is",
+      "startMs": 64831,
+      "endMs": 64989,
+      "timestampMs": 64831,
+      "confidence": 1
+    },
+    {
+      "text": " over.",
+      "startMs": 64989,
+      "endMs": 65384,
+      "timestampMs": 64989,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 65384,
+      "endMs": 65621,
+      "timestampMs": 65384,
+      "confidence": 1
+    },
+    {
+      "text": " operation",
+      "startMs": 65621,
+      "endMs": 66332,
+      "timestampMs": 65621,
+      "confidence": 1
+    },
+    {
+      "text": " cost",
+      "startMs": 66332,
+      "endMs": 66648,
+      "timestampMs": 66332,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 66648,
+      "endMs": 66885,
+      "timestampMs": 66648,
+      "confidence": 1
+    },
+    {
+      "text": " Soviets",
+      "startMs": 66885,
+      "endMs": 67438,
+      "timestampMs": 66885,
+      "confidence": 1
+    },
+    {
+      "text": " eighty-one",
+      "startMs": 67438,
+      "endMs": 68228,
+      "timestampMs": 67438,
+      "confidence": 1
+    },
+    {
+      "text": " thousand",
+      "startMs": 68228,
+      "endMs": 68861,
+      "timestampMs": 68228,
+      "confidence": 1
+    },
+    {
+      "text": " one",
+      "startMs": 68861,
+      "endMs": 69098,
+      "timestampMs": 68861,
+      "confidence": 1
+    },
+    {
+      "text": " hundred",
+      "startMs": 69098,
+      "endMs": 69651,
+      "timestampMs": 69098,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 69651,
+      "endMs": 69888,
+      "timestampMs": 69651,
+      "confidence": 1
+    },
+    {
+      "text": " sixteen",
+      "startMs": 69888,
+      "endMs": 70441,
+      "timestampMs": 69888,
+      "confidence": 1
+    },
+    {
+      "text": " dead,",
+      "startMs": 70441,
+      "endMs": 70836,
+      "timestampMs": 70441,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 70836,
+      "endMs": 71073,
+      "timestampMs": 70836,
+      "confidence": 1
+    },
+    {
+      "text": " two",
+      "startMs": 71073,
+      "endMs": 71310,
+      "timestampMs": 71073,
+      "confidence": 1
+    },
+    {
+      "text": " hundred",
+      "startMs": 71310,
+      "endMs": 71863,
+      "timestampMs": 71310,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 71863,
+      "endMs": 72100,
+      "timestampMs": 71863,
+      "confidence": 1
+    },
+    {
+      "text": " eighty",
+      "startMs": 72100,
+      "endMs": 72574,
+      "timestampMs": 72100,
+      "confidence": 1
+    },
+    {
+      "text": " thousand",
+      "startMs": 72574,
+      "endMs": 73206,
+      "timestampMs": 72574,
+      "confidence": 1
+    },
+    {
+      "text": " wounded.",
+      "startMs": 73206,
+      "endMs": 73838,
+      "timestampMs": 73206,
+      "confidence": 1
+    },
+    {
+      "text": " German",
+      "startMs": 73838,
+      "endMs": 74312,
+      "timestampMs": 73838,
+      "confidence": 1
+    },
+    {
+      "text": " dead",
+      "startMs": 74312,
+      "endMs": 74628,
+      "timestampMs": 74312,
+      "confidence": 1
+    },
+    {
+      "text": " are",
+      "startMs": 74628,
+      "endMs": 74865,
+      "timestampMs": 74628,
+      "confidence": 1
+    },
+    {
+      "text": " counted",
+      "startMs": 74865,
+      "endMs": 75418,
+      "timestampMs": 74865,
+      "confidence": 1
+    },
+    {
+      "text": " between",
+      "startMs": 75418,
+      "endMs": 75972,
+      "timestampMs": 75418,
+      "confidence": 1
+    },
+    {
+      "text": " ninety-two",
+      "startMs": 75972,
+      "endMs": 76762,
+      "timestampMs": 75972,
+      "confidence": 1
+    },
+    {
+      "text": " thousand",
+      "startMs": 76762,
+      "endMs": 77394,
+      "timestampMs": 76762,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 77394,
+      "endMs": 77631,
+      "timestampMs": 77394,
+      "confidence": 1
+    },
+    {
+      "text": " one",
+      "startMs": 77631,
+      "endMs": 77868,
+      "timestampMs": 77631,
+      "confidence": 1
+    },
+    {
+      "text": " hundred",
+      "startMs": 77868,
+      "endMs": 78421,
+      "timestampMs": 77868,
+      "confidence": 1
+    },
+    {
+      "text": " thousand.",
+      "startMs": 78421,
+      "endMs": 79132,
+      "timestampMs": 78421,
+      "confidence": 1
+    },
+    {
+      "text": " Around",
+      "startMs": 79282,
+      "endMs": 79789,
+      "timestampMs": 79282,
+      "confidence": 1
+    },
+    {
+      "text": " one",
+      "startMs": 79789,
+      "endMs": 80042,
+      "timestampMs": 79789,
+      "confidence": 1
+    },
+    {
+      "text": " hundred",
+      "startMs": 80042,
+      "endMs": 80634,
+      "timestampMs": 80042,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 80634,
+      "endMs": 80887,
+      "timestampMs": 80634,
+      "confidence": 1
+    },
+    {
+      "text": " twenty-five",
+      "startMs": 80887,
+      "endMs": 81817,
+      "timestampMs": 80887,
+      "confidence": 1
+    },
+    {
+      "text": " thousand",
+      "startMs": 81817,
+      "endMs": 82493,
+      "timestampMs": 81817,
+      "confidence": 1
+    },
+    {
+      "text": " civilians",
+      "startMs": 82493,
+      "endMs": 83253,
+      "timestampMs": 82493,
+      "confidence": 1
+    },
+    {
+      "text": " are",
+      "startMs": 83253,
+      "endMs": 83506,
+      "timestampMs": 83253,
+      "confidence": 1
+    },
+    {
+      "text": " estimated",
+      "startMs": 83506,
+      "endMs": 84267,
+      "timestampMs": 83506,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 84267,
+      "endMs": 84436,
+      "timestampMs": 84267,
+      "confidence": 1
+    },
+    {
+      "text": " have",
+      "startMs": 84436,
+      "endMs": 84774,
+      "timestampMs": 84436,
+      "confidence": 1
+    },
+    {
+      "text": " died.",
+      "startMs": 84774,
+      "endMs": 85196,
+      "timestampMs": 84774,
+      "confidence": 1
+    },
+    {
+      "text": " Seven",
+      "startMs": 85196,
+      "endMs": 85619,
+      "timestampMs": 85196,
+      "confidence": 1
+    },
+    {
+      "text": " days",
+      "startMs": 85619,
+      "endMs": 85957,
+      "timestampMs": 85619,
+      "confidence": 1
+    },
+    {
+      "text": " later,",
+      "startMs": 85957,
+      "endMs": 86463,
+      "timestampMs": 85957,
+      "confidence": 1
+    },
+    {
+      "text": " Germany",
+      "startMs": 86463,
+      "endMs": 87055,
+      "timestampMs": 86463,
+      "confidence": 1
+    },
+    {
+      "text": " surrenders",
+      "startMs": 87055,
+      "endMs": 87900,
+      "timestampMs": 87055,
+      "confidence": 1
+    },
+    {
+      "text": " unconditionally,",
+      "startMs": 87900,
+      "endMs": 89252,
+      "timestampMs": 87900,
+      "confidence": 1
+    },
+    {
+      "text": " and",
+      "startMs": 89252,
+      "endMs": 89505,
+      "timestampMs": 89252,
+      "confidence": 1
+    },
+    {
+      "text": " the",
+      "startMs": 89505,
+      "endMs": 89758,
+      "timestampMs": 89505,
+      "confidence": 1
+    },
+    {
+      "text": " war",
+      "startMs": 89758,
+      "endMs": 90012,
+      "timestampMs": 89758,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 90012,
+      "endMs": 90181,
+      "timestampMs": 90012,
+      "confidence": 1
+    },
+    {
+      "text": " Europe",
+      "startMs": 90181,
+      "endMs": 90688,
+      "timestampMs": 90181,
+      "confidence": 1
+    },
+    {
+      "text": " ends.",
+      "startMs": 90688,
+      "endMs": 91110,
+      "timestampMs": 90688,
+      "confidence": 1
+    },
+    {
+      "text": " Ten",
+      "startMs": 91110,
+      "endMs": 91364,
+      "timestampMs": 91110,
+      "confidence": 1
+    },
+    {
+      "text": " days",
+      "startMs": 91364,
+      "endMs": 91702,
+      "timestampMs": 91364,
+      "confidence": 1
+    },
+    {
+      "text": " earlier,",
+      "startMs": 91702,
+      "endMs": 92378,
+      "timestampMs": 91702,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 92378,
+      "endMs": 92462,
+      "timestampMs": 92378,
+      "confidence": 1
+    },
+    {
+      "text": " man",
+      "startMs": 92462,
+      "endMs": 92715,
+      "timestampMs": 92462,
+      "confidence": 1
+    },
+    {
+      "text": " climbed",
+      "startMs": 92715,
+      "endMs": 93307,
+      "timestampMs": 92715,
+      "confidence": 1
+    },
+    {
+      "text": " out",
+      "startMs": 93307,
+      "endMs": 93560,
+      "timestampMs": 93307,
+      "confidence": 1
+    },
+    {
+      "text": " of",
+      "startMs": 93560,
+      "endMs": 93729,
+      "timestampMs": 93560,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 93729,
+      "endMs": 93814,
+      "timestampMs": 93729,
+      "confidence": 1
+    },
+    {
+      "text": " bunker",
+      "startMs": 93814,
+      "endMs": 94321,
+      "timestampMs": 93814,
+      "confidence": 1
+    },
+    {
+      "text": " to",
+      "startMs": 94321,
+      "endMs": 94490,
+      "timestampMs": 94321,
+      "confidence": 1
+    },
+    {
+      "text": " pin",
+      "startMs": 94490,
+      "endMs": 94743,
+      "timestampMs": 94490,
+      "confidence": 1
+    },
+    {
+      "text": " medals",
+      "startMs": 94743,
+      "endMs": 95250,
+      "timestampMs": 94743,
+      "confidence": 1
+    },
+    {
+      "text": " on",
+      "startMs": 95250,
+      "endMs": 95419,
+      "timestampMs": 95250,
+      "confidence": 1
+    },
+    {
+      "text": " children.",
+      "startMs": 95419,
+      "endMs": 96179,
+      "timestampMs": 95419,
+      "confidence": 1
+    },
+    {
+      "text": " He",
+      "startMs": 96179,
+      "endMs": 96348,
+      "timestampMs": 96179,
+      "confidence": 1
+    },
+    {
+      "text": " went",
+      "startMs": 96348,
+      "endMs": 96686,
+      "timestampMs": 96348,
+      "confidence": 1
+    },
+    {
+      "text": " back",
+      "startMs": 96686,
+      "endMs": 97024,
+      "timestampMs": 96686,
+      "confidence": 1
+    },
+    {
+      "text": " down.",
+      "startMs": 97024,
+      "endMs": 97447,
+      "timestampMs": 97024,
+      "confidence": 1
+    },
+    {
+      "text": " He",
+      "startMs": 97447,
+      "endMs": 97616,
+      "timestampMs": 97447,
+      "confidence": 1
+    },
+    {
+      "text": " never",
+      "startMs": 97616,
+      "endMs": 98038,
+      "timestampMs": 97616,
+      "confidence": 1
+    },
+    {
+      "text": " came",
+      "startMs": 98038,
+      "endMs": 98376,
+      "timestampMs": 98038,
+      "confidence": 1
+    },
+    {
+      "text": " up",
+      "startMs": 98376,
+      "endMs": 98545,
+      "timestampMs": 98376,
+      "confidence": 1
+    },
+    {
+      "text": " again.",
+      "startMs": 98545,
+      "endMs": 99052,
+      "timestampMs": 98545,
+      "confidence": 1
+    },
+    {
+      "text": " The",
+      "startMs": 99052,
+      "endMs": 99306,
+      "timestampMs": 99052,
+      "confidence": 1
+    },
+    {
+      "text": " empire",
+      "startMs": 99306,
+      "endMs": 99812,
+      "timestampMs": 99306,
+      "confidence": 1
+    },
+    {
+      "text": " he",
+      "startMs": 99812,
+      "endMs": 99981,
+      "timestampMs": 99812,
+      "confidence": 1
+    },
+    {
+      "text": " built",
+      "startMs": 99981,
+      "endMs": 100404,
+      "timestampMs": 99981,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 100404,
+      "endMs": 100573,
+      "timestampMs": 100404,
+      "confidence": 1
+    },
+    {
+      "text": " twelve",
+      "startMs": 100573,
+      "endMs": 101080,
+      "timestampMs": 100573,
+      "confidence": 1
+    },
+    {
+      "text": " years",
+      "startMs": 101080,
+      "endMs": 101502,
+      "timestampMs": 101080,
+      "confidence": 1
+    },
+    {
+      "text": " fell",
+      "startMs": 101502,
+      "endMs": 101840,
+      "timestampMs": 101502,
+      "confidence": 1
+    },
+    {
+      "text": " in",
+      "startMs": 101840,
+      "endMs": 102009,
+      "timestampMs": 101840,
+      "confidence": 1
+    },
+    {
+      "text": " ten",
+      "startMs": 102009,
+      "endMs": 102263,
+      "timestampMs": 102009,
+      "confidence": 1
+    },
+    {
+      "text": " days.",
+      "startMs": 102263,
+      "endMs": 102685,
+      "timestampMs": 102263,
+      "confidence": 1
+    }
+  ],
+  "scenes": [
+    {
+      "type": "fullBleed",
+      "startFrame": 67,
+      "endFrame": 142,
+      "image": "images/hitlers-last-10-days/ch5-b1-evening-soviet-soldi.jpg",
+      "quote": "By evening, Soviet soldiers are fighting room to room inside the ruined parliament building.",
+      "label": "THE REICHSTAG, 30 APRIL 1945"
+    },
+    {
+      "type": "parallaxPainting",
+      "startFrame": 272,
+      "endFrame": 347,
+      "image": "images/hitlers-last-10-days/ch5-b3-afternoon-bunker-ado.jpg",
+      "badgeText": "THAT AFTERNOON, IN THE BUNKER BELOW",
+      "subBadgeText": "Adolf Hitler and Eva Braun kill themselves.",
+      "framed": false,
+      "cameraMove": "pushIn",
+      "particles": "embers"
+    },
+    {
+      "type": "mapHud",
+      "startFrame": 517,
+      "endFrame": 607,
+      "title": "DOUSED IN PETROL, AND BURNED",
+      "statTitle": "CHANCELLERY GARDEN",
+      "statBig": "30 APRIL 1945",
+      "image": "images/hitlers-last-10-days/ch5-b7-bodies-carried-up.jpg",
+      "center": [
+        13.38,
+        52.52
+      ]
+    },
+    {
+      "type": "newspaper",
+      "startFrame": 693,
+      "endFrame": 768,
+      "masthead": "HISTORICAL CHRONICLE",
+      "dateLine": "1 MAY 1945",
+      "headline": "GERMAN RADIO ANNOUNCES HIS DEATH",
+      "subhead": "The next day, the announcement comes."
+    },
+    {
+      "type": "splitScreen",
+      "startFrame": 792,
+      "endFrame": 867,
+      "leftTitle": "KREBS",
+      "leftSub": "WALKS TO THE SOVIET LINES TO ASK FOR TERMS",
+      "rightTitle": "THE SOVIETS",
+      "rightSub": "DEMAND UNCONDITIONAL SURRENDER"
+    },
+    {
+      "type": "parallaxPainting",
+      "startFrame": 1055,
+      "endFrame": 1130,
+      "image": "images/hitlers-last-10-days/ch5-b14-themselves.jpg",
+      "badgeText": "SIX CHILDREN, THEN THEMSELVES",
+      "subBadgeText": "Goebbels and his wife kill their six children, then themselves.",
+      "framed": false,
+      "cameraMove": "pushIn",
+      "particles": "embers"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 1228,
+      "endFrame": 1303,
+      "layout": "march",
+      "headline": "THE LAST DEFENDERS TRY TO BREAK OUT",
+      "mood": "storm",
+      "prop": "flag",
+      "bgImage": "images/hitlers-last-10-days/ch5-b15-early-hours-second.jpg"
+    },
+    {
+      "type": "fullBleed",
+      "startFrame": 1491,
+      "endFrame": 1566,
+      "image": "images/hitlers-last-10-days/ch5-b18-six-morning-general.jpg",
+      "quote": "At six in the morning, General Weidling surrenders the city.",
+      "label": "2 MAY 1945, 06:00"
+    },
+    {
+      "type": "legacyEmbers",
+      "startFrame": 1617,
+      "endFrame": 1707,
+      "title": "THE FLAG OVER THE REICHSTAG",
+      "image": "images/hitlers-last-10-days/ch5-b19-soviet-soldiers-rais.jpg",
+      "bullets": [
+        "THE FAMOUS PHOTOGRAPH",
+        "TAKEN THE NEXT DAY",
+        "A RE-ENACTMENT"
+      ],
+      "bannerText": "THE VICTORY IS REAL"
+    },
+    {
+      "type": "voxPaper",
+      "startFrame": 1961,
+      "endFrame": 2051,
+      "kicker": "THE COST OF THE OPERATION",
+      "headline": "Eighty-one thousand one hundred and sixteen Soviet dead, and two hundred and eighty thousand wounded.",
+      "highlightWord": "81,116 SOVIET DEAD | ARCHIVE RECORD",
+      "bars": [
+        {
+          "label": "SOVIET DEAD",
+          "value": 81116,
+          "max": 100000
+        },
+        {
+          "label": "SOVIET WOUNDED",
+          "value": 280251,
+          "max": 300000
+        }
+      ],
+      "variant": "tornPaper",
+      "image": "images/hitlers-last-10-days/ch5-b23-operation-cost-sovie.jpg",
+      "steps": [
+        "DEAD",
+        "WOUNDED",
+        "MISSING"
+      ],
+      "cities": [],
+      "routes": []
+    },
+    {
+      "type": "voxPaper",
+      "startFrame": 2215,
+      "endFrame": 2305,
+      "kicker": "THE COST OF THE OPERATION",
+      "headline": "German dead are counted between ninety-two thousand and one hundred thousand. Around one hundred and twenty-five thousand civilians died.",
+      "highlightWord": "125,000 CIVILIANS | ESTIMATE",
+      "bars": [
+        {
+          "label": "GERMAN DEAD",
+          "value": 100000,
+          "max": 125000
+        },
+        {
+          "label": "CIVILIANS",
+          "value": 125000,
+          "max": 125000
+        }
+      ],
+      "variant": "tornPaper",
+      "image": "images/hitlers-last-10-days/ch5-b25-german-dead-counted.jpg",
+      "steps": [
+        "GERMAN DEAD",
+        "CIVILIANS"
+      ],
+      "cities": [],
+      "routes": []
+    },
+    {
+      "type": "parallaxPainting",
+      "startFrame": 2555,
+      "endFrame": 2645,
+      "image": "images/hitlers-last-10-days/ch5-medieval-map-surrender.jpg",
+      "badgeText": "SEVEN DAYS LATER",
+      "subBadgeText": "Germany surrenders, 7 May 1945.",
+      "framed": false,
+      "cameraMove": "pushIn"
+    },
+    {
+      "type": "empireCollage",
+      "startFrame": 2733,
+      "endFrame": 2823,
+      "title": "TEN DAYS EARLIER",
+      "center": [
+        13.4,
+        52.52
+      ],
+      "highlights": [
+        {
+          "match": "Germany",
+          "color": "#c62828"
+        }
+      ],
+      "images": [
+        "images/hitlers-last-10-days/ch5-b29-ten-days-earlier.jpg",
+        "images/hitlers-last-10-days/ch5-b30-bunker-pin-medals.jpg",
+        "images/hitlers-last-10-days/ch5-b33-empire-built-twelve.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "chapter": "chapter-1.json",
+      "sceneIndex": 4,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-1-sc4.mp4",
+      "kicker": "REICH CHANCELLERY GARDEN, 20 APRIL 1945",
+      "headline": "He pins Iron Crosses on the chests of boy soldiers."
+    },
+    {
+      "chapter": "chapter-2.json",
+      "sceneIndex": 3,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-2-sc3.mp4",
+      "kicker": "SEELOW HEIGHTS, 16–19 APRIL 1945",
+      "headline": "For four days, the Heights burn."
+    },
+    {
+      "chapter": "chapter-2.json",
+      "sceneIndex": 10,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-2-sc10.mp4",
+      "kicker": "THE FÜHRERBUNKER, 22 APRIL 1945",
+      "headline": "At the afternoon conference, Hitler learns the truth."
+    },
+    {
+      "chapter": "chapter-3.json",
+      "sceneIndex": 7,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-3-sc7.mp4",
+      "kicker": "THE TWELFTH ARMY MARCHES FROM THE SOUTHWEST",
+      "headline": "Inside Berlin, the last hope is General Walther Wenck."
+    },
+    {
+      "chapter": "chapter-4.json",
+      "sceneIndex": 3,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-4-sc3.mp4",
+      "kicker": "THE GOVERNMENT DISTRICT, AROUND THE CLOCK",
+      "headline": "Soviet guns are shelling the government district around the clock."
+    },
+    {
+      "chapter": "chapter-4.json",
+      "sceneIndex": 11,
+      "targetVideo": "videos/hitlers-last-10-days/chapter-4-sc11.mp4",
+      "kicker": "THE BUNKER, 30 APRIL 1945",
+      "headline": "Weidling tells Hitler his men will run out of ammunition by nightfall."
+    }
+  ]
+}

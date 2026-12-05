@@ -1,0 +1,13 @@
+{
+  "slug": "hitlers-last-10-days",
+  "title": "Hitlers Last 10 Days",
+  "chapters": [
+    "src/data/hitlers-last-10-days/chapter-1.json",
+    "src/data/hitlers-last-10-days/chapter-2.json",
+    "src/data/hitlers-last-10-days/chapter-3.json",
+    "src/data/hitlers-last-10-days/chapter-4.json",
+    "src/data/hitlers-last-10-days/chapter-5.json"
+  ],
+  "totalDurationSec": 520.02,
+  "createdAt": "2026-12-04T17:26:34.481Z"
+}
