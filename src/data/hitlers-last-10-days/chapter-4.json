@@ -15,56 +15,56 @@
     {
       "frame": 0,
       "x": 443,
-      "y": 365,
-      "zoom": 0.88,
+      "y": 379,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 16,
       "x": 443,
-      "y": 365,
-      "zoom": 0.76
+      "y": 379,
+      "zoom": 3
     },
     {
       "frame": 46,
       "x": 443,
-      "y": 365,
-      "zoom": 0.76
+      "y": 379,
+      "zoom": 3
     },
     {
       "frame": 61,
       "x": 1629,
-      "y": 388,
-      "zoom": 0.84,
+      "y": 402,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 156,
       "x": 1629,
-      "y": 388,
-      "zoom": 0.9
+      "y": 402,
+      "zoom": 3
     },
     {
       "frame": 250,
       "x": 1629,
-      "y": 388,
-      "zoom": 0.84
+      "y": 402,
+      "zoom": 3
     },
     {
       "frame": 265,
       "x": 2858,
-      "y": 391,
-      "zoom": 0.72,
+      "y": 405,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 283,
       "x": 2858,
-      "y": 391,
-      "zoom": 0.72
+      "y": 405,
+      "zoom": 3
     },
     {
       "frame": 298,
@@ -89,90 +89,90 @@
     {
       "frame": 414,
       "x": 4003,
-      "y": 1186,
-      "zoom": 0.76,
+      "y": 1200,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 442,
       "x": 4003,
-      "y": 1186,
-      "zoom": 0.76
+      "y": 1200,
+      "zoom": 3
     },
     {
       "frame": 457,
       "x": 2840,
-      "y": 1193,
-      "zoom": 0.84,
+      "y": 1207,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 500,
       "x": 2840,
-      "y": 1193,
-      "zoom": 0.9
+      "y": 1207,
+      "zoom": 3
     },
     {
       "frame": 543,
       "x": 2840,
-      "y": 1193,
-      "zoom": 0.84
+      "y": 1207,
+      "zoom": 3
     },
     {
       "frame": 558,
       "x": 1680,
-      "y": 1186,
-      "zoom": 0.72,
+      "y": 1200,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 607,
       "x": 1680,
-      "y": 1186,
-      "zoom": 0.72
+      "y": 1200,
+      "zoom": 3
     },
     {
       "frame": 622,
       "x": 437,
-      "y": 1193,
-      "zoom": 0.88,
+      "y": 1207,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 688,
       "x": 437,
-      "y": 1193,
-      "zoom": 0.94
+      "y": 1207,
+      "zoom": 3
     },
     {
       "frame": 754,
       "x": 437,
-      "y": 1193,
-      "zoom": 0.88
+      "y": 1207,
+      "zoom": 3
     },
     {
       "frame": 769,
       "x": 460,
-      "y": 2017,
-      "zoom": 0.76,
+      "y": 2031,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 813,
       "x": 460,
-      "y": 2017,
-      "zoom": 0.82
+      "y": 2031,
+      "zoom": 3
     },
     {
       "frame": 857,
       "x": 460,
-      "y": 2017,
-      "zoom": 0.76
+      "y": 2031,
+      "zoom": 3
     },
     {
       "frame": 872,
@@ -197,84 +197,84 @@
     {
       "frame": 1003,
       "x": 2847,
-      "y": 2048,
-      "zoom": 0.72,
+      "y": 2062,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1058,
       "x": 2847,
-      "y": 2048,
-      "zoom": 0.72
+      "y": 2062,
+      "zoom": 3
     },
     {
       "frame": 1073,
       "x": 4030,
-      "y": 2014,
-      "zoom": 0.88,
+      "y": 2028,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1100,
       "x": 4030,
-      "y": 2014,
-      "zoom": 0.88
+      "y": 2028,
+      "zoom": 3
     },
     {
       "frame": 1115,
       "x": 4005,
-      "y": 2879,
-      "zoom": 0.76,
+      "y": 2893,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1167,
       "x": 4005,
-      "y": 2879,
-      "zoom": 0.82
+      "y": 2893,
+      "zoom": 3
     },
     {
       "frame": 1218,
       "x": 4005,
-      "y": 2879,
-      "zoom": 0.76
+      "y": 2893,
+      "zoom": 3
     },
     {
       "frame": 1233,
       "x": 2843,
-      "y": 2853,
-      "zoom": 0.84,
+      "y": 2867,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1282,
       "x": 2843,
-      "y": 2853,
-      "zoom": 0.9
+      "y": 2867,
+      "zoom": 3
     },
     {
       "frame": 1331,
       "x": 2843,
-      "y": 2853,
-      "zoom": 0.84
+      "y": 2867,
+      "zoom": 3
     },
     {
       "frame": 1346,
       "x": 1628,
-      "y": 2834,
-      "zoom": 0.72,
+      "y": 2848,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1398,
       "x": 1628,
-      "y": 2834,
-      "zoom": 0.72
+      "y": 2848,
+      "zoom": 3
     },
     {
       "frame": 1413,
@@ -293,84 +293,84 @@
     {
       "frame": 1458,
       "x": 461,
-      "y": 3680,
-      "zoom": 0.76,
+      "y": 3694,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1521,
       "x": 461,
-      "y": 3680,
-      "zoom": 0.76
+      "y": 3694,
+      "zoom": 3
     },
     {
       "frame": 1536,
       "x": 1676,
-      "y": 3654,
-      "zoom": 0.84,
+      "y": 3668,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1590,
       "x": 1676,
-      "y": 3654,
-      "zoom": 0.84
+      "y": 3668,
+      "zoom": 3
     },
     {
       "frame": 1605,
       "x": 2847,
-      "y": 3653,
-      "zoom": 0.72,
+      "y": 3667,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1648,
       "x": 2847,
-      "y": 3653,
-      "zoom": 0.78
+      "y": 3667,
+      "zoom": 3
     },
     {
       "frame": 1690,
       "x": 2847,
-      "y": 3653,
-      "zoom": 0.72
+      "y": 3667,
+      "zoom": 3
     },
     {
       "frame": 1705,
       "x": 3985,
-      "y": 3663,
-      "zoom": 0.88,
+      "y": 3677,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1767,
       "x": 3985,
-      "y": 3663,
-      "zoom": 0.88
+      "y": 3677,
+      "zoom": 3
     },
     {
       "frame": 1782,
       "x": 3991,
-      "y": 4483,
-      "zoom": 0.76,
+      "y": 4497,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1821,
       "x": 3991,
-      "y": 4483,
-      "zoom": 0.82
+      "y": 4497,
+      "zoom": 3
     },
     {
       "frame": 1859,
       "x": 3991,
-      "y": 4483,
-      "zoom": 0.76
+      "y": 4497,
+      "zoom": 3
     },
     {
       "frame": 1874,
@@ -389,84 +389,84 @@
     {
       "frame": 1906,
       "x": 1663,
-      "y": 4521,
-      "zoom": 0.72,
+      "y": 4535,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1965,
       "x": 1663,
-      "y": 4521,
-      "zoom": 0.72
+      "y": 4535,
+      "zoom": 3
     },
     {
       "frame": 1980,
       "x": 485,
-      "y": 4503,
-      "zoom": 0.88,
+      "y": 4517,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2050,
       "x": 485,
-      "y": 4503,
-      "zoom": 0.88
+      "y": 4517,
+      "zoom": 3
     },
     {
       "frame": 2065,
       "x": 454,
-      "y": 5335,
-      "zoom": 0.76,
+      "y": 5349,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2115,
       "x": 454,
-      "y": 5335,
-      "zoom": 0.82
+      "y": 5349,
+      "zoom": 3
     },
     {
       "frame": 2164,
       "x": 454,
-      "y": 5335,
-      "zoom": 0.76
+      "y": 5349,
+      "zoom": 3
     },
     {
       "frame": 2179,
       "x": 1623,
-      "y": 5282,
-      "zoom": 0.84,
+      "y": 5296,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2220,
       "x": 1623,
-      "y": 5282,
-      "zoom": 0.9
+      "y": 5296,
+      "zoom": 3
     },
     {
       "frame": 2261,
       "x": 1623,
-      "y": 5282,
-      "zoom": 0.84
+      "y": 5296,
+      "zoom": 3
     },
     {
       "frame": 2276,
       "x": 2813,
-      "y": 5304,
-      "zoom": 0.72,
+      "y": 5318,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2300,
       "x": 2813,
-      "y": 5304,
-      "zoom": 0.72
+      "y": 5318,
+      "zoom": 3
     },
     {
       "frame": 2315,
@@ -485,78 +485,78 @@
     {
       "frame": 2364,
       "x": 3977,
-      "y": 6111,
-      "zoom": 0.76,
+      "y": 6125,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2410,
       "x": 3977,
-      "y": 6111,
-      "zoom": 0.76
+      "y": 6125,
+      "zoom": 3
     },
     {
       "frame": 2425,
       "x": 2838,
-      "y": 6170,
-      "zoom": 0.84,
+      "y": 6184,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2457,
       "x": 2838,
-      "y": 6170,
-      "zoom": 0.84
+      "y": 6184,
+      "zoom": 3
     },
     {
       "frame": 2472,
       "x": 1672,
-      "y": 6138,
-      "zoom": 0.72,
+      "y": 6152,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2540,
       "x": 1672,
-      "y": 6138,
-      "zoom": 0.72
+      "y": 6152,
+      "zoom": 3
     },
     {
       "frame": 2555,
       "x": 466,
-      "y": 6156,
-      "zoom": 0.88,
+      "y": 6170,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2729,
       "x": 466,
-      "y": 6156,
-      "zoom": 0.94
+      "y": 6170,
+      "zoom": 3
     },
     {
       "frame": 2902,
       "x": 466,
-      "y": 6156,
-      "zoom": 0.88
+      "y": 6170,
+      "zoom": 3
     },
     {
       "frame": 2917,
       "x": 447,
-      "y": 6947,
-      "zoom": 0.76,
+      "y": 6961,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2932,
       "x": 447,
-      "y": 6947,
-      "zoom": 0.76
+      "y": 6961,
+      "zoom": 3
     },
     {
       "frame": 2947,
@@ -575,36 +575,36 @@
     {
       "frame": 2991,
       "x": 2846,
-      "y": 6985,
-      "zoom": 0.72,
+      "y": 6999,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2992,
       "x": 2846,
-      "y": 6985,
-      "zoom": 0.72
+      "y": 6999,
+      "zoom": 3
     },
     {
       "frame": 3007,
       "x": 3983,
-      "y": 6989,
-      "zoom": 0.88,
+      "y": 7003,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 3027,
       "x": 3983,
-      "y": 6989,
-      "zoom": 0.88
+      "y": 7003,
+      "zoom": 3
     },
     {
       "frame": 3042,
       "x": 3973,
-      "y": 7784,
-      "zoom": 0.76,
+      "y": 7798,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
@@ -642,7 +642,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 22
-      }
+      },
+      "_cx": 443,
+      "_cy": 379
     },
     {
       "type": "label",
@@ -665,7 +667,9 @@
       "image": "images/hitlers-last-10-days/ch4-b2-hitler-calls-treason.jpg",
       "placeholder": "HITLER CALLS TREASON",
       "caption": "HITLER CALLS TREASON",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 1629,
+      "_cy": 402
     },
     {
       "type": "label",
@@ -714,7 +718,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 287
-      }
+      },
+      "_cx": 2858,
+      "_cy": 405
     },
     {
       "type": "label",
@@ -793,7 +799,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 436
-      }
+      },
+      "_cx": 4003,
+      "_cy": 1200
     },
     {
       "type": "label",
@@ -825,7 +833,9 @@
       "image": "images/hitlers-last-10-days/ch4-b6-red-army-kilometre.jpg",
       "placeholder": "RED ARMY KILOMETRE BUNKER",
       "caption": "RED ARMY KILOMETRE BUNKER",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2840,
+      "_cy": 1207
     },
     {
       "type": "label",
@@ -864,7 +874,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 580
-      }
+      },
+      "_cx": 1680,
+      "_cy": 1200
     },
     {
       "type": "label",
@@ -896,7 +908,9 @@
       "image": "images/hitlers-last-10-days/ch4-b8-soviet-guns-shelling.jpg",
       "placeholder": "SOVIET GUNS SHELLING GOVERNM",
       "caption": "SOVIET GUNS SHELLING GOVERNM",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 437,
+      "_cy": 1207
     },
     {
       "type": "label",
@@ -935,7 +949,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 791
-      }
+      },
+      "_cx": 460,
+      "_cy": 2031
     },
     {
       "type": "label",
@@ -1039,7 +1055,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1025
-      }
+      },
+      "_cx": 2847,
+      "_cy": 2062
     },
     {
       "type": "label",
@@ -1071,7 +1089,9 @@
       "image": "images/hitlers-last-10-days/ch4-b12-square-milan.jpg",
       "placeholder": "SQUARE MILAN",
       "caption": "SQUARE MILAN",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 4030,
+      "_cy": 2028
     },
     {
       "type": "label",
@@ -1110,7 +1130,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1137
-      }
+      },
+      "_cx": 4005,
+      "_cy": 2893
     },
     {
       "type": "label",
@@ -1142,7 +1164,9 @@
       "image": "images/hitlers-last-10-days/ch4-b14-shortly-midnight-twe.jpg",
       "placeholder": "SHORTLY MIDNIGHT TWENTY-NINT",
       "caption": "SHORTLY MIDNIGHT TWENTY-NINT",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 2843,
+      "_cy": 2867
     },
     {
       "type": "label",
@@ -1181,7 +1205,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1368
-      }
+      },
+      "_cx": 1628,
+      "_cy": 2848
     },
     {
       "type": "label",
@@ -1275,7 +1301,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1480
-      }
+      },
+      "_cx": 461,
+      "_cy": 3694
     },
     {
       "type": "label",
@@ -1307,7 +1335,9 @@
       "image": "images/hitlers-last-10-days/ch4-b18-dictates-last.jpg",
       "placeholder": "DICTATES LAST",
       "caption": "DICTATES LAST",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 1676,
+      "_cy": 3668
     },
     {
       "type": "label",
@@ -1346,7 +1376,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1627
-      }
+      },
+      "_cx": 2847,
+      "_cy": 3667
     },
     {
       "type": "label",
@@ -1378,7 +1410,9 @@
       "image": "images/hitlers-last-10-days/ch4-b20-joseph-goebbels-chan.jpg",
       "placeholder": "JOSEPH GOEBBELS CHANCELLOR",
       "caption": "JOSEPH GOEBBELS CHANCELLOR",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 3985,
+      "_cy": 3677
     },
     {
       "type": "label",
@@ -1417,7 +1451,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1804
-      }
+      },
+      "_cx": 3991,
+      "_cy": 4497
     },
     {
       "type": "label",
@@ -1511,7 +1547,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1928
-      }
+      },
+      "_cx": 1663,
+      "_cy": 4535
     },
     {
       "type": "label",
@@ -1543,7 +1581,9 @@
       "image": "images/hitlers-last-10-days/ch4-b24-cyanide-capsules-cam.jpg",
       "placeholder": "CYANIDE CAPSULES CAME HIMMLE",
       "caption": "CYANIDE CAPSULES CAME HIMMLE",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 485,
+      "_cy": 4517
     },
     {
       "type": "label",
@@ -1582,7 +1622,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2087
-      }
+      },
+      "_cx": 454,
+      "_cy": 5349
     },
     {
       "type": "label",
@@ -1614,7 +1656,9 @@
       "image": "images/hitlers-last-10-days/ch4-b26-orders-capsule-given.jpg",
       "placeholder": "ORDERS CAPSULE GIVEN DOG",
       "caption": "ORDERS CAPSULE GIVEN DOG",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 1623,
+      "_cy": 5296
     },
     {
       "type": "label",
@@ -1653,7 +1697,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2298
-      }
+      },
+      "_cx": 2813,
+      "_cy": 5318
     },
     {
       "type": "label",
@@ -1747,7 +1793,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2386
-      }
+      },
+      "_cx": 3977,
+      "_cy": 6125
     },
     {
       "type": "label",
@@ -1779,7 +1827,9 @@
       "image": "images/hitlers-last-10-days/ch4-b30-nothing-left.jpg",
       "placeholder": "NOTHING LEFT",
       "caption": "NOTHING LEFT",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 2838,
+      "_cy": 6184
     },
     {
       "type": "label",
@@ -1818,7 +1868,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2494
-      }
+      },
+      "_cx": 1672,
+      "_cy": 6152
     },
     {
       "type": "label",
@@ -1850,7 +1902,9 @@
       "image": "images/hitlers-last-10-days/ch4-b32-weidling-tells-hitle.jpg",
       "placeholder": "WEIDLING TELLS HITLER PERSON",
       "caption": "WEIDLING TELLS HITLER PERSON",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 466,
+      "_cy": 6170
     },
     {
       "type": "label",
@@ -1889,7 +1943,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2939
-      }
+      },
+      "_cx": 447,
+      "_cy": 6961
     },
     {
       "type": "label",
@@ -1983,7 +2039,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 3013
-      }
+      },
+      "_cx": 2846,
+      "_cy": 6999
     },
     {
       "type": "label",
@@ -2025,7 +2083,9 @@
       "image": "images/hitlers-last-10-days/ch4-b36-hitler-gives-weidlin.jpg",
       "placeholder": "HITLER GIVES WEIDLING PERMIS",
       "caption": "HITLER GIVES WEIDLING PERMIS",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 3983,
+      "_cy": 7003
     },
     {
       "type": "label",
@@ -2064,7 +2124,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 3064
-      }
+      },
+      "_cx": 3973,
+      "_cy": 7798
     },
     {
       "type": "label",

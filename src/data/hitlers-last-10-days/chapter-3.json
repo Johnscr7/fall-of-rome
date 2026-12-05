@@ -35,30 +35,30 @@
     {
       "frame": 32,
       "x": 1612,
-      "y": 361,
-      "zoom": 0.84,
+      "y": 375,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 60,
       "x": 1612,
-      "y": 361,
-      "zoom": 0.84
+      "y": 375,
+      "zoom": 3
     },
     {
       "frame": 75,
       "x": 2817,
-      "y": 429,
-      "zoom": 0.72,
+      "y": 443,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 106,
       "x": 2817,
-      "y": 429,
-      "zoom": 0.72
+      "y": 443,
+      "zoom": 3
     },
     {
       "frame": 121,
@@ -77,90 +77,90 @@
     {
       "frame": 166,
       "x": 4024,
-      "y": 1184,
-      "zoom": 0.76,
+      "y": 1198,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 182,
       "x": 4024,
-      "y": 1184,
-      "zoom": 0.76
+      "y": 1198,
+      "zoom": 3
     },
     {
       "frame": 197,
       "x": 2806,
-      "y": 1242,
-      "zoom": 0.84,
+      "y": 1256,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 231,
       "x": 2806,
-      "y": 1242,
-      "zoom": 0.84
+      "y": 1256,
+      "zoom": 3
     },
     {
       "frame": 246,
       "x": 1672,
-      "y": 1246,
-      "zoom": 0.72,
+      "y": 1260,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 288,
       "x": 1672,
-      "y": 1246,
-      "zoom": 0.78
+      "y": 1260,
+      "zoom": 3
     },
     {
       "frame": 329,
       "x": 1672,
-      "y": 1246,
-      "zoom": 0.72
+      "y": 1260,
+      "zoom": 3
     },
     {
       "frame": 344,
       "x": 476,
-      "y": 1195,
-      "zoom": 0.88,
+      "y": 1209,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 388,
       "x": 476,
-      "y": 1195,
-      "zoom": 0.94
+      "y": 1209,
+      "zoom": 3
     },
     {
       "frame": 431,
       "x": 476,
-      "y": 1195,
-      "zoom": 0.88
+      "y": 1209,
+      "zoom": 3
     },
     {
       "frame": 446,
       "x": 431,
-      "y": 2039,
-      "zoom": 0.76,
+      "y": 2053,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 677,
       "x": 431,
-      "y": 2039,
-      "zoom": 0.82
+      "y": 2053,
+      "zoom": 3
     },
     {
       "frame": 907,
       "x": 431,
-      "y": 2039,
-      "zoom": 0.76
+      "y": 2053,
+      "zoom": 3
     },
     {
       "frame": 922,
@@ -179,44 +179,44 @@
     {
       "frame": 1010,
       "x": 2790,
-      "y": 2020,
-      "zoom": 0.72,
+      "y": 2034,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1060,
       "x": 2790,
-      "y": 2020,
-      "zoom": 0.72
+      "y": 2034,
+      "zoom": 3
     },
     {
       "frame": 1075,
       "x": 3970,
-      "y": 2015,
-      "zoom": 0.88,
+      "y": 2029,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1147,
       "x": 3970,
-      "y": 2015,
-      "zoom": 0.88
+      "y": 2029,
+      "zoom": 3
     },
     {
       "frame": 1162,
       "x": 3981,
-      "y": 2890,
-      "zoom": 0.76,
+      "y": 2904,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1232,
       "x": 3981,
-      "y": 2890,
-      "zoom": 0.76
+      "y": 2904,
+      "zoom": 3
     },
     {
       "frame": 1247,
@@ -289,70 +289,70 @@
     {
       "frame": 1614,
       "x": 1641,
-      "y": 3709,
-      "zoom": 0.84,
+      "y": 3723,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1661,
       "x": 1641,
-      "y": 3709,
-      "zoom": 0.9
+      "y": 3723,
+      "zoom": 3
     },
     {
       "frame": 1707,
       "x": 1641,
-      "y": 3709,
-      "zoom": 0.84
+      "y": 3723,
+      "zoom": 3
     },
     {
       "frame": 1722,
       "x": 2857,
-      "y": 3683,
-      "zoom": 0.72,
+      "y": 3697,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1795,
       "x": 2857,
-      "y": 3683,
-      "zoom": 0.72
+      "y": 3697,
+      "zoom": 3
     },
     {
       "frame": 1810,
       "x": 4037,
-      "y": 3666,
-      "zoom": 0.88,
+      "y": 3680,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1856,
       "x": 4037,
-      "y": 3666,
-      "zoom": 0.88
+      "y": 3680,
+      "zoom": 3
     },
     {
       "frame": 1871,
       "x": 3998,
-      "y": 4515,
-      "zoom": 0.76,
+      "y": 4529,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1914,
       "x": 3998,
-      "y": 4515,
-      "zoom": 0.82
+      "y": 4529,
+      "zoom": 3
     },
     {
       "frame": 1956,
       "x": 3998,
-      "y": 4515,
-      "zoom": 0.76
+      "y": 4529,
+      "zoom": 3
     },
     {
       "frame": 1971,
@@ -371,16 +371,16 @@
     {
       "frame": 2024,
       "x": 1653,
-      "y": 4516,
-      "zoom": 0.72,
+      "y": 4530,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2064,
       "x": 1653,
-      "y": 4516,
-      "zoom": 0.72
+      "y": 4530,
+      "zoom": 3
     },
     {
       "frame": 2079,
@@ -405,44 +405,44 @@
     {
       "frame": 2198,
       "x": 432,
-      "y": 5348,
-      "zoom": 0.76,
+      "y": 5362,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2270,
       "x": 432,
-      "y": 5348,
-      "zoom": 0.76
+      "y": 5362,
+      "zoom": 3
     },
     {
       "frame": 2285,
       "x": 1623,
-      "y": 5335,
-      "zoom": 0.84,
+      "y": 5349,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2337,
       "x": 1623,
-      "y": 5335,
-      "zoom": 0.84
+      "y": 5349,
+      "zoom": 3
     },
     {
       "frame": 2352,
       "x": 2823,
-      "y": 5322,
-      "zoom": 0.72,
+      "y": 5336,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2375,
       "x": 2823,
-      "y": 5322,
-      "zoom": 0.72
+      "y": 5336,
+      "zoom": 3
     },
     {
       "frame": 2390,
@@ -461,56 +461,56 @@
     {
       "frame": 2457,
       "x": 4021,
-      "y": 6131,
-      "zoom": 0.76,
+      "y": 6145,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2508,
       "x": 4021,
-      "y": 6131,
-      "zoom": 0.82
+      "y": 6145,
+      "zoom": 3
     },
     {
       "frame": 2559,
       "x": 4021,
-      "y": 6131,
-      "zoom": 0.76
+      "y": 6145,
+      "zoom": 3
     },
     {
       "frame": 2574,
       "x": 2812,
-      "y": 6152,
-      "zoom": 0.84,
+      "y": 6166,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2604,
       "x": 2812,
-      "y": 6152,
-      "zoom": 0.84
+      "y": 6166,
+      "zoom": 3
     },
     {
       "frame": 2619,
       "x": 1655,
-      "y": 6167,
-      "zoom": 0.72,
+      "y": 6181,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2677,
       "x": 1655,
-      "y": 6167,
-      "zoom": 0.78
+      "y": 6181,
+      "zoom": 3
     },
     {
       "frame": 2735,
       "x": 1655,
-      "y": 6167,
-      "zoom": 0.72
+      "y": 6181,
+      "zoom": 3
     },
     {
       "frame": 2750,
@@ -529,16 +529,16 @@
     {
       "frame": 2819,
       "x": 441,
-      "y": 6961,
-      "zoom": 0.76,
+      "y": 6975,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2820,
       "x": 441,
-      "y": 6961,
-      "zoom": 0.76
+      "y": 6975,
+      "zoom": 3
     },
     {
       "frame": 2835,
@@ -557,8 +557,8 @@
     {
       "frame": 2888,
       "x": 2806,
-      "y": 6935,
-      "zoom": 0.72,
+      "y": 6949,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
@@ -624,7 +624,9 @@
       "image": "images/hitlers-last-10-days/ch3-b2-sends-telegram-askin.jpg",
       "placeholder": "SENDS TELEGRAM ASKING TAKE",
       "caption": "SENDS TELEGRAM ASKING TAKE",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 1612,
+      "_cy": 375
     },
     {
       "type": "label",
@@ -663,7 +665,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 97
-      }
+      },
+      "_cx": 2817,
+      "_cy": 443
     },
     {
       "type": "label",
@@ -757,7 +761,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 188
-      }
+      },
+      "_cx": 4024,
+      "_cy": 1198
     },
     {
       "type": "label",
@@ -789,7 +795,9 @@
       "image": "images/hitlers-last-10-days/ch3-b6-garrison-forty-five.jpg",
       "placeholder": "GARRISON FORTY-FIVE THOUSAND",
       "caption": "GARRISON FORTY-FIVE THOUSAND",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2806,
+      "_cy": 1256
     },
     {
       "type": "label",
@@ -828,7 +836,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 268
-      }
+      },
+      "_cx": 1672,
+      "_cy": 1260
     },
     {
       "type": "label",
@@ -860,7 +870,9 @@
       "image": "images/hitlers-last-10-days/ch3-b8-boys-hitler-youth.jpg",
       "placeholder": "BOYS HITLER YOUTH",
       "caption": "BOYS HITLER YOUTH",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 476,
+      "_cy": 1209
     },
     {
       "type": "label",
@@ -899,7 +911,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 468
-      }
+      },
+      "_cx": 431,
+      "_cy": 2053
     },
     {
       "type": "label",
@@ -993,7 +1007,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1032
-      }
+      },
+      "_cx": 2790,
+      "_cy": 2034
     },
     {
       "type": "label",
@@ -1025,7 +1041,9 @@
       "image": "images/hitlers-last-10-days/ch3-b12-soviet-pincers-close.jpg",
       "placeholder": "SOVIET PINCERS CLOSE CITY",
       "caption": "SOVIET PINCERS CLOSE CITY",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 3970,
+      "_cy": 2029
     },
     {
       "type": "label",
@@ -1064,7 +1082,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1184
-      }
+      },
+      "_cx": 3981,
+      "_cy": 2904
     },
     {
       "type": "label",
@@ -1249,7 +1269,9 @@
       "image": "images/hitlers-last-10-days/ch3-b18-twelfth-army-marchin.jpg",
       "placeholder": "TWELFTH ARMY MARCHING SOUTHW",
       "caption": "TWELFTH ARMY MARCHING SOUTHW",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 1641,
+      "_cy": 3723
     },
     {
       "type": "label",
@@ -1288,7 +1310,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1744
-      }
+      },
+      "_cx": 2857,
+      "_cy": 3697
     },
     {
       "type": "label",
@@ -1320,7 +1344,9 @@
       "image": "images/hitlers-last-10-days/ch3-b20-trapped-pocket-halbe.jpg",
       "placeholder": "TRAPPED POCKET HALBE",
       "caption": "TRAPPED POCKET HALBE",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 4037,
+      "_cy": 3680
     },
     {
       "type": "label",
@@ -1359,7 +1385,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1893
-      }
+      },
+      "_cx": 3998,
+      "_cy": 4529
     },
     {
       "type": "label",
@@ -1453,7 +1481,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2046
-      }
+      },
+      "_cx": 1653,
+      "_cy": 4530
     },
     {
       "type": "label",
@@ -1542,7 +1572,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2220
-      }
+      },
+      "_cx": 432,
+      "_cy": 5362
     },
     {
       "type": "label",
@@ -1574,7 +1606,9 @@
       "image": "images/hitlers-last-10-days/ch3-b26-attack-berlin-possib.jpg",
       "placeholder": "ATTACK BERLIN POSSIBLE",
       "caption": "ATTACK BERLIN POSSIBLE",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 1623,
+      "_cy": 5349
     },
     {
       "type": "label",
@@ -1623,7 +1657,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2374
-      }
+      },
+      "_cx": 2823,
+      "_cy": 5336
     },
     {
       "type": "label",
@@ -1717,7 +1753,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2479
-      }
+      },
+      "_cx": 4021,
+      "_cy": 6145
     },
     {
       "type": "label",
@@ -1749,7 +1787,9 @@
       "image": "images/hitlers-last-10-days/ch3-b30-radio-links-dead.jpg",
       "placeholder": "RADIO LINKS DEAD",
       "caption": "RADIO LINKS DEAD",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 2812,
+      "_cy": 6166
     },
     {
       "type": "label",
@@ -1788,7 +1828,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2641
-      }
+      },
+      "_cx": 1655,
+      "_cy": 6181
     },
     {
       "type": "label",
@@ -1867,7 +1909,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2841
-      }
+      },
+      "_cx": 441,
+      "_cy": 6975
     },
     {
       "type": "label",
@@ -1971,7 +2015,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2910
-      }
+      },
+      "_cx": 2806,
+      "_cy": 6949
     },
     {
       "type": "label",
@@ -3864,54 +3910,14 @@
       ]
     },
     {
-      "type": "empireMap",
+      "type": "parallaxPainting",
       "startFrame": 1161,
       "endFrame": 1236,
-      "center": [
-        13.4,
-        52.52
-      ],
-      "scale": 900,
-      "yearLabel": "24 APRIL 1945",
-      "empireTitle": "THE RING IS SEALED",
-      "statBadge": "THE RING IS SEALED",
-      "highlights": [
-        {
-          "match": "Germany",
-          "color": "#c62828"
-        }
-      ],
-      "cities": [
-        {
-          "name": "BERLIN",
-          "lon": 13.4,
-          "lat": 52.52
-        }
-      ],
-      "arrows": [
-        {
-          "from": [
-            14.5,
-            52.4
-          ],
-          "to": [
-            13.4,
-            52.52
-          ],
-          "color": "#c62828"
-        },
-        {
-          "from": [
-            13,
-            51
-          ],
-          "to": [
-            13.4,
-            52.52
-          ],
-          "color": "#f7d002"
-        }
-      ]
+      "image": "images/hitlers-last-10-days/ch3-medieval-map-ring.jpg",
+      "badgeText": "THE RING IS SEALED",
+      "subBadgeText": "Soviet pincers close around Berlin, 24 April 1945.",
+      "framed": false,
+      "cameraMove": "pushIn"
     },
     {
       "type": "splitContrast",

@@ -15,50 +15,50 @@
     {
       "frame": 0,
       "x": 444,
-      "y": 412,
-      "zoom": 0.88,
+      "y": 426,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 16,
       "x": 444,
-      "y": 412,
-      "zoom": 0.76
+      "y": 426,
+      "zoom": 3
     },
     {
       "frame": 17,
       "x": 444,
-      "y": 412,
-      "zoom": 0.76
+      "y": 426,
+      "zoom": 3
     },
     {
       "frame": 21,
       "x": 1671,
-      "y": 397,
-      "zoom": 0.84,
+      "y": 411,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 32,
       "x": 1671,
-      "y": 397,
-      "zoom": 0.84
+      "y": 411,
+      "zoom": 3
     },
     {
       "frame": 47,
       "x": 2821,
-      "y": 384,
-      "zoom": 0.72,
+      "y": 398,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 52,
       "x": 2821,
-      "y": 384,
-      "zoom": 0.72
+      "y": 398,
+      "zoom": 3
     },
     {
       "frame": 67,
@@ -77,84 +77,84 @@
     {
       "frame": 83,
       "x": 4009,
-      "y": 1234,
-      "zoom": 0.76,
+      "y": 1248,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 84,
       "x": 4009,
-      "y": 1234,
-      "zoom": 0.76
+      "y": 1248,
+      "zoom": 3
     },
     {
       "frame": 99,
       "x": 2846,
-      "y": 1231,
-      "zoom": 0.84,
+      "y": 1245,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 356,
       "x": 2846,
-      "y": 1231,
-      "zoom": 0.9
+      "y": 1245,
+      "zoom": 3
     },
     {
       "frame": 612,
       "x": 2846,
-      "y": 1231,
-      "zoom": 0.84
+      "y": 1245,
+      "zoom": 3
     },
     {
       "frame": 627,
       "x": 1630,
-      "y": 1205,
-      "zoom": 0.72,
+      "y": 1219,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 660,
       "x": 1630,
-      "y": 1205,
-      "zoom": 0.72
+      "y": 1219,
+      "zoom": 3
     },
     {
       "frame": 675,
       "x": 463,
-      "y": 1201,
-      "zoom": 0.88,
+      "y": 1215,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 737,
       "x": 463,
-      "y": 1201,
-      "zoom": 0.94
+      "y": 1215,
+      "zoom": 3
     },
     {
       "frame": 799,
       "x": 463,
-      "y": 1201,
-      "zoom": 0.88
+      "y": 1215,
+      "zoom": 3
     },
     {
       "frame": 814,
       "x": 490,
-      "y": 2050,
-      "zoom": 0.76,
+      "y": 2064,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 850,
       "x": 490,
-      "y": 2050,
-      "zoom": 0.76
+      "y": 2064,
+      "zoom": 3
     },
     {
       "frame": 865,
@@ -179,84 +179,84 @@
     {
       "frame": 1019,
       "x": 2858,
-      "y": 2034,
-      "zoom": 0.72,
+      "y": 2048,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1073,
       "x": 2858,
-      "y": 2034,
-      "zoom": 0.72
+      "y": 2048,
+      "zoom": 3
     },
     {
       "frame": 1088,
       "x": 4024,
-      "y": 2012,
-      "zoom": 0.88,
+      "y": 2026,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1161,
       "x": 4024,
-      "y": 2012,
-      "zoom": 0.88
+      "y": 2026,
+      "zoom": 3
     },
     {
       "frame": 1176,
       "x": 3984,
-      "y": 2833,
-      "zoom": 0.76,
+      "y": 2847,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1222,
       "x": 3984,
-      "y": 2833,
-      "zoom": 0.82
+      "y": 2847,
+      "zoom": 3
     },
     {
       "frame": 1267,
       "x": 3984,
-      "y": 2833,
-      "zoom": 0.76
+      "y": 2847,
+      "zoom": 3
     },
     {
       "frame": 1282,
       "x": 2799,
-      "y": 2874,
-      "zoom": 0.84,
+      "y": 2888,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1327,
       "x": 2799,
-      "y": 2874,
-      "zoom": 0.9
+      "y": 2888,
+      "zoom": 3
     },
     {
       "frame": 1371,
       "x": 2799,
-      "y": 2874,
-      "zoom": 0.84
+      "y": 2888,
+      "zoom": 3
     },
     {
       "frame": 1386,
       "x": 1622,
-      "y": 2861,
-      "zoom": 0.72,
+      "y": 2875,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1444,
       "x": 1622,
-      "y": 2861,
-      "zoom": 0.72
+      "y": 2875,
+      "zoom": 3
     },
     {
       "frame": 1459,
@@ -281,78 +281,78 @@
     {
       "frame": 1552,
       "x": 448,
-      "y": 3696,
-      "zoom": 0.76,
+      "y": 3710,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1613,
       "x": 448,
-      "y": 3696,
-      "zoom": 0.76
+      "y": 3710,
+      "zoom": 3
     },
     {
       "frame": 1628,
       "x": 1663,
-      "y": 3710,
-      "zoom": 0.84,
+      "y": 3724,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1675,
       "x": 1663,
-      "y": 3710,
-      "zoom": 0.9
+      "y": 3724,
+      "zoom": 3
     },
     {
       "frame": 1722,
       "x": 1663,
-      "y": 3710,
-      "zoom": 0.84
+      "y": 3724,
+      "zoom": 3
     },
     {
       "frame": 1737,
       "x": 2834,
-      "y": 3654,
-      "zoom": 0.72,
+      "y": 3668,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1785,
       "x": 2834,
-      "y": 3654,
-      "zoom": 0.72
+      "y": 3668,
+      "zoom": 3
     },
     {
       "frame": 1800,
       "x": 4003,
-      "y": 3662,
-      "zoom": 0.88,
+      "y": 3676,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1838,
       "x": 4003,
-      "y": 3662,
-      "zoom": 0.88
+      "y": 3676,
+      "zoom": 3
     },
     {
       "frame": 1853,
       "x": 4004,
-      "y": 4487,
-      "zoom": 0.76,
+      "y": 4501,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 1901,
       "x": 4004,
-      "y": 4487,
-      "zoom": 0.76
+      "y": 4501,
+      "zoom": 3
     },
     {
       "frame": 1916,
@@ -371,84 +371,84 @@
     {
       "frame": 2004,
       "x": 1673,
-      "y": 4498,
-      "zoom": 0.72,
+      "y": 4512,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2065,
       "x": 1673,
-      "y": 4498,
-      "zoom": 0.78
+      "y": 4512,
+      "zoom": 3
     },
     {
       "frame": 2126,
       "x": 1673,
-      "y": 4498,
-      "zoom": 0.72
+      "y": 4512,
+      "zoom": 3
     },
     {
       "frame": 2141,
       "x": 477,
-      "y": 4463,
-      "zoom": 0.88,
+      "y": 4477,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2212,
       "x": 477,
-      "y": 4463,
-      "zoom": 0.88
+      "y": 4477,
+      "zoom": 3
     },
     {
       "frame": 2227,
       "x": 453,
-      "y": 5302,
-      "zoom": 0.76,
+      "y": 5316,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2271,
       "x": 453,
-      "y": 5302,
-      "zoom": 0.76
+      "y": 5316,
+      "zoom": 3
     },
     {
       "frame": 2286,
       "x": 1642,
-      "y": 5292,
-      "zoom": 0.84,
+      "y": 5306,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2334,
       "x": 1642,
-      "y": 5292,
-      "zoom": 0.84
+      "y": 5306,
+      "zoom": 3
     },
     {
       "frame": 2349,
       "x": 2848,
-      "y": 5285,
-      "zoom": 0.72,
+      "y": 5299,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2420,
       "x": 2848,
-      "y": 5285,
-      "zoom": 0.78
+      "y": 5299,
+      "zoom": 3
     },
     {
       "frame": 2491,
       "x": 2848,
-      "y": 5285,
-      "zoom": 0.72
+      "y": 5299,
+      "zoom": 3
     },
     {
       "frame": 2506,
@@ -487,58 +487,58 @@
     {
       "frame": 2675,
       "x": 2830,
-      "y": 6109,
-      "zoom": 0.84,
+      "y": 6123,
+      "zoom": 3,
       "sfx": "audio/transition-base-121422.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2717,
       "x": 2830,
-      "y": 6109,
-      "zoom": 0.84
+      "y": 6123,
+      "zoom": 3
     },
     {
       "frame": 2732,
       "x": 1652,
-      "y": 6141,
-      "zoom": 0.72,
+      "y": 6155,
+      "zoom": 3,
       "sfx": "audio/whoosh.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2738,
       "x": 1652,
-      "y": 6141,
-      "zoom": 0.72
+      "y": 6155,
+      "zoom": 3
     },
     {
       "frame": 2753,
       "x": 462,
-      "y": 6138,
-      "zoom": 0.88,
+      "y": 6152,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2785,
       "x": 462,
-      "y": 6138,
-      "zoom": 0.88
+      "y": 6152,
+      "zoom": 3
     },
     {
       "frame": 2800,
       "x": 491,
-      "y": 6938,
-      "zoom": 0.76,
+      "y": 6952,
+      "zoom": 3,
       "sfx": "audio/fast-whoosh-118248.mp3",
       "sfxVolume": 0.55
     },
     {
       "frame": 2821,
       "x": 491,
-      "y": 6938,
-      "zoom": 0.76
+      "y": 6952,
+      "zoom": 3
     },
     {
       "frame": 2836,
@@ -557,8 +557,8 @@
     {
       "frame": 2910,
       "x": 2856,
-      "y": 6935,
-      "zoom": 0.72,
+      "y": 6949,
+      "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
     },
@@ -596,7 +596,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 22
-      }
+      },
+      "_cx": 444,
+      "_cy": 426
     },
     {
       "type": "label",
@@ -619,7 +621,9 @@
       "image": "images/hitlers-last-10-days/ch2-b2-marshal-georgy-zhuko.jpg",
       "placeholder": "MARSHAL GEORGY ZHUKOV COMMAN",
       "caption": "MARSHAL GEORGY ZHUKOV COMMAN",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 1671,
+      "_cy": 411
     },
     {
       "type": "label",
@@ -658,7 +662,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 69
-      }
+      },
+      "_cx": 2821,
+      "_cy": 398
     },
     {
       "type": "label",
@@ -727,7 +733,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 105
-      }
+      },
+      "_cx": 4009,
+      "_cy": 1248
     },
     {
       "type": "label",
@@ -759,7 +767,9 @@
       "image": "images/hitlers-last-10-days/ch2-b6-capital-stands-one.jpg",
       "placeholder": "CAPITAL STANDS ONE LAST",
       "caption": "CAPITAL STANDS ONE LAST",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2846,
+      "_cy": 1245
     },
     {
       "type": "label",
@@ -798,7 +808,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 649
-      }
+      },
+      "_cx": 1630,
+      "_cy": 1219
     },
     {
       "type": "label",
@@ -830,7 +842,9 @@
       "image": "images/hitlers-last-10-days/ch2-b8-general-gotthard-hei.jpg",
       "placeholder": "GENERAL GOTTHARD HEINRICI FL",
       "caption": "GENERAL GOTTHARD HEINRICI FL",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 463,
+      "_cy": 1215
     },
     {
       "type": "label",
@@ -869,7 +883,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 836
-      }
+      },
+      "_cx": 490,
+      "_cy": 2064
     },
     {
       "type": "label",
@@ -938,7 +954,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1041
-      }
+      },
+      "_cx": 2858,
+      "_cy": 2048
     },
     {
       "type": "label",
@@ -970,7 +988,9 @@
       "image": "images/hitlers-last-10-days/ch2-b12-nearly-million-sovie.jpg",
       "placeholder": "NEARLY MILLION SOVIET SOLDIE",
       "caption": "NEARLY MILLION SOVIET SOLDIE",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 4024,
+      "_cy": 2026
     },
     {
       "type": "label",
@@ -1019,7 +1039,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1198
-      }
+      },
+      "_cx": 3984,
+      "_cy": 2847
     },
     {
       "type": "label",
@@ -1051,7 +1073,9 @@
       "image": "images/hitlers-last-10-days/ch2-b14-soviets-lose-thirty.jpg",
       "placeholder": "SOVIETS LOSE THIRTY THOUSAND",
       "caption": "SOVIETS LOSE THIRTY THOUSAND",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 2799,
+      "_cy": 2888
     },
     {
       "type": "label",
@@ -1090,7 +1114,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1408
-      }
+      },
+      "_cx": 1622,
+      "_cy": 2875
     },
     {
       "type": "label",
@@ -1184,7 +1210,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1574
-      }
+      },
+      "_cx": 448,
+      "_cy": 3710
     },
     {
       "type": "label",
@@ -1216,7 +1244,9 @@
       "image": "images/hitlers-last-10-days/ch2-b18-berlin-except-broken.jpg",
       "placeholder": "BERLIN EXCEPT BROKEN FORMATI",
       "caption": "BERLIN EXCEPT BROKEN FORMATI",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 1663,
+      "_cy": 3724
     },
     {
       "type": "label",
@@ -1255,7 +1285,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1759
-      }
+      },
+      "_cx": 2834,
+      "_cy": 3668
     },
     {
       "type": "label",
@@ -1287,7 +1319,9 @@
       "image": "images/hitlers-last-10-days/ch2-b20-konev-races-cut.jpg",
       "placeholder": "KONEV RACES CUT OFF",
       "caption": "KONEV RACES CUT OFF",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 4003,
+      "_cy": 3676
     },
     {
       "type": "label",
@@ -1326,7 +1360,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 1875
-      }
+      },
+      "_cx": 4004,
+      "_cy": 4501
     },
     {
       "type": "label",
@@ -1420,7 +1456,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2026
-      }
+      },
+      "_cx": 1673,
+      "_cy": 4512
     },
     {
       "type": "label",
@@ -1452,7 +1490,9 @@
       "image": "images/hitlers-last-10-days/ch2-b24-ss-general-felix.jpg",
       "placeholder": "SS GENERAL FELIX STEINER",
       "caption": "SS GENERAL FELIX STEINER",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 477,
+      "_cy": 4477
     },
     {
       "type": "label",
@@ -1501,7 +1541,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2249
-      }
+      },
+      "_cx": 453,
+      "_cy": 5316
     },
     {
       "type": "label",
@@ -1533,7 +1575,9 @@
       "image": "images/hitlers-last-10-days/ch2-b26-order-never-carried.jpg",
       "placeholder": "ORDER NEVER CARRIED OUT",
       "caption": "ORDER NEVER CARRIED OUT",
-      "sfx": "audio/Cam shutter 1.wav"
+      "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 1642,
+      "_cy": 5306
     },
     {
       "type": "label",
@@ -1572,7 +1616,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2371
-      }
+      },
+      "_cx": 2848,
+      "_cy": 5299
     },
     {
       "type": "label",
@@ -1703,7 +1749,9 @@
       "image": "images/hitlers-last-10-days/ch2-b30-first-time-says.jpg",
       "placeholder": "FIRST TIME SAYS OUT",
       "caption": "FIRST TIME SAYS OUT",
-      "sfx": "audio/camera shot flash 4.wav"
+      "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 2830,
+      "_cy": 6123
     },
     {
       "type": "label",
@@ -1742,7 +1790,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2754
-      }
+      },
+      "_cx": 1652,
+      "_cy": 6155
     },
     {
       "type": "label",
@@ -1784,7 +1834,9 @@
       "image": "images/hitlers-last-10-days/ch2-b32-stay-berlin-end.jpg",
       "placeholder": "STAY BERLIN END",
       "caption": "STAY BERLIN END",
-      "sfx": "audio/camera shot flash 2.wav"
+      "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 462,
+      "_cy": 6152
     },
     {
       "type": "label",
@@ -1823,7 +1875,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2822
-      }
+      },
+      "_cx": 491,
+      "_cy": 6952
     },
     {
       "type": "label",
@@ -1917,7 +1971,9 @@
         "w": 190,
         "h": 120,
         "startFrame": 2932
-      }
+      },
+      "_cx": 2856,
+      "_cy": 6949
     },
     {
       "type": "label",
