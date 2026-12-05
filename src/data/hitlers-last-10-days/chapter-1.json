@@ -4075,22 +4075,14 @@
       "particles": "embers"
     },
     {
-      "type": "fullscreen3d",
+      "type": "parallaxPainting",
       "startFrame": 3061,
       "endFrame": 3120,
-      "mode": "terrain",
-      "title": "BERLIN, EIGHTY-TWO KILOMETRES WEST",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
-      "cities": [
-        {
-          "name": "BERLIN",
-          "lon": 13.4,
-          "lat": 52.52
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "image": "images/hitlers-last-10-days/ch1-aerial-berlin-east.jpg",
+      "badgeText": "BERLIN, EIGHTY-TWO KILOMETRES WEST",
+      "subBadgeText": "Their target is Berlin, eighty-two kilometres to the west.",
+      "framed": false,
+      "cameraMove": "pushIn"
     }
   ]
 }

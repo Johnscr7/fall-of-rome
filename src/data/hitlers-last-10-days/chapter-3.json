@@ -3864,13 +3864,23 @@
       ]
     },
     {
-      "type": "fullscreen3d",
+      "type": "empireMap",
       "startFrame": 1161,
       "endFrame": 1236,
-      "mode": "globe",
-      "title": "THE RING IS SEALED",
-      "focusLon": 13.4,
-      "focusLat": 52.52,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 900,
+      "yearLabel": "24 APRIL 1945",
+      "empireTitle": "THE RING IS SEALED",
+      "statBadge": "THE RING IS SEALED",
+      "highlights": [
+        {
+          "match": "Germany",
+          "color": "#c62828"
+        }
+      ],
       "cities": [
         {
           "name": "BERLIN",
@@ -3878,8 +3888,30 @@
           "lat": 52.52
         }
       ],
-      "palette": "ocean",
-      "variant": "crown"
+      "arrows": [
+        {
+          "from": [
+            14.5,
+            52.4
+          ],
+          "to": [
+            13.4,
+            52.52
+          ],
+          "color": "#c62828"
+        },
+        {
+          "from": [
+            13,
+            51
+          ],
+          "to": [
+            13.4,
+            52.52
+          ],
+          "color": "#f7d002"
+        }
+      ]
     },
     {
       "type": "splitContrast",

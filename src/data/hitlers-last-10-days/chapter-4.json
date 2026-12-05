@@ -4050,22 +4050,14 @@
       "headline": "Weidling tells Hitler his men will run out of ammunition by nightfall."
     },
     {
-      "type": "fullscreen3d",
+      "type": "parallaxPainting",
       "startFrame": 3031,
       "endFrame": 3120,
-      "mode": "terrain",
-      "title": "SIX IN THE MORNING — THE REICHSTAG",
-      "focusLon": 13.376,
-      "focusLat": 52.518,
-      "cities": [
-        {
-          "name": "REICHSTAG",
-          "lon": 13.376,
-          "lat": 52.518
-        }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      "image": "images/hitlers-last-10-days/ch4-aerial-reichstag-dawn.jpg",
+      "badgeText": "SIX IN THE MORNING — THE REICHSTAG",
+      "subBadgeText": "Soviet guns open on the ruined parliament building.",
+      "framed": false,
+      "cameraMove": "pushIn"
     }
   ]
 }

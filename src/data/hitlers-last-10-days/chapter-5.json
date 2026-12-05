@@ -1666,46 +1666,6 @@
       "sag": 75
     },
     {
-      "type": "indexCard",
-      "startFrame": 2556,
-      "x": 2583,
-      "y": 5118,
-      "width": 450,
-      "height": 300,
-      "tilt": -1.5,
-      "title": "SEVEN DAYS LATER",
-      "bullets": [
-        {
-          "text": "- SEVEN DAYS LATER",
-          "startFrame": 2566
-        },
-        {
-          "text": "- GERMANY SURRENDERS UNCONDITIONALLY",
-          "startFrame": 2584
-        }
-      ],
-      "sfx": "audio/click.mp3"
-    },
-    {
-      "type": "label",
-      "startFrame": 2566,
-      "x": 2583,
-      "y": 5070,
-      "text": "SEVEN DAYS LATER GERMANY",
-      "variant": "blackPill",
-      "fontSize": 19,
-      "sfx": "audio/keyboard-typing-on-windows-pc-80613.mp3"
-    },
-    {
-      "type": "yarn",
-      "startFrame": 2551,
-      "x1": 1634,
-      "y1": 5241,
-      "x2": 2808,
-      "y2": 5218,
-      "sag": 75
-    },
-    {
       "type": "globe3d",
       "startFrame": 2678,
       "x": 3761,
@@ -1760,15 +1720,6 @@
       "tiltDeg": 7,
       "fontSize": 32,
       "sfx": "audio/vine-boom.mp3"
-    },
-    {
-      "type": "yarn",
-      "startFrame": 2673,
-      "x1": 2808,
-      "y1": 5218,
-      "x2": 4221,
-      "y2": 5374,
-      "sag": 75
     },
     {
       "type": "polaroid",
@@ -3823,22 +3774,30 @@
       "routes": []
     },
     {
-      "type": "fullscreen3d",
+      "type": "empireMap",
       "startFrame": 2555,
       "endFrame": 2645,
-      "mode": "globe",
-      "title": "SEVEN DAYS LATER — GERMANY SURRENDERS",
-      "focusLon": 10,
-      "focusLat": 51,
+      "center": [
+        13.4,
+        52.52
+      ],
+      "scale": 900,
+      "yearLabel": "7 MAY 1945",
+      "empireTitle": "SEVEN DAYS LATER — GERMANY SURRENDERS",
+      "statBadge": "GERMANY SURRENDERS",
+      "highlights": [
+        {
+          "match": "Germany",
+          "color": "#c62828"
+        }
+      ],
       "cities": [
         {
           "name": "BERLIN",
           "lon": 13.4,
           "lat": 52.52
         }
-      ],
-      "palette": "ocean",
-      "variant": "crown"
+      ]
     },
     {
       "type": "empireCollage",
