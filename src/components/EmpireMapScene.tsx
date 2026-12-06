@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
-import countries110m from 'world-atlas/countries-110m.json';
+import countries50m from 'world-atlas/countries-50m.json';
 import { FONTS } from './EvidenceKit';
 
 export interface EmpireMapProps {
@@ -23,7 +23,7 @@ export const EmpireMapScene: React.FC<{ scene: EmpireMapProps }> = ({ scene }) =
 const { landPaths, projCities, projArrows } = useMemo(() => {
     const proj = geoNaturalEarth1().center(scene.center).scale(scene.scale || 1050).translate([960, 540]);
     const pathGen = geoPath(proj);
-    const topo = countries110m as unknown as Parameters<typeof feature>[0] & {
+    const topo = countries50m as unknown as Parameters<typeof feature>[0] & {
       objects: { countries: Parameters<typeof feature>[1] };
     };
     const countries = feature(topo, topo.objects.countries) as unknown as {
@@ -64,6 +64,31 @@ const { landPaths, projCities, projArrows } = useMemo(() => {
   );
   const zoom = interpolate(local, [0, dur], [1.0, 1.08], { extrapolateRight: 'clamp' });
 
+  // Label-pill collision avoidance: city pills are drawn to the right of
+  // their pin; when two pills would overlap (BERLIN/TORGAU, SEELOW/BERLIN),
+  // stagger the later one downward by one pill height + 4px until it clears.
+  // Pins stay put — only the pill moves.
+  const labelDy = (() => {
+    const placed: Array<{ x: number; y: number; w: number; h: number }> = [];
+    return projCities.map((c) => {
+      const w = c.name.length * 12 + 20;
+      let dy = 0;
+      for (let guard = 0; guard < 6; guard++) {
+        const rect = { x: c.px + 12, y: c.py - 16 + dy, w, h: 28 };
+        const hit = placed.some(
+          (p) => rect.x < p.x + p.w && p.x < rect.x + rect.w && rect.y < p.y + p.h && p.y < rect.y + rect.h
+        );
+        if (!hit) {
+          placed.push(rect);
+          return dy;
+        }
+        dy += 32;
+      }
+      placed.push({ x: c.px + 12, y: c.py - 16 + dy, w, h: 28 });
+      return dy;
+    });
+  })();
+
   
 
   return (
@@ -86,8 +111,8 @@ const { landPaths, projCities, projArrows } = useMemo(() => {
         {projCities.map((c, i) => (
           <g key={i}>
             <circle cx={c.px} cy={c.py} r={8} fill="#f5c542" stroke="#14110e" strokeWidth={2.5} />
-            <rect x={c.px + 12} y={c.py - 16} width={c.name.length * 12 + 20} height={28} rx={4} fill="rgba(18,22,29,0.88)" />
-            <text x={c.px + 22} y={c.py + 4} fontFamily={FONTS.mono} fontSize={16} fontWeight={700} fill="#f7f2e7">{c.name.toUpperCase()}</text>
+            <rect x={c.px + 12} y={c.py - 16 + labelDy[i]} width={c.name.length * 12 + 20} height={28} rx={4} fill="rgba(18,22,29,0.88)" />
+            <text x={c.px + 22} y={c.py + 4 + labelDy[i]} fontFamily={FONTS.mono} fontSize={16} fontWeight={700} fill="#f7f2e7">{c.name.toUpperCase()}</text>
           </g>
         ))}
       </svg>

@@ -533,19 +533,7 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2729,
-      "x": 466,
-      "y": 6170,
-      "zoom": 3
-    },
-    {
-      "frame": 2902,
-      "x": 466,
-      "y": 6170,
-      "zoom": 3
-    },
-    {
-      "frame": 2917,
+      "frame": 2656,
       "x": 447,
       "y": 6961,
       "zoom": 3,
@@ -553,13 +541,13 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2932,
+      "frame": 2686,
       "x": 447,
       "y": 6961,
       "zoom": 3
     },
     {
-      "frame": 2947,
+      "frame": 2741,
       "x": 1822,
       "y": 7028,
       "zoom": 0.94,
@@ -567,13 +555,13 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2976,
+      "frame": 2800,
       "x": 1822,
       "y": 7028,
       "zoom": 0.94
     },
     {
-      "frame": 2991,
+      "frame": 2859,
       "x": 2846,
       "y": 6999,
       "zoom": 3,
@@ -581,13 +569,13 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2992,
+      "frame": 2889,
       "x": 2846,
       "y": 6999,
       "zoom": 3
     },
     {
-      "frame": 3007,
+      "frame": 2917,
       "x": 3983,
       "y": 7003,
       "zoom": 3,
@@ -595,18 +583,10 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 3027,
+      "frame": 2947,
       "x": 3983,
       "y": 7003,
       "zoom": 3
-    },
-    {
-      "frame": 3042,
-      "x": 3973,
-      "y": 7798,
-      "zoom": 3,
-      "sfx": "audio/woosh-sound-effect.mp3",
-      "sfxVolume": 0.55
     },
     {
       "frame": 3073,
@@ -636,13 +616,6 @@
       "placeholder": "IMPLIED SPEAK GERMANY",
       "caption": "IMPLIED SPEAK GERMANY",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 22
-      },
       "_cx": 443,
       "_cy": 379
     },
@@ -793,13 +766,6 @@
       "placeholder": "SHOT DESERTION",
       "caption": "SHOT DESERTION",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 436
-      },
       "_cx": 4003,
       "_cy": 1200
     },
@@ -868,13 +834,6 @@
       "placeholder": "FIGHTING POTSDAMER PLATZ",
       "caption": "FIGHTING POTSDAMER PLATZ",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 580
-      },
       "_cx": 1680,
       "_cy": 1200
     },
@@ -943,13 +902,6 @@
       "placeholder": "AFTERNOON HITLER LEARNS ALLY",
       "caption": "AFTERNOON HITLER LEARNS ALLY",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 791
-      },
       "_cx": 460,
       "_cy": 2031
     },
@@ -1132,13 +1084,6 @@
       "placeholder": "HITLER DECIDES OWN BODY",
       "caption": "HITLER DECIDES OWN BODY",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1137
-      },
       "_cx": 4005,
       "_cy": 2893
     },
@@ -1207,13 +1152,6 @@
       "placeholder": "SMALL MAP ROOM BUNKER",
       "caption": "SMALL MAP ROOM BUNKER",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1368
-      },
       "_cx": 1628,
       "_cy": 2848
     },
@@ -1311,13 +1249,6 @@
       "placeholder": "EAT MODEST WEDDING BREAKFAST",
       "caption": "EAT MODEST WEDDING BREAKFAST",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1480
-      },
       "_cx": 461,
       "_cy": 3694
     },
@@ -1386,13 +1317,6 @@
       "placeholder": "GRAND ADMIRAL KARL NITZ",
       "caption": "GRAND ADMIRAL KARL NITZ",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1627
-      },
       "_cx": 2847,
       "_cy": 3667
     },
@@ -1565,13 +1489,6 @@
       "placeholder": "END TESTS POISON",
       "caption": "END TESTS POISON",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1928
-      },
       "_cx": 1663,
       "_cy": 4535
     },
@@ -1640,13 +1557,6 @@
       "placeholder": "HITLER LONGER TRUSTS ANYTHIN",
       "caption": "HITLER LONGER TRUSTS ANYTHIN",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2087
-      },
       "_cx": 454,
       "_cy": 5349
     },
@@ -1819,13 +1729,6 @@
       "placeholder": "NOTHING LEFT CHANCE",
       "caption": "NOTHING LEFT CHANCE",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2386
-      },
       "_cx": 3977,
       "_cy": 6125
     },
@@ -1894,13 +1797,6 @@
       "placeholder": "MORNING THIRTIETH APRIL",
       "caption": "MORNING THIRTIETH APRIL",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2494
-      },
       "_cx": 1672,
       "_cy": 6152
     },
@@ -1959,7 +1855,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2917,
+      "startFrame": 2656,
       "x": 197,
       "y": 6767,
       "width": 500,
@@ -1969,19 +1865,12 @@
       "placeholder": "RUN OUT AMMUNITION NIGHTFALL",
       "caption": "RUN OUT AMMUNITION NIGHTFALL",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2939
-      },
       "_cx": 447,
       "_cy": 6961
     },
     {
       "type": "label",
-      "startFrame": 2927,
+      "startFrame": 2666,
       "x": 197,
       "y": 6719,
       "text": "RUN OUT AMMUNITION NIGHTFALL",
@@ -1991,7 +1880,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2912,
+      "startFrame": 2651,
       "x1": 466,
       "y1": 6106,
       "x2": 447,
@@ -2000,7 +1889,7 @@
     },
     {
       "type": "flatmap",
-      "startFrame": 2947,
+      "startFrame": 2741,
       "x": 1362,
       "y": 6748,
       "width": 920,
@@ -2016,13 +1905,13 @@
           "name": "BERLIN",
           "lon": 13.4,
           "lat": 52.52,
-          "appearFrame": 2947
+          "appearFrame": 2741
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
           "lat": 51.16,
-          "appearFrame": 2957
+          "appearFrame": 2751
         }
       ],
       "routes": [
@@ -2036,7 +1925,7 @@
             51.16
           ],
           "color": "#c62828",
-          "startFrame": 2959,
+          "startFrame": 2753,
           "durationFrames": 35
         }
       ],
@@ -2044,7 +1933,7 @@
     },
     {
       "type": "label",
-      "startFrame": 2957,
+      "startFrame": 2751,
       "x": 1362,
       "y": 6700,
       "text": "TEN THOUSAND GERMAN SOLDIERS",
@@ -2054,7 +1943,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2942,
+      "startFrame": 2736,
       "x1": 447,
       "y1": 6897,
       "x2": 1822,
@@ -2063,7 +1952,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2991,
+      "startFrame": 2859,
       "x": 2596,
       "y": 6805,
       "width": 500,
@@ -2073,19 +1962,12 @@
       "placeholder": "ATTACKED SIDE",
       "caption": "ATTACKED SIDE",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 3013
-      },
       "_cx": 2846,
       "_cy": 6999
     },
     {
       "type": "label",
-      "startFrame": 3001,
+      "startFrame": 2869,
       "x": 2596,
       "y": 6757,
       "text": "ATTACKED SIDE",
@@ -2095,7 +1977,7 @@
     },
     {
       "type": "stamp",
-      "startFrame": 3015,
+      "startFrame": 2883,
       "x": 2806,
       "y": 7015,
       "label": "WAR DECLARED",
@@ -2105,7 +1987,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2986,
+      "startFrame": 2854,
       "x1": 1822,
       "y1": 6978,
       "x2": 2846,
@@ -2114,7 +1996,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 3007,
+      "startFrame": 2917,
       "x": 3733,
       "y": 6809,
       "width": 500,
@@ -2129,7 +2011,7 @@
     },
     {
       "type": "label",
-      "startFrame": 3017,
+      "startFrame": 2927,
       "x": 3733,
       "y": 6761,
       "text": "HITLER GIVES WEIDLING PERMISSION",
@@ -2139,52 +2021,11 @@
     },
     {
       "type": "yarn",
-      "startFrame": 3002,
+      "startFrame": 2912,
       "x1": 2846,
       "y1": 6935,
       "x2": 3983,
       "y2": 6939,
-      "sag": 75
-    },
-    {
-      "type": "polaroid",
-      "startFrame": 3042,
-      "x": 3723,
-      "y": 7604,
-      "width": 500,
-      "height": 360,
-      "tilt": 0.1,
-      "image": "images/hitlers-last-10-days/ch4-b37-six-morning-soviet.jpg",
-      "placeholder": "SIX MORNING SOVIET GUNS",
-      "caption": "SIX MORNING SOVIET GUNS",
-      "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 3064
-      },
-      "_cx": 3973,
-      "_cy": 7798
-    },
-    {
-      "type": "label",
-      "startFrame": 3052,
-      "x": 3723,
-      "y": 7556,
-      "text": "SIX MORNING SOVIET GUNS",
-      "variant": "blackPill",
-      "fontSize": 19,
-      "sfx": "audio/keyboard-typing-5997.mp3"
-    },
-    {
-      "type": "yarn",
-      "startFrame": 3037,
-      "x1": 3983,
-      "y1": 6939,
-      "x2": 3973,
-      "y2": 7734,
       "sag": 75
     }
   ],
@@ -4132,6 +3973,16 @@
       "dateLine": "29 APRIL 1945",
       "headline": "SIGNED AT FOUR IN THE MORNING",
       "subhead": "He dictates his last will and goes to bed."
+    },
+    {
+      "type": "stickman",
+      "startFrame": 2065,
+      "endFrame": 2179,
+      "layout": "lone",
+      "headline": "HE NO LONGER TRUSTS ANYTHING HIMMLER TOUCHED",
+      "mood": "ember",
+      "prop": "none",
+      "bgImage": "images/hitlers-last-10-days/ch4-b25-hitler-longer-trusts.jpg"
     },
     {
       "type": "splitContrast",

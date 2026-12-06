@@ -499,7 +499,7 @@
       "zoom": 3
     },
     {
-      "frame": 2732,
+      "frame": 2769,
       "x": 1652,
       "y": 6155,
       "zoom": 3,
@@ -507,13 +507,13 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2738,
+      "frame": 2774,
       "x": 1652,
       "y": 6155,
       "zoom": 3
     },
     {
-      "frame": 2753,
+      "frame": 2802,
       "x": 462,
       "y": 6152,
       "zoom": 3,
@@ -521,23 +521,9 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2785,
+      "frame": 2807,
       "x": 462,
       "y": 6152,
-      "zoom": 3
-    },
-    {
-      "frame": 2800,
-      "x": 491,
-      "y": 6952,
-      "zoom": 3,
-      "sfx": "audio/fast-whoosh-118248.mp3",
-      "sfxVolume": 0.55
-    },
-    {
-      "frame": 2821,
-      "x": 491,
-      "y": 6952,
       "zoom": 3
     },
     {
@@ -549,18 +535,38 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2895,
+      "frame": 2864,
       "x": 1827,
       "y": 7038,
       "zoom": 0.94
     },
     {
-      "frame": 2910,
+      "frame": 2879,
+      "x": 491,
+      "y": 6952,
+      "zoom": 3,
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "sfxVolume": 0.55
+    },
+    {
+      "frame": 2884,
+      "x": 491,
+      "y": 6952,
+      "zoom": 3
+    },
+    {
+      "frame": 3013,
       "x": 2856,
       "y": 6949,
       "zoom": 3,
       "sfx": "audio/woosh-sound-effect.mp3",
       "sfxVolume": 0.55
+    },
+    {
+      "frame": 3055,
+      "x": 2856,
+      "y": 6949,
+      "zoom": 3
     },
     {
       "frame": 3073,
@@ -590,13 +596,6 @@
       "placeholder": "TARGET BERLIN EIGHTY-TWO KIL",
       "caption": "TARGET BERLIN EIGHTY-TWO KIL",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 22
-      },
       "_cx": 444,
       "_cy": 426
     },
@@ -656,15 +655,15 @@
       "placeholder": "MARSHAL IVAN KONEV SWEEPS",
       "caption": "MARSHAL IVAN KONEV SWEEPS",
       "sfx": "audio/camera shot flash 4.wav",
+      "_cx": 2821,
+      "_cy": 398,
       "circle": {
-        "x": 130,
-        "y": 90,
+        "x": 141,
+        "y": 79,
         "w": 190,
         "h": 120,
         "startFrame": 69
-      },
-      "_cx": 2821,
-      "_cy": 398
+      }
     },
     {
       "type": "label",
@@ -727,15 +726,15 @@
       "placeholder": "MARSHAL KONSTANTIN ROKOSSOVS",
       "caption": "MARSHAL KONSTANTIN ROKOSSOVS",
       "sfx": "audio/Cam shutter 1.wav",
+      "_cx": 4009,
+      "_cy": 1248,
       "circle": {
-        "x": 130,
-        "y": 90,
+        "x": 154,
+        "y": 51,
         "w": 190,
         "h": 120,
         "startFrame": 105
-      },
-      "_cx": 4009,
-      "_cy": 1248
+      }
     },
     {
       "type": "label",
@@ -802,13 +801,6 @@
       "placeholder": "SEELOW HEIGHTS",
       "caption": "SEELOW HEIGHTS",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 649
-      },
       "_cx": 1630,
       "_cy": 1219
     },
@@ -866,47 +858,6 @@
       "sag": 75
     },
     {
-      "type": "polaroid",
-      "startFrame": 814,
-      "x": 240,
-      "y": 1870,
-      "width": 500,
-      "height": 360,
-      "tilt": -3.7,
-      "image": "images/hitlers-last-10-days/ch2-b9-turning-swamp.jpg",
-      "placeholder": "TURNING SWAMP",
-      "caption": "TURNING SWAMP",
-      "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 836
-      },
-      "_cx": 490,
-      "_cy": 2064
-    },
-    {
-      "type": "label",
-      "startFrame": 824,
-      "x": 240,
-      "y": 1822,
-      "text": "TURNING SWAMP",
-      "variant": "blackPill",
-      "fontSize": 19,
-      "sfx": "audio/keyboard-typing-5997.mp3"
-    },
-    {
-      "type": "yarn",
-      "startFrame": 809,
-      "x1": 463,
-      "y1": 1151,
-      "x2": 490,
-      "y2": 2000,
-      "sag": 75
-    },
-    {
       "type": "terrain3d",
       "startFrame": 865,
       "x": 1400,
@@ -929,9 +880,9 @@
     },
     {
       "type": "yarn",
-      "startFrame": 860,
-      "x1": 490,
-      "y1": 2000,
+      "startFrame": 882,
+      "x1": 463,
+      "y1": 1151,
       "x2": 1860,
       "y2": 2089,
       "sag": 75
@@ -948,13 +899,6 @@
       "placeholder": "FOUR DAYS HEIGHTS BURN",
       "caption": "FOUR DAYS HEIGHTS BURN",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1041
-      },
       "_cx": 2858,
       "_cy": 2048
     },
@@ -1033,13 +977,6 @@
       "placeholder": "ONE HUNDRED THOUSAND GERMANS",
       "caption": "ONE HUNDRED THOUSAND GERMANS",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1198
-      },
       "_cx": 3984,
       "_cy": 2847
     },
@@ -1108,13 +1045,6 @@
       "placeholder": "GERMANS LOSE TWELVE THOUSAND",
       "caption": "GERMANS LOSE TWELVE THOUSAND",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1408
-      },
       "_cx": 1622,
       "_cy": 2875
     },
@@ -1212,13 +1142,6 @@
       "placeholder": "NOTHING STANDS RED ARMY",
       "caption": "NOTHING STANDS RED ARMY",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1574
-      },
       "_cx": 448,
       "_cy": 3710
     },
@@ -1287,13 +1210,6 @@
       "placeholder": "ZHUKOV RACES CAPITAL",
       "caption": "ZHUKOV RACES CAPITAL",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1759
-      },
       "_cx": 2834,
       "_cy": 3668
     },
@@ -1362,13 +1278,6 @@
       "placeholder": "TWENTY-FIRST APRIL",
       "caption": "TWENTY-FIRST APRIL",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1875
-      },
       "_cx": 4004,
       "_cy": 4501
     },
@@ -1466,13 +1375,6 @@
       "placeholder": "HITLER ORDERS COUNTERATTACK ",
       "caption": "HITLER ORDERS COUNTERATTACK ",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2026
-      },
       "_cx": 1673,
       "_cy": 4512
     },
@@ -1551,13 +1453,6 @@
       "placeholder": "TROOPS",
       "caption": "TROOPS",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2249
-      },
       "_cx": 453,
       "_cy": 5316
     },
@@ -1626,15 +1521,15 @@
       "placeholder": "AFTERNOON CONFERENCE TWENTY-",
       "caption": "AFTERNOON CONFERENCE TWENTY-",
       "sfx": "audio/camera shot flash 2.wav",
+      "_cx": 2848,
+      "_cy": 5299,
       "circle": {
         "x": 130,
         "y": 90,
         "w": 190,
         "h": 120,
         "startFrame": 2371
-      },
-      "_cx": 2848,
-      "_cy": 5299
+      }
     },
     {
       "type": "label",
@@ -1798,7 +1693,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2732,
+      "startFrame": 2769,
       "x": 1402,
       "y": 5961,
       "width": 500,
@@ -1808,19 +1703,12 @@
       "placeholder": "WAR LOST",
       "caption": "WAR LOST",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2754
-      },
       "_cx": 1652,
       "_cy": 6155
     },
     {
       "type": "label",
-      "startFrame": 2742,
+      "startFrame": 2779,
       "x": 1402,
       "y": 5913,
       "text": "WAR LOST",
@@ -1830,7 +1718,7 @@
     },
     {
       "type": "stamp",
-      "startFrame": 2756,
+      "startFrame": 2793,
       "x": 1612,
       "y": 6171,
       "label": "WAR DECLARED",
@@ -1840,7 +1728,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2727,
+      "startFrame": 2764,
       "x1": 2830,
       "y1": 6059,
       "x2": 1652,
@@ -1849,7 +1737,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2753,
+      "startFrame": 2802,
       "x": 212,
       "y": 5958,
       "width": 500,
@@ -1864,7 +1752,7 @@
     },
     {
       "type": "label",
-      "startFrame": 2763,
+      "startFrame": 2812,
       "x": 212,
       "y": 5910,
       "text": "STAY BERLIN END",
@@ -1874,7 +1762,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2748,
+      "startFrame": 2797,
       "x1": 1652,
       "y1": 6091,
       "x2": 462,
@@ -1883,7 +1771,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2800,
+      "startFrame": 2879,
       "x": 241,
       "y": 6758,
       "width": 500,
@@ -1893,19 +1781,12 @@
       "placeholder": "SHOOT HIMSELF",
       "caption": "SHOOT HIMSELF",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2822
-      },
       "_cx": 491,
       "_cy": 6952
     },
     {
       "type": "label",
-      "startFrame": 2810,
+      "startFrame": 2889,
       "x": 241,
       "y": 6710,
       "text": "SHOOT HIMSELF",
@@ -1915,7 +1796,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2795,
+      "startFrame": 2874,
       "x1": 462,
       "y1": 6088,
       "x2": 491,
@@ -1978,7 +1859,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2831,
+      "startFrame": 2874,
       "x1": 491,
       "y1": 6888,
       "x2": 1827,
@@ -1987,7 +1868,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2910,
+      "startFrame": 3013,
       "x": 2606,
       "y": 6755,
       "width": 500,
@@ -2002,14 +1883,14 @@
         "y": 90,
         "w": 190,
         "h": 120,
-        "startFrame": 2932
+        "startFrame": 3035
       },
       "_cx": 2856,
       "_cy": 6949
     },
     {
       "type": "label",
-      "startFrame": 2920,
+      "startFrame": 3023,
       "x": 2606,
       "y": 6707,
       "text": "ANSWER PISTOL POISON TOGETHER",
@@ -2019,7 +1900,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2905,
+      "startFrame": 3008,
       "x1": 1827,
       "y1": 6988,
       "x2": 2856,
@@ -3783,64 +3664,14 @@
       "rightSub": "SWEEPS UP FROM THE SOUTH"
     },
     {
-      "type": "empireMap",
+      "type": "parallaxPainting",
       "startFrame": 490,
       "endFrame": 580,
-      "center": [
-        14.3,
-        52.5
-      ],
-      "scale": 900,
-      "yearLabel": "16 APRIL 1945",
-      "empireTitle": "THE ROAD TO BERLIN",
-      "statBadge": "ONE LAST WALL OF HIGH GROUND",
-      "highlights": [
-        {
-          "match": "Germany",
-          "color": "#c62828"
-        }
-      ],
-      "cities": [
-        {
-          "name": "SEELOW",
-          "lon": 14.38,
-          "lat": 52.53
-        },
-        {
-          "name": "BERLIN",
-          "lon": 13.4,
-          "lat": 52.52
-        },
-        {
-          "name": "ODER",
-          "lon": 14.5,
-          "lat": 52.4
-        }
-      ],
-      "arrows": [
-        {
-          "from": [
-            14.5,
-            52.4
-          ],
-          "to": [
-            14.38,
-            52.53
-          ],
-          "color": "#f7d002"
-        },
-        {
-          "from": [
-            14.38,
-            52.53
-          ],
-          "to": [
-            13.4,
-            52.52
-          ],
-          "color": "#c62828"
-        }
-      ]
+      "image": "images/hitlers-last-10-days/ch2-medieval-map-road-berlin.jpg",
+      "badgeText": "THE ROAD TO BERLIN",
+      "subBadgeText": "One last wall of high ground, 16 April 1945.",
+      "framed": false,
+      "cameraMove": "pushIn"
     },
     {
       "type": "tacticalBattle",
@@ -3898,6 +3729,15 @@
           "offset": 55
         }
       ]
+    },
+    {
+      "type": "stickman",
+      "startFrame": 814,
+      "endFrame": 889,
+      "layout": "march",
+      "headline": "THREE BELTS OF TRENCHES GUARD THE RIDGE",
+      "mood": "storm",
+      "bgImage": "images/hitlers-last-10-days/ch2-b9-turning-swamp.jpg"
     },
     {
       "type": "aiVideo",

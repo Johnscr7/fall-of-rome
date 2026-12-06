@@ -541,7 +541,7 @@
       "zoom": 3
     },
     {
-      "frame": 2835,
+      "frame": 2905,
       "x": 1861,
       "y": 7067,
       "zoom": 0.94,
@@ -549,13 +549,13 @@
       "sfxVolume": 0.55
     },
     {
-      "frame": 2873,
+      "frame": 2943,
       "x": 1861,
       "y": 7067,
       "zoom": 0.94
     },
     {
-      "frame": 2888,
+      "frame": 3010,
       "x": 2806,
       "y": 6949,
       "zoom": 3,
@@ -659,13 +659,6 @@
       "placeholder": "HITLER SACKS OFFICE ORDERS",
       "caption": "HITLER SACKS OFFICE ORDERS",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 97
-      },
       "_cx": 2817,
       "_cy": 443
     },
@@ -763,13 +756,6 @@
       "placeholder": "BERLIN DEFENCE AREA",
       "caption": "BERLIN DEFENCE AREA",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 188
-      },
       "_cx": 4024,
       "_cy": 1198
     },
@@ -838,13 +824,6 @@
       "placeholder": "PLUS FORTY THOUSAND OLD",
       "caption": "PLUS FORTY THOUSAND OLD",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 268
-      },
       "_cx": 1672,
       "_cy": 1260
     },
@@ -913,13 +892,6 @@
       "placeholder": "CENTRE CITY GUARDED",
       "caption": "CENTRE CITY GUARDED",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 468
-      },
       "_cx": 431,
       "_cy": 2053
     },
@@ -1017,13 +989,6 @@
       "placeholder": "TWENTY-FOURTH APRIL",
       "caption": "TWENTY-FOURTH APRIL",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1032
-      },
       "_cx": 2790,
       "_cy": 2034
     },
@@ -1092,13 +1057,6 @@
       "placeholder": "TWENTY-FIFTH RING SEALED",
       "caption": "TWENTY-FIFTH RING SEALED",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1184
-      },
       "_cx": 3981,
       "_cy": 2904
     },
@@ -1217,7 +1175,8 @@
         }
       ],
       "routes": [],
-      "sfx": "audio/whoosh.mp3"
+      "sfx": "audio/whoosh.mp3",
+      "image": "images/hitlers-last-10-days/ch3-medieval-map-germany-cut.jpg"
     },
     {
       "type": "label",
@@ -1324,13 +1283,6 @@
       "placeholder": "SOUTHEAST GERMAN NINTH ARMY",
       "caption": "SOUTHEAST GERMAN NINTH ARMY",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1744
-      },
       "_cx": 2857,
       "_cy": 3697
     },
@@ -1399,13 +1351,6 @@
       "placeholder": "TWENTY-FIVE THOUSAND MEN BRE",
       "caption": "TWENTY-FIVE THOUSAND MEN BRE",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1893
-      },
       "_cx": 3998,
       "_cy": 4529
     },
@@ -1470,7 +1415,8 @@
           "durationFrames": 35
         }
       ],
-      "sfx": "audio/transition-base-121422.mp3"
+      "sfx": "audio/transition-base-121422.mp3",
+      "callout": "25,000 MEN BREAK OUT"
     },
     {
       "type": "label",
@@ -1503,13 +1449,6 @@
       "placeholder": "REST DESTROYED",
       "caption": "REST DESTROYED",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2046
-      },
       "_cx": 1653,
       "_cy": 4530
     },
@@ -1594,13 +1533,6 @@
       "placeholder": "THIRTY-TWO KILOMETRES CAPITA",
       "caption": "THIRTY-TWO KILOMETRES CAPITA",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2220
-      },
       "_cx": 432,
       "_cy": 5362
     },
@@ -1679,13 +1611,6 @@
       "placeholder": "CITY ALONE",
       "caption": "CITY ALONE",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2374
-      },
       "_cx": 2823,
       "_cy": 5336
     },
@@ -1783,13 +1708,6 @@
       "placeholder": "BUNKER ALMOST CONTACT OUTSID",
       "caption": "BUNKER ALMOST CONTACT OUTSID",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2479
-      },
       "_cx": 4021,
       "_cy": 6145
     },
@@ -1858,13 +1776,6 @@
       "placeholder": "STAFF DEPENDS TELEPHONE LINE",
       "caption": "STAFF DEPENDS TELEPHONE LINE",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2641
-      },
       "_cx": 1655,
       "_cy": 6181
     },
@@ -1970,7 +1881,7 @@
     },
     {
       "type": "flatmap",
-      "startFrame": 2835,
+      "startFrame": 2905,
       "x": 1401,
       "y": 6787,
       "width": 920,
@@ -1986,13 +1897,13 @@
           "name": "BERLIN",
           "lon": 13.4,
           "lat": 52.52,
-          "appearFrame": 2835
+          "appearFrame": 2905
         },
         {
           "name": "GERMANY",
           "lon": 10.45,
           "lat": 51.16,
-          "appearFrame": 2845
+          "appearFrame": 2915
         }
       ],
       "routes": [
@@ -2006,15 +1917,16 @@
             51.16
           ],
           "color": "#c62828",
-          "startFrame": 2847,
+          "startFrame": 2917,
           "durationFrames": 35
         }
       ],
-      "sfx": "audio/woosh-sound-effect.mp3"
+      "sfx": "audio/woosh-sound-effect.mp3",
+      "callout": "28 APRIL 1945"
     },
     {
       "type": "label",
-      "startFrame": 2845,
+      "startFrame": 2915,
       "x": 1401,
       "y": 6739,
       "text": "OFFERED SURRENDER WESTERN ALLIES",
@@ -2024,7 +1936,7 @@
     },
     {
       "type": "stamp",
-      "startFrame": 2859,
+      "startFrame": 2929,
       "x": 1821,
       "y": 7097,
       "label": "DEFEATED",
@@ -2034,7 +1946,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2830,
+      "startFrame": 2900,
       "x1": 441,
       "y1": 6911,
       "x2": 1861,
@@ -2043,7 +1955,7 @@
     },
     {
       "type": "polaroid",
-      "startFrame": 2888,
+      "startFrame": 3010,
       "x": 2556,
       "y": 6755,
       "width": 500,
@@ -2053,19 +1965,12 @@
       "placeholder": "HIMMLER NEGOTIATING SWEDISH ",
       "caption": "HIMMLER NEGOTIATING SWEDISH ",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2910
-      },
       "_cx": 2806,
       "_cy": 6949
     },
     {
       "type": "label",
-      "startFrame": 2898,
+      "startFrame": 3020,
       "x": 2556,
       "y": 6707,
       "text": "HIMMLER NEGOTIATING SWEDISH",
@@ -2075,7 +1980,7 @@
     },
     {
       "type": "yarn",
-      "startFrame": 2883,
+      "startFrame": 3005,
       "x1": 1861,
       "y1": 7017,
       "x2": 2806,
@@ -3899,59 +3804,14 @@
       "routes": []
     },
     {
-      "type": "empireMap",
+      "type": "parallaxPainting",
       "startFrame": 1009,
       "endFrame": 1099,
-      "center": [
-        13.4,
-        52.52
-      ],
-      "scale": 900,
-      "yearLabel": "24 APRIL 1945",
-      "empireTitle": "THE PINCERS CLOSE",
-      "statBadge": "THE RING IS SEALED",
-      "highlights": [
-        {
-          "match": "Germany",
-          "color": "#c62828"
-        }
-      ],
-      "cities": [
-        {
-          "name": "BERLIN",
-          "lon": 13.4,
-          "lat": 52.52
-        },
-        {
-          "name": "TORGAU",
-          "lon": 13,
-          "lat": 51.56
-        }
-      ],
-      "arrows": [
-        {
-          "from": [
-            14.5,
-            52.4
-          ],
-          "to": [
-            13.4,
-            52.52
-          ],
-          "color": "#c62828"
-        },
-        {
-          "from": [
-            13,
-            51
-          ],
-          "to": [
-            13.4,
-            52.52
-          ],
-          "color": "#f7d002"
-        }
-      ]
+      "image": "images/hitlers-last-10-days/ch3-medieval-map-pincers.jpg",
+      "badgeText": "THE PINCERS CLOSE",
+      "subBadgeText": "Soviet pincers close around Berlin, 24 April 1945.",
+      "framed": false,
+      "cameraMove": "pushIn"
     },
     {
       "type": "parallaxPainting",
@@ -4045,6 +3905,16 @@
       "title": "THIRTY-TWO KILOMETRES FROM THE CAPITAL",
       "subtitle": "Wenck is halted at Lake Schwielow",
       "image": "images/hitlers-last-10-days/ch3-b25-thirty-two-kilometre.jpg"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 2198,
+      "endFrame": 2285,
+      "layout": "march",
+      "headline": "WENCK HALTED — 32 KM FROM BERLIN",
+      "mood": "storm",
+      "prop": "flag",
+      "bgImage": "images/hitlers-last-10-days/ch3-b25-thirty-two-kilometre.jpg"
     },
     {
       "type": "fullBleed",

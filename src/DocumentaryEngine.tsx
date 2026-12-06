@@ -71,6 +71,8 @@ export interface DocumentaryItem {
   video?: string;
   placeholder?: string;
   caption?: string;
+  /** Optional gold evidence callout shown on flatmap cards. */
+  callout?: string;
   circle?: { x: number; y: number; w: number; h: number; startFrame: number };
   text?: string;
   variant?: string;
@@ -356,6 +358,8 @@ export const DocumentaryEngine: React.FC<{ episode: EpisodeData }> = ({ episode 
                       }))}
                     highlights={[{ match: 'Germany', color: '#c62828' }]}
                     startFrame={sf}
+                    image={item.image}
+                    callout={item.callout}
                   />
                 </ThreeDCardFrame>
               );

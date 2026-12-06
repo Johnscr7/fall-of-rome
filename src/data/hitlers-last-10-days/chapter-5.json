@@ -592,13 +592,6 @@
       "placeholder": "EVENING SOVIET SOLDIERS FIGH",
       "caption": "EVENING SOVIET SOLDIERS FIGH",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 22
-      },
       "_cx": 432,
       "_cy": 401
     },
@@ -664,13 +657,6 @@
       "placeholder": "AFTERNOON BUNKER ADOLF HITLE",
       "caption": "AFTERNOON BUNKER ADOLF HITLE",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 353
-      },
       "_cx": 2806,
       "_cy": 411
     },
@@ -778,13 +764,6 @@
       "placeholder": "GUNSHOT",
       "caption": "GUNSHOT",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 486
-      },
       "_cx": 3998,
       "_cy": 1221
     },
@@ -853,13 +832,6 @@
       "placeholder": "BODIES CARRIED UP CHANCELLER",
       "caption": "BODIES CARRIED UP CHANCELLER",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 539
-      },
       "_cx": 1667,
       "_cy": 1206
     },
@@ -928,13 +900,6 @@
       "placeholder": "NEXT DAY GERMAN RADIO",
       "caption": "NEXT DAY GERMAN RADIO",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 715
-      },
       "_cx": 441,
       "_cy": 2042
     },
@@ -1042,13 +1007,6 @@
       "placeholder": "SOVIETS DEMAND UNCONDITIONAL",
       "caption": "SOVIETS DEMAND UNCONDITIONAL",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 941
-      },
       "_cx": 2793,
       "_cy": 2029
     },
@@ -1211,13 +1169,6 @@
       "placeholder": "EARLY HOURS SECOND",
       "caption": "EARLY HOURS SECOND",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1250
-      },
       "_cx": 1675,
       "_cy": 2888
     },
@@ -1315,13 +1266,6 @@
       "placeholder": "KILLED CAPTURED",
       "caption": "KILLED CAPTURED",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1454
-      },
       "_cx": 465,
       "_cy": 3677
     },
@@ -1475,13 +1419,6 @@
       "placeholder": "RE-ENACTMENT VICTORY REAL",
       "caption": "RE-ENACTMENT VICTORY REAL",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1865
-      },
       "_cx": 4032,
       "_cy": 4529
     },
@@ -1556,7 +1493,8 @@
           "durationFrames": 35
         }
       ],
-      "sfx": "audio/fast-whoosh-118248.mp3"
+      "sfx": "audio/fast-whoosh-118248.mp3",
+      "callout": "81,116 SOVIET DEAD"
     },
     {
       "type": "label",
@@ -1589,13 +1527,6 @@
       "placeholder": "OPERATION COST SOVIETS EIGHT",
       "caption": "OPERATION COST SOVIETS EIGHT",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1983
-      },
       "_cx": 1679,
       "_cy": 4533
     },
@@ -1664,13 +1595,6 @@
       "placeholder": "GERMAN DEAD COUNTED NINETY-T",
       "caption": "GERMAN DEAD COUNTED NINETY-T",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2237
-      },
       "_cx": 431,
       "_cy": 5323
     },
@@ -1813,13 +1737,6 @@
       "placeholder": "TEN DAYS EARLIER MAN",
       "caption": "TEN DAYS EARLIER MAN",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2755
-      },
       "_cx": 3995,
       "_cy": 6157
     },
@@ -1888,13 +1805,6 @@
       "placeholder": "WENT BACK DOWN",
       "caption": "WENT BACK DOWN",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2907
-      },
       "_cx": 1620,
       "_cy": 6161
     },
@@ -1963,13 +1873,6 @@
       "placeholder": "EMPIRE BUILT TWELVE YEARS",
       "caption": "EMPIRE BUILT TWELVE YEARS",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2994
-      },
       "_cx": 491,
       "_cy": 6951
     },
@@ -3763,6 +3666,18 @@
       "leftSub": "WALKS TO THE SOVIET LINES TO ASK FOR TERMS",
       "rightTitle": "THE SOVIETS",
       "rightSub": "DEMAND UNCONDITIONAL SURRENDER"
+    },
+    {
+      "type": "stickman",
+      "startFrame": 919,
+      "endFrame": 1016,
+      "layout": "duel",
+      "headline": "THE SOVIETS DEMAND UNCONDITIONAL SURRENDER",
+      "mood": "storm",
+      "prop": "sword",
+      "leftLabel": "KREBS",
+      "rightLabel": "THE SOVIETS",
+      "bgImage": "images/hitlers-last-10-days/ch5-b11-soviets-demand-uncon.jpg"
     },
     {
       "type": "parallaxPainting",

@@ -616,13 +616,6 @@
       "placeholder": "FIFTY FEET BERLIN CONCRETE",
       "caption": "FIFTY FEET BERLIN CONCRETE",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 22
-      },
       "_cx": 481,
       "_cy": 430
     },
@@ -682,13 +675,6 @@
       "placeholder": "MAN FIFTY-SIX SITS TABLE",
       "caption": "MAN FIFTY-SIX SITS TABLE",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 188
-      },
       "_cx": 2808,
       "_cy": 419
     },
@@ -786,13 +772,6 @@
       "placeholder": "TWENTIETH APRIL 1945",
       "caption": "TWENTIETH APRIL 1945",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 372
-      },
       "_cx": 4025,
       "_cy": 1246
     },
@@ -873,13 +852,6 @@
       "placeholder": "LIVED SHELTER SIXTEENTH JANU",
       "caption": "LIVED SHELTER SIXTEENTH JANU",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 480
-      },
       "_cx": 1630,
       "_cy": 1221
     },
@@ -948,13 +920,6 @@
       "placeholder": "LAST LOYAL",
       "caption": "LAST LOYAL",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 683
-      },
       "_cx": 442,
       "_cy": 2052
     },
@@ -1053,8 +1018,8 @@
       "caption": "JOSEPH GOEBBELS",
       "sfx": "audio/camera shot flash 4.wav",
       "circle": {
-        "x": 130,
-        "y": 90,
+        "x": 141,
+        "y": 122,
         "w": 190,
         "h": 120,
         "startFrame": 785
@@ -1202,13 +1167,6 @@
       "placeholder": "RUINED GARDEN REICH CHANCELL",
       "caption": "RUINED GARDEN REICH CHANCELL",
       "sfx": "audio/Cam shutter 1.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1015
-      },
       "_cx": 1651,
       "_cy": 2855
     },
@@ -1306,13 +1264,6 @@
       "placeholder": "BARELY FOURTEEN",
       "caption": "BARELY FOURTEEN",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1226
-      },
       "_cx": 430,
       "_cy": 3712
     },
@@ -1486,13 +1437,6 @@
       "placeholder": "GUNS STOP TWELVE DAYS",
       "caption": "GUNS STOP TWELVE DAYS",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1560
-      },
       "_cx": 3990,
       "_cy": 4504
     },
@@ -1590,13 +1534,6 @@
       "placeholder": "MAN BUNKER DEAD",
       "caption": "MAN BUNKER DEAD",
       "sfx": "audio/camera shot flash 4.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 1671
-      },
       "_cx": 1673,
       "_cy": 4478
     },
@@ -2021,13 +1958,6 @@
       "placeholder": "FORTY-ONE THOUSAND SIX HUNDR",
       "caption": "FORTY-ONE THOUSAND SIX HUNDR",
       "sfx": "audio/camera shot flash 2.wav",
-      "circle": {
-        "x": 130,
-        "y": 90,
-        "w": 190,
-        "h": 120,
-        "startFrame": 2662
-      },
       "_cx": 442,
       "_cy": 6989
     },
@@ -4072,52 +4002,14 @@
       "bgImage": "images/hitlers-last-10-days/ch1-b32-six-thousand-two.jpg"
     },
     {
-      "type": "empireMap",
+      "type": "parallaxPainting",
       "startFrame": 2186,
       "endFrame": 2276,
-      "center": [
-        19,
-        54
-      ],
-      "scale": 900,
-      "yearLabel": "APRIL 1945",
-      "empireTitle": "KÖNIGSBERG FALLS",
-      "statBadge": "ROKOSSOVSKY MOVES WEST",
-      "highlights": [
-        {
-          "match": "Germany",
-          "color": "#c62828"
-        },
-        {
-          "match": "Poland",
-          "color": "#f7d002"
-        }
-      ],
-      "cities": [
-        {
-          "name": "KÖNIGSBERG",
-          "lon": 20.5,
-          "lat": 54.7
-        },
-        {
-          "name": "BERLIN",
-          "lon": 13.4,
-          "lat": 52.52
-        }
-      ],
-      "arrows": [
-        {
-          "from": [
-            20.5,
-            54.7
-          ],
-          "to": [
-            14.5,
-            52.4
-          ],
-          "color": "#f7d002"
-        }
-      ]
+      "image": "images/hitlers-last-10-days/ch1-medieval-map-konigsberg.jpg",
+      "badgeText": "KÖNIGSBERG FALLS",
+      "subBadgeText": "Rokossovsky moves west, April 1945.",
+      "framed": false,
+      "cameraMove": "pushIn"
     },
     {
       "type": "voxPaper",

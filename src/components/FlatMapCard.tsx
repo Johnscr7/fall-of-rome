@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react';
-import { interpolate, useCurrentFrame } from 'remotion';
+import { interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
-import countries110m from 'world-atlas/countries-110m.json';
+import countries50m from 'world-atlas/countries-50m.json';
 import { FONTS } from './EvidenceKit';
 
 export interface FlatMapCity {
@@ -39,6 +39,11 @@ export const FlatMapCard: React.FC<{
   routes?: FlatMapRoute[];
   highlights?: FlatMapHighlight[];
   startFrame?: number;
+  /** When set, the card shows this image instead of the rendered digital map
+   * (used for the hand-drawn parchment map cards). */
+  image?: string;
+  /** Optional gold evidence callout pill, bottom-left of the card. */
+  callout?: string;
 }> = ({
   width,
   height,
@@ -48,13 +53,15 @@ export const FlatMapCard: React.FC<{
   routes = [],
   highlights = [{ match: 'Germany', color: '#c62828' }],
   startFrame = 0,
+  image,
+  callout,
 }) => {
   const frame = useCurrentFrame();
 
   const { landPaths, projCities, projRoutes } = useMemo(() => {
     const proj = geoNaturalEarth1().center(center).scale(scale).translate([width / 2, height / 2]);
     const pathGen = geoPath(proj);
-    const topo = countries110m as unknown as Parameters<typeof feature>[0] & {
+    const topo = countries50m as unknown as Parameters<typeof feature>[0] & {
       objects: { countries: Parameters<typeof feature>[1] };
     };
     const countries = feature(topo, topo.objects.countries) as unknown as {
@@ -94,7 +101,30 @@ export const FlatMapCard: React.FC<{
 
   if (frame < startFrame) return null;
 
+  const calloutPill = callout ? (
+    <div
+      style={{
+        position: 'absolute', left: 16, bottom: 16, zIndex: 2,
+        background: 'rgba(18,22,29,0.92)', border: '1.5px solid #f5c542',
+        color: '#f5c542', fontFamily: FONTS.mono, fontWeight: 700, fontSize: 15,
+        padding: '6px 12px', borderRadius: 4, letterSpacing: '0.04em',
+      }}
+    >
+      {callout}
+    </div>
+  ) : null;
+
+  if (image) {
+    return (
+      <div style={{ position: 'relative', width, height }}>
+        <img src={staticFile(image)} alt="" style={{ width, height, objectFit: 'cover', display: 'block' }} />
+        {calloutPill}
+      </div>
+    );
+  }
+
   return (
+    <div style={{ position: 'relative', width, height }}>
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
       <rect width={width} height={height} fill="#12161d" />
       <g style={{ filter: 'drop-shadow(0px 6px 10px rgba(0,0,0,0.65))' }}>
@@ -161,5 +191,7 @@ export const FlatMapCard: React.FC<{
         );
       })}
     </svg>
+    {calloutPill}
+    </div>
   );
 };
