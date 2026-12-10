@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "name": "Historical documentary reference profile",
+  "hook": {
+    "durationSeconds": 5,
+    "structure": ["immediate visual question", "specific historical detail", "stakes tease"]
+  },
+  "pacing": {
+    "visualBeatSeconds": [1.5, 3],
+    "chapterSeconds": 120,
+    "maxStaticHoldSeconds": 2.5
+  },
+  "script": {
+    "structure": ["cold open", "context", "escalation", "turning point", "consequences", "closing insight"],
+    "tone": ["precise", "cinematic", "evidence-led", "spoken-language"]
+  },
+  "visuals": {
+    "voxMaximumShare": 0.15,
+    "mapPalette": {
+      "paper": "#e6d7b8",
+      "ink": "#1f1812",
+      "crimson": "#8b1e1e",
+      "gold": "#c89b3c"
+    },
+    "formats": {
+      "balanced": ["mapHud", "paintingChart", "empireMap", "tacticalBattle", "newspaper", "splitContrast", "fullBleed"],
+      "campaign": ["tacticalBattle", "empireMap", "mapHud", "paintingChart", "fullBleed"],
+      "portrait": ["parallaxPainting", "splitContrast", "newspaper", "fullBleed"],
+      "systems": ["paintingChart", "mapHud", "voxPaper", "empireMap", "splitContrast"],
+      "cinematic": ["fullBleed", "parallaxPainting", "splitContrast", "empireMap"]
+    },
+    "niches": {
+      "general": ["mapHud", "paintingChart", "empireMap", "tacticalBattle", "splitContrast", "newspaper", "fullBleed", "parallaxPainting"],
+      "military": ["tacticalBattle", "empireMap", "mapHud", "parallaxPainting", "fullBleed"],
+      "geopolitical": ["empireMap", "mapHud", "tacticalBattle", "paintingChart", "parallaxPainting", "fullBleed"],
+      "biography": ["parallaxPainting", "splitContrast", "newspaper", "fullBleed", "mapHud"],
+      "political": ["newspaper", "splitContrast", "parallaxPainting", "mapHud", "fullBleed"],
+      "economy": ["paintingChart", "mapHud", "voxPaper", "empireMap", "splitContrast", "fullBleed"]
+    }
+  },
+  "titleThumbnailPatterns": {
+    "titles": ["specific event or person", "clear historical tension", "short, factual phrasing"],
+    "thumbnails": ["one dominant subject", "high-contrast crimson or antique-gold marker", "few or no words"]
+  }
+}

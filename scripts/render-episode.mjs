@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { ensureDir, ROOT_DIR, runCmd, slugify } from './lib/env.mjs';
+import { assertEpisodeAssetsLicensed } from './lib/asset-licenses.mjs';
 
 function spawnLive(command, args) {
   return new Promise((resolve, reject) => {
@@ -59,6 +60,10 @@ export async function renderEpisode({
   const chapterJsonFiles = getChapterFiles(episodeDataDir, onlyChapter);
   if (!chapterJsonFiles.length) {
     throw new Error(`No chapter JSON files found in ${episodeDataDir}`);
+  }
+
+  for (const chapterJsonPath of chapterJsonFiles) {
+    assertEpisodeAssetsLicensed(JSON.parse(fs.readFileSync(chapterJsonPath, 'utf8')));
   }
 
   const outEpisodeDir = path.join(ROOT_DIR, 'out', episodeSlug);

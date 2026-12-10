@@ -1,13 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { fetchBrollClip } from './fetch-broll.mjs';
-import { fetchImageForQuery } from './fetch-images.mjs';
 import { generateChapterAudio } from './generate-audio.mjs';
-import { ensureDir, loadEnv, ROOT_DIR, slugify } from './lib/env.mjs';
+import { ensureDir, ROOT_DIR, slugify } from './lib/env.mjs';
 import { buildSfxCatalog } from './lib/sfx-catalog.mjs';
 import { createEpisodePlan } from './lib/topic-planner.mjs';
-
-loadEnv();
+import { normalizeNiche, routeChapterScenes } from './lib/scene-router.mjs';
 
 // Serpentine non-overlapping evidence-board cluster anchors on the 5000x3400 canvas
 const CLUSTER_ANCHORS = [
@@ -87,9 +84,10 @@ function compileChapterJson({
   chapterPlan,
   totalChapters,
   audioResult,
-  mediaAssets,
   sfxCatalog,
   fps = 30,
+  format = 'balanced',
+  niche = 'general',
 }) {
   const { beats } = chapterPlan;
   const durationSeconds = audioResult.durationSeconds;
@@ -98,10 +96,12 @@ function compileChapterJson({
 
   const items = [];
   const keyframes = [];
+  const sceneCandidates = [];
 
   for (let b = 0; b < beats.length; b++) {
     const beat = beats[b];
     const startFrame = msToFrame(beatStartsMs[b], fps);
+    sceneCandidates.push({ text: beat.narration, startFrame });
     const nextStartFrame =
       b + 1 < beats.length ? msToFrame(beatStartsMs[b + 1], fps) : Math.max(startFrame + 60, totalFrames - 36);
     const beatSpan = Math.max(45, nextStartFrame - startFrame);
@@ -161,7 +161,6 @@ function compileChapterJson({
       });
     }
 
-    const media = mediaAssets[b] || {};
     const tilt = b % 2 === 0 ? -1.8 : 2.1;
 
     if (hasMap) {
@@ -193,7 +192,7 @@ function compileChapterJson({
         sfx: sfxCatalog.pick('whoosh'),
       });
     } else {
-      // Polaroid (with downloaded Wikimedia image or yt-dlp B-roll video, falling back gracefully to styled archive card)
+      // Use a code-rendered archive card until a verified local asset is assigned.
       items.push({
         type: 'polaroid',
         startFrame,
@@ -202,11 +201,9 @@ function compileChapterJson({
         width: hasCard ? 520 : 600,
         height: hasCard ? 340 : 380,
         tilt,
-        image: media.image || undefined,
-        video: media.video || undefined,
         placeholder: beat.title || 'ARCHIVE EVIDENCE',
         caption: beat.caption || beat.title,
-        sfx: media.image || media.video ? sfxCatalog.pick('shutter') : sfxCatalog.pick('whoosh'),
+        sfx: sfxCatalog.pick('whoosh'),
         circle:
           b % 3 === 0
             ? {
@@ -324,9 +321,11 @@ function compileChapterJson({
     hasVoiceover: true,
     voiceoverPath: audioResult.voiceoverFile,
     musicPath: audioResult.musicFile,
-    musicVolume: 0.95, // already sidechain-ducked by ffmpeg
+    musicVolume: 0.28,
     keyframes: cleanKeyframes,
     items,
+    scenes: routeChapterScenes({ beats: sceneCandidates, durationFrames: totalFrames, fps, format, niche }),
+    niche,
     captions: audioResult.captions,
   };
 }
@@ -334,24 +333,22 @@ function compileChapterJson({
 export async function createEpisode({
   topic,
   targetMinutes = 8,
-  voice,
-  provider = 'auto',
-  useAiImages = false,
-  enableBroll = false,
+  voice = 'bm_george',
+  format = 'balanced',
+  niche = 'general',
   customPlanPath,
 }) {
+  const selectedNiche = normalizeNiche(niche);
   const episodeSlug = slugify(topic);
   const dataDir = path.join(ROOT_DIR, 'src', 'data', episodeSlug);
-  const imgDir = path.join(ROOT_DIR, 'public', 'images', episodeSlug);
   ensureDir(dataDir);
-  ensureDir(imgDir);
 
   console.log(`\n[1/4] Planning ${targetMinutes}-minute documentary for: "${topic}"`);
   const plan = await createEpisodePlan({ topic, targetMinutes, customPlanPath });
   const totalChapters = plan.chapters.length;
   console.log(`      -> Planned ${totalChapters} chapter(s) (~2 min each)`);
 
-  console.log(`[2/4] Scanning public/audio/ SFX catalog...`);
+  console.log(`[2/4] Scanning verified public/audio/ SFX catalog...`);
   const sfxCatalog = await buildSfxCatalog();
 
   const chapterFiles = [];
@@ -367,51 +364,22 @@ export async function createEpisode({
     const audioResult = await generateChapterAudio({
       text: fullNarration,
       outDir: audioOutDir,
-      provider,
       voice,
-      bgMusicPath: path.join(ROOT_DIR, 'public', sfxCatalog.bgMusicFile),
     });
     console.log(
       `      -> ${audioResult.durationSeconds}s (${audioResult.wordCount} words via ${audioResult.provider})`
     );
 
-    console.log(`      Fetching chapter ${chNum} historical images...`);
-    const mediaAssets = [];
-    const usedUrls = new Set();
-    for (let b = 0; b < chPlan.beats.length; b++) {
-      const beat = chPlan.beats[b];
-      let image = null;
-      let video = null;
-
-      if ((beat.brollQuery || beat.brollUrl) && (enableBroll || beat.brollUrl || beat.brollQuery)) {
-        video = await fetchBrollClip({
-          query: beat.brollQuery,
-          url: beat.brollUrl,
-          episodeSlug,
-          clipSlug: `ch${chNum}-b${b + 1}`,
-        });
-      }
-
-      if (!video && !beat.map && beat.imageQuery) {
-        image = await fetchImageForQuery({
-          query: beat.imageQuery,
-          outDir: imgDir,
-          fileSlug: `ch${chNum}-b${b + 1}-${slugify(beat.imageQuery).slice(0, 28)}`,
-          useAiFallback: useAiImages,
-          usedUrls,
-        });
-      }
-
-      mediaAssets.push({ image, video });
-    }
+    console.log(`      Building code-first historical visuals; media downloads require verified file IDs.`);
 
     const chapterJson = compileChapterJson({
       episodeSlug,
       chapterPlan: chPlan,
       totalChapters,
       audioResult,
-      mediaAssets,
       sfxCatalog,
+      format,
+      niche: selectedNiche,
     });
 
     const chapterPath = path.join(dataDir, `chapter-${chNum}.json`);
@@ -424,11 +392,37 @@ export async function createEpisode({
     topic,
     title: plan.title || topic,
     episodeSlug,
+    format,
+    niche: selectedNiche,
     createdAt: new Date().toISOString(),
     totalChapters,
     totalDurationSeconds: Number(totalRuntimeSec.toFixed(2)),
     chapters: chapterFiles,
+    storyboard: `src/data/${episodeSlug}/storyboard.json`,
   };
+  const storyboard = {
+    version: 1,
+    slug: episodeSlug,
+    title: manifest.title,
+    format,
+    niche: selectedNiche,
+    reviewRequired: true,
+    chapters: chapterFiles.map((file, index) => {
+      const chapter = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, file), 'utf8'));
+      return {
+        chapter: index + 1,
+        title: chapter.title,
+        durationSeconds: chapter.durationSeconds,
+        scenes: (chapter.scenes || []).map((scene) => ({
+          type: scene.type,
+          startSeconds: Number((scene.startFrame / chapter.fps).toFixed(2)),
+          durationSeconds: Number(((scene.endFrame - scene.startFrame) / chapter.fps).toFixed(2)),
+          title: scene.title || scene.headline || scene.empireTitle || scene.quote || scene.leftTitle || '',
+        })),
+      };
+    }),
+  };
+  fs.writeFileSync(path.join(dataDir, 'storyboard.json'), JSON.stringify(storyboard, null, 2), 'utf8');
   const manifestPath = path.join(dataDir, 'manifest.json');
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2), 'utf8');
 
@@ -451,15 +445,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(im
 
   const topic = getArg('--topic');
   const minutes = Number(getArg('--minutes') || 8);
-  const voice = getArg('--voice');
-  const provider = getArg('--provider') || 'auto';
-  const useAiImages = hasFlag('--ai-images');
-  const enableBroll = hasFlag('--broll');
+  const voice = getArg('--voice') || 'bm_george';
+  const format = getArg('--format') || 'balanced';
+  const niche = getArg('--niche') || 'general';
   const customPlanPath = getArg('--plan');
 
   if (!topic && !customPlanPath) {
     console.error(
-      'Usage: node scripts/create-episode.mjs --topic "The Rise and Fall of Constantinople" [--minutes 8] [--voice en-US-AndrewNeural] [--provider auto|edge|elevenlabs|openai] [--ai-images] [--broll] [--plan path/to/plan.json]'
+      'Usage: node scripts/create-episode.mjs --topic "The Rise and Fall of Constantinople" [--minutes 8] [--voice bm_george] [--format balanced|campaign|portrait|systems|cinematic] [--niche general|military|geopolitical|biography|political|economy] [--plan path/to/plan.json]'
     );
     process.exit(1);
   }
@@ -469,9 +462,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(im
     topic: finalTopic,
     targetMinutes: minutes,
     voice,
-    provider,
-    useAiImages,
-    enableBroll,
+    format,
+    niche,
     customPlanPath: customPlanPath ? path.resolve(customPlanPath) : undefined,
   }).catch((err) => {
     console.error(err);

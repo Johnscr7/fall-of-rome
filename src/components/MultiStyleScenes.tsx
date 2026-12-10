@@ -3,7 +3,7 @@ import React from 'react';
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Video } from '@remotion/media';
 import { COLORS, FONTS } from './EvidenceKit';
-import { ArtifactPedestal3D, ArtifactVariant, GlobeArc, GlobeArcs3D, GlobeCity, LowPolyTerrain3D, TerrainPalette } from './ThreeDScenes';
+import { GlobeArc, GlobeArcs3D, GlobeCity, LowPolyTerrain3D, TerrainPalette } from './ThreeDScenes';
 
 export type FullscreenScene =
   | VoxCollageProps
@@ -12,7 +12,7 @@ export type FullscreenScene =
   | { type: 'fullBleed'; startFrame: number; endFrame: number; image?: string; quote: string; label?: string }
   | { type: 'aiVideo'; startFrame: number; endFrame: number; video?: string; fallbackImage?: string; headline?: string; kicker?: string }
   | { type: 'splitContrast'; startFrame: number; endFrame: number; leftImage?: string; rightImage?: string; leftLabel: string; rightLabel: string }
-  | { type: 'fullscreen3d'; startFrame: number; endFrame: number; mode: 'globe' | 'terrain' | 'artifact'; title?: string; focusLon?: number; focusLat?: number; cities?: GlobeCity[]; arcs?: GlobeArc[]; palette?: TerrainPalette; variant?: ArtifactVariant };
+  | { type: 'fullscreen3d'; startFrame: number; endFrame: number; mode: 'globe' | 'terrain'; title?: string; focusLon?: number; focusLat?: number; cities?: GlobeCity[]; arcs?: GlobeArc[]; palette?: TerrainPalette };
 
 export const MultiStyleSceneLayer: React.FC<{ scene: FullscreenScene }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -126,9 +126,6 @@ export const MultiStyleSceneLayer: React.FC<{ scene: FullscreenScene }> = ({ sce
       )}
       {scene.mode === 'terrain' && (
         <LowPolyTerrain3D width={width} height={height} palette={scene.palette} startFrame={scene.startFrame} />
-      )}
-      {scene.mode === 'artifact' && (
-        <ArtifactPedestal3D width={width} height={height} variant={scene.variant} startFrame={scene.startFrame} />
       )}
       {scene.title && (
         <div style={{ position: 'absolute', top: 64, left: 72, background: 'rgba(14,11,9,0.86)', borderLeft: `5px solid ${COLORS.crimson}`, color: '#eae2cf', fontFamily: FONTS.mono, fontWeight: 700, fontSize: 22, padding: '10px 18px', letterSpacing: '0.08em' }}>

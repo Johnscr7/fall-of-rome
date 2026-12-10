@@ -51,18 +51,9 @@ export function detectTopicProfile(topic, fullScript) {
     terrainPalette = 'desert';
   }
 
-  let defaultArtifact = 'monolith';
-  if (/\b(nuclear|atomic|atom|uranium|plutonium|manhattan|chernobyl|radiation|reactor|bomb)\b/.test(combined)) {
-    defaultArtifact = 'atom';
-  } else if (/\b(space|moon|apollo|rocket|orbit|nasa|sputnik|missile|saturn)\b/.test(combined)) {
-    defaultArtifact = 'rocket';
-  } else if (/\b(king|queen|emperor|empire|crown|throne|rome|roman|dynasty|monarch|czar)\b/.test(combined)) {
-    defaultArtifact = 'crown';
-  }
-
   const allPlaces = detectPlaces(combined);
   const defaultFocus = allPlaces[0] || { name: 'EUROPE', lon: 15, lat: 45 };
-  return { terrainPalette, defaultArtifact, defaultFocus, allPlaces };
+  return { terrainPalette, defaultFocus, allPlaces };
 }
 
 export function directSentenceBeat(sentence, beatIndex, profile, prevType) {
@@ -76,7 +67,6 @@ export function directSentenceBeat(sentence, beatIndex, profile, prevType) {
     /\b(globe|world|continent|atlantic|pacific|europe|asia)\b/.test(lower);
 
   const isTerrainIntent = /\b(mountain|ridge|alps|valley|river|ocean|sea|desert|island|trench|frontline|battlefield|beach)\b/.test(lower);
-  const isArtifactIntent = /\b(crown|throne|bomb|reactor|rocket|weapon|machine|engine|train|ship|gold|coin|artifact|core|missile)\b/.test(lower);
   const isCardIntent = (sentence.match(/,/g) || []).length >= 2 || /\b(because|reasons|inside|plan|system|three|steps|factors)\b/.test(lower);
 
   let mode = 'polaroid';
@@ -88,10 +78,7 @@ export function directSentenceBeat(sentence, beatIndex, profile, prevType) {
     mode = 'indexCard';
   } else if (beatIndex > 0 && beatIndex % 6 === 3 && prevType !== 'globe3d') {
     mode = 'globe3d';
-  } let artifactVariant = profile.defaultArtifact;
-  if (/\b(atom|nuclear|bomb|reactor)\b/.test(lower)) artifactVariant = 'atom';
-  else if (/\b(rocket|apollo|moon|missile|space)\b/.test(lower)) artifactVariant = 'rocket';
-  else if (/\b(crown|king|emperor|throne)\b/.test(lower)) artifactVariant = 'crown';
+  }
 
   const centerPlace = places[0] || profile.defaultFocus;
   const cities = places.length ? places : profile.allPlaces.slice(0, 3);
@@ -104,65 +91,10 @@ export function directSentenceBeat(sentence, beatIndex, profile, prevType) {
     mode,
     stampText: stampMatch ? stampMatch[1] : null,
     terrainPalette: profile.terrainPalette,
-    artifactVariant,
     geo: {
       center: [centerPlace.lon, centerPlace.lat],
       cities,
       routes,
     },
   };
-}
-
-export function applyMultiStyleDirector(chapterData, topicName = '') {
-  const fps = chapterData.fps || 30;
-  const totalFrames = Math.ceil((chapterData.durationSeconds || 60) * fps);
-  const profile = detectTopicProfile(topicName || chapterData.title || '', (chapterData.captions || []).map((c) => c.text).join(''));
-  const items = Array.isArray(chapterData.items) ? chapterData.items : [];
-  const mainItems = items.filter((it) => ['polaroid', 'indexCard', 'label', 'geomap', 'map', 'globe3d', 'terrain3d', 'artifact3d', 'cutout'].includes(it.type));
-  if (!mainItems.length) return chapterData;
-
-  const scenes = [];
-  const caps = chapterData.captions || [];
-  let lastSceneEnd = -30;
-
-  for (let i = 0; i < mainItems.length; i++) {
-    const it = mainItems[i];
-    const start = it.startFrame || 0;
-    if (start < lastSceneEnd + 45) continue; // Leave Dark Evidence Board breathing room between fullscreen switches
-    const nextStart = i + 1 < mainItems.length ? mainItems[i + 1].startFrame : totalFrames - 36;
-    const end = Math.min(totalFrames - 20, Math.max(start + 75, nextStart));
-    if (end - start < 65) continue;
-
-    const spoken = caps.filter((c) => (c.startMs / 1000) * fps >= start - 10 && (c.startMs / 1000) * fps <= end).map((c) => c.text).join('').trim();
-    const text = spoken || it.caption || it.title || it.text || chapterData.title || 'HISTORY';
-    const lower = text.toLowerCase();
-    const places = detectPlaces(text);
-    const center = places[0] || profile.defaultFocus;
-    const shortHead = text.split(/[.!?]/)[0].slice(0, 76).trim() || chapterData.title;
-
-    if (i === 0) {
-      scenes.push({ type: 'fullBleed', startFrame: 0, endFrame: Math.min(end, 135), image: it.image, label: (chapterData.title || 'DOCUMENTARY').toUpperCase(), quote: shortHead });
-      lastSceneEnd = Math.min(end, 135);
-      continue;
-    }
-
-    if (/\b(army|armies|soldier|soldiers|troops|warriors|march|rebel|battle|legion|emperor|king|general)\b/.test(lower)) {
-      const layout = /\b(army|armies|march|legion|troops|warriors)\b/.test(lower) ? 'march' : /\b(vs|versus|against|rival|general|confront)\b/.test(lower) ? 'duel' : 'lone';
-      scenes.push({ type: 'stickman', startFrame: start, endFrame: end, layout, headline: shortHead, leftLabel: places[0]?.name || 'ROME', rightLabel: places[1]?.name || 'RIVAL', prop: profile.defaultArtifact === 'crown' ? 'crown' : 'sword', mood: layout === 'march' ? 'ember' : 'storm', bgImage: it.image });
-    } else if (/\b(split|two|west|east|versus|however|while|unlike|contrast|divide)\b/.test(lower)) {
-      scenes.push({ type: 'splitScreen', startFrame: start, endFrame: end, leftTitle: places[0]?.name || 'THE OLD ORDER', leftSub: shortHead, rightTitle: places[1]?.name || 'THE NEW FORCE', rightSub: (it.caption || 'TURNING POINT').toUpperCase() });
-    } else if (/\b(million|thousand|percent|price|tax|silver|coin|economy|years|century|population|inflation)\b/.test(lower)) {
-      scenes.push({ type: 'voxPaper', startFrame: start, endFrame: end, kicker: 'KEY DATA & CONTEXT', headline: shortHead, highlightWord: (text.match(/\b\d[\d,]*\b/)?.[0] || 'TURNING POINT') + ' | ARCHIVE RECORD', bars: [{ label: 'SCALE / IMPACT', value: 86, max: 100 }, { label: 'STABILITY INDEX', value: 28, max: 100 }] });
-    } else if (/\b(sacked|declared|betrayed|news|letter|message|surrender|collapsed|murdered|executed)\b/.test(lower)) {
-      scenes.push({ type: 'newspaper', startFrame: start, endFrame: end, masthead: 'HISTORICAL CHRONICLE', dateLine: (text.match(/\b\d{3,4}\b/)?.[0] || 'ARCHIVE') + ' EDITION', headline: shortHead, subhead: text.slice(0, 140) });
-    } else if (places.length >= 1 || i % 5 === 2) {
-      const mode = i % 2 === 0 ? 'globe' : 'terrain';
-      scenes.push({ type: 'fullscreen3d', startFrame: start, endFrame: end, mode, title: (it.caption || center.name || 'THEATRE OF HISTORY').toUpperCase(), focusLon: center.lon, focusLat: center.lat, cities: places.length ? places : profile.allPlaces.slice(0, 3), palette: profile.terrainPalette, variant: profile.defaultArtifact });
-    } else {
-      continue; // Keep this beat on the Dark Evidence Board for contrast!
-    }
-    lastSceneEnd = end;
-  }
-
-  return { ...chapterData, scenes };
 }

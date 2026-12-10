@@ -21,6 +21,27 @@
         <input type="text" id="title-input" placeholder="e.g., World War 2">
         <small>Slug: <code id="slug-preview">-</code></small>
       </div>
+      <div class="form-group">
+        <label for="format-select">Visual format</label>
+        <select id="format-select">
+          <option value="balanced">Balanced historical documentary</option>
+          <option value="campaign">Campaign and battlefield</option>
+          <option value="portrait">Portrait and character history</option>
+          <option value="systems">Systems and evidence</option>
+          <option value="cinematic">Cinematic history</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="niche-select">Episode niche</label>
+        <select id="niche-select">
+          <option value="general">General history</option>
+          <option value="military">Military</option>
+          <option value="geopolitical">Geopolitical</option>
+          <option value="biography">Biography</option>
+          <option value="political">Political</option>
+          <option value="economy">Economy and trade</option>
+        </select>
+      </div>
     </section>
 
     <!-- Step 2: Script -->
@@ -42,6 +63,15 @@
         <input type="file" id="vo-file" accept=".mp3,.wav,.m4a,.ogg">
       </div>
       <div id="vo-status" class="status"></div>
+      <div class="form-group" style="margin-top:16px">
+        <label for="kokoro-voice">Generate a local Kokoro voiceover (no API key)</label>
+        <div class="btn-group">
+          <select id="kokoro-voice"></select>
+          <button id="kokoro-tts-btn" type="button" class="btn btn-secondary">Generate with Kokoro</button>
+        </div>
+        <div id="kokoro-status" class="status"></div>
+        <div id="kokoro-log" class="terminal" hidden></div>
+      </div>
 
       <div class="form-group" style="margin-top:16px">
         <label for="srt-file">Optional: Upload .srt subtitles (uses exact timestamps via @remotion/captions)</label>
@@ -77,11 +107,11 @@
     <!-- Results -->
     <section class="card" id="results-section" hidden>
       <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:12px;">
-        <h2 style="margin:0;">📸 Image Requirements (<code>IMAGE_TODO.md</code>)</h2>
-        <button id="fetch-images-btn" type="button" class="btn btn-secondary">🖼️ Auto-Fetch Wikimedia Images</button>
+        <h2 style="margin:0;">📋 Storyboard review</h2>
+        <button id="approve-storyboard-btn" type="button" class="btn btn-secondary">Approve storyboard</button>
       </div>
-      <div id="fetch-images-log" class="terminal" hidden></div>
-      <div id="image-todo" class="markdown-content"></div>
+      <div id="storyboard-status" class="status"></div>
+      <div id="storyboard-view" class="markdown-content"></div>
     </section>
 
     <!-- Render Actions -->
@@ -89,7 +119,7 @@
       <h2>🎬 Preview &amp; Render</h2>
       <div class="btn-group">
         <button id="preview-btn" type="button" class="btn btn-secondary">🖥️ Open Remotion Preview</button>
-        <button id="render-btn" type="button" class="btn btn-primary">🎥 Render Episode (2-min Chapters + FFmpeg Stitch)</button>
+        <button id="render-btn" type="button" class="btn btn-primary" disabled>🎥 Render Episode (2-min Chapters + FFmpeg Stitch)</button>
       </div>
       <div id="render-log" class="terminal" hidden></div>
     </section>
